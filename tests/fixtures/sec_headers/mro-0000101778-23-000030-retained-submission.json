@@ -1,0 +1,22 @@
+{
+  "canonical_url": "https://www.sec.gov/Archives/edgar/data/101778/0000101778-23-000030.txt",
+  "content_type": "text/plain",
+  "effective_at": "2023-02-16T21:12:52Z",
+  "evidence_tier": "tier_1_primary",
+  "first_seen_at": "2026-09-04T08:20:00.254329Z",
+  "provider_id": "0000101778-23-000030",
+  "provider_metadata": {
+    "acceptance_source": "submission_header",
+    "accession": "0000101778-23-000030",
+    "archive_path": "edgar/data/101778/0000101778-23-000030.txt",
+    "authenticated_origin": "https://www.sec.gov",
+    "form": "10-K",
+    "issuer_cik": "0000101778"
+  },
+  "published_at": "2023-02-16T21:12:52Z",
+  "raw_bytes": "<SEC-DOCUMENT>0000101778-23-000030.txt : 20230216\n<SEC-HEADER>0000101778-23-000030.hdr.sgml : 20230216\n<ACCEPTANCE-DATETIME>20230216161252\nACCESSION NUMBER:\t\t0000101778-23-000030\nCONFORMED SUBMISSION TYPE:\t10-K\nPUBLIC DOCUMENT COUNT:\t\t164\nCONFORMED PERIOD OF REPORT:\t20221231\nFILED AS OF DATE:\t\t20230216\nDATE AS OF CHANGE:\t\t20230216\n\nFILER:\n\n\tCOMPANY DATA:\t\n\t\tCOMPANY CONFORMED NAME:\t\t\tMARATHON OIL CORP\n\t\tCENTRAL INDEX KEY:\t\t\t0000101778\n\t\tSTANDARD INDUSTRIAL CLASSIFICATION:\tCRUDE PETROLEUM & NATURAL GAS [1311]\n\t\tIRS NUMBER:\t\t\t\t250996816\n\t\tSTATE OF INCORPORATION:\t\t\tDE\n\t\tFISCAL YEAR END:\t\t\t1231\n\n\tFILING VALUES:\n\t\tFORM TYPE:\t\t10-K\n\t\tSEC ACT:\t\t1934 Act\n\t\tSEC FILE NUMBER:\t001-05153\n\t\tFILM NUMBER:\t\t23638645\n\n\tBUSINESS ADDRESS:\t\n\t\tSTREET 1:\t\tP O BOX 3128\n\t\tCITY:\t\t\tHOUSTON\n\t\tSTATE:\t\t\tTX\n\t\tZIP:\t\t\t77253-3128\n\t\tBUSINESS PHONE:\t\t7136296600\n\n\tMAIL ADDRESS:\t\n\t\tSTREET 1:\t\t990 TOWN AND COUNTRY BOULEVARD\n\t\tCITY:\t\t\tHOUSTON\n\t\tSTATE:\t\t\tTX\n\t\tZIP:\t\t\t77024-2217\n\n\tFORMER COMPANY:\t\n\t\tFORMER CONFORMED NAME:\tUSX CORP\n\t\tDATE OF NAME CHANGE:\t19920703\n\n\tFORMER COMPANY:\t\n\t\tFORMER CONFORMED NAME:\tUNITED STATES STEEL CORP/DE\n\t\tDATE OF NAME CHANGE:\t19860714\n</SEC-HEADER>\n",
+  "retrieved_at": "2026-09-04T08:20:00.254329Z",
+  "source_name": "sec_edgar",
+  "source_type": "sec",
+  "title": "SEC 10-K 0000101778-23-000030"
+}

@@ -1,0 +1,9 @@
+{
+  "original_raw_sha256": "0cc2eb5b753149b6c10c4f38d724d1740aee9f4c4ec19cd8990daa88350773f6",
+  "original_logical_bytes": 40541870,
+  "original_rows": 103089,
+  "excerpt_raw_sha256": "068b5e9fe9bab91b1117f4e80d51296e3d252fbf2010a55d9ce870725b7bcc4b",
+  "excerpt_rows": 9,
+  "original_observed_at": "2026-10-11T00:24:47.764058+00:00",
+  "format": "Exact unmodified original rows, subset only. Tests bind excerpt digest/source reference separately; no full-source completeness claim."
+}

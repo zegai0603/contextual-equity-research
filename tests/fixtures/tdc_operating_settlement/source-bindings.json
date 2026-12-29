@@ -1,0 +1,39 @@
+{
+  "description": "Retained original TDC annual/current filings and unchanged native source/metric metadata. Semantic transformations in tests are synthetic controls. No normalized deduction is asserted.",
+  "cutoff": "2026-10-09T20:45:14.589578+00:00",
+  "issuer_cik": "0000816761",
+  "files": {
+    "0001628280-26-012671.gz": {
+      "fixture_sha256": "bac4eab012250e35d896f4cbf74c52aebfc8c2d18e08bd5a78d1a56a294c8db3",
+      "raw_sha256": "d278513e24f1f1eea49f6b94c5dde5585777ad3cca08e5d8db8785880777bf1b",
+      "logical_bytes": 2331135,
+      "object_key": "sec_edgar/d2/d278513e24f1f1eea49f6b94c5dde5585777ad3cca08e5d8db8785880777bf1b-0001628280-26-012671",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/816761/000162828026012671/tdc-20251231.htm",
+      "document_id": "c2101a7b-3173-43b0-9829-506963d47286",
+      "published_at": "2026-02-27 18:13:31+00:00",
+      "header_accepted_at": "2026-02-27T18:13:31+00:00"
+    },
+    "0001628280-26-053103.gz": {
+      "fixture_sha256": "95d819925471359bf815232c8d17dd0ee9dddea19a6567dd2383569cc70ce573",
+      "raw_sha256": "cc33312afa1c50416d3a9dd638f933da41978fdc1f651f894f72e84bd836311d",
+      "logical_bytes": 1090644,
+      "object_key": "sec_edgar/cc/cc33312afa1c50416d3a9dd638f933da41978fdc1f651f894f72e84bd836311d-0001628280-26-053103",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/816761/000162828026053103/tdc-20260630.htm",
+      "document_id": "00e8aba1-8c30-4f03-8edd-62a54d44fbcd",
+      "published_at": "2026-08-05 17:07:29+00:00",
+      "header_accepted_at": "2026-08-05T17:07:29+00:00"
+    },
+    "packet.json.gz": {
+      "fixture_sha256": "d79cb72d137d078b19cddeb51e74a43d69f44b2d46ff9eb0a07de54d505a81b0"
+    },
+    "companyfacts.json.gz": {
+      "fixture_sha256": "de24a2fb4e311d710f2737cc5cdecd5773e911f373a1cd7c35051872d89186fa",
+      "raw_sha256": "95e6aeb6cada8e6fd810dc043c8e859fbe48ec06994afaaee81c46416e0d09e8",
+      "logical_bytes": 3475484,
+      "issuer_cik": "0000816761",
+      "original_local_path": "artifacts/runtime/backtest-inputs/historical-input-builder.v7/76f6c6433f5bb1a7f0b5f41d549147c299c1bb6d83ca0798ae524b302f41ebb1/sources/sec/companyfacts/95e6aeb6cada8e6fd810dc043c8e859fbe48ec06994afaaee81c46416e0d09e8.json.zlib",
+      "original_fundamental_id": "7d7a6e13-8eca-4c31-9461-ce0904bf6af2",
+      "source_reference": "companyfacts_sha256:95e6aeb6cada8e6fd810dc043c8e859fbe48ec06994afaaee81c46416e0d09e8"
+    }
+  }
+}

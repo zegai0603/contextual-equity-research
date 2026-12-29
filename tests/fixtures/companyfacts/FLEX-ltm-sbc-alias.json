@@ -1,0 +1,148 @@
+{
+  "cik": 866374,
+  "entityName": "FLEX LTD.",
+  "source_receipt": {
+    "ticker": "FLEX",
+    "issuer_cik": "0000866374",
+    "sha256": "0345e18dfa34ec9828558fbef37fdfb568976ea21c3916d99af0444a6e656a2c",
+    "object_key": "sec_companyfacts/03/0345e18dfa34ec9828558fbef37fdfb568976ea21c3916d99af0444a6e656a2c-0000866374"
+  },
+  "facts": {
+    "us-gaap": {
+      "ShareBasedCompensation": {
+        "description": "Amount of noncash expense for share-based payment arrangement.",
+        "label": "Share-based Payment Arrangement, Noncash Expense",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000866374-26-000012",
+              "end": "2025-03-31",
+              "filed": "2026-05-20",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2024",
+              "fy": 2026,
+              "start": "2024-04-01",
+              "val": 125000000
+            },
+            {
+              "accn": "0000866374-26-000012",
+              "end": "2026-03-31",
+              "filed": "2026-05-20",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2025",
+              "fy": 2026,
+              "start": "2025-04-01",
+              "val": 142000000
+            }
+          ]
+        }
+      },
+      "AllocatedShareBasedCompensationExpense": {
+        "description": "Amount of expense for award under share-based payment arrangement. Excludes amount capitalized.",
+        "label": "Share-based Payment Arrangement, Expense",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000866374-26-000012",
+              "end": "2025-03-31",
+              "filed": "2026-05-20",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2024",
+              "fy": 2026,
+              "start": "2024-04-01",
+              "val": 125000000
+            },
+            {
+              "accn": "0000866374-26-000030",
+              "end": "2025-06-27",
+              "filed": "2026-07-31",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2025Q2",
+              "fy": 2027,
+              "start": "2025-04-01",
+              "val": 34000000
+            },
+            {
+              "accn": "0000866374-26-000012",
+              "end": "2026-03-31",
+              "filed": "2026-05-20",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2025",
+              "fy": 2026,
+              "start": "2025-04-01",
+              "val": 142000000
+            },
+            {
+              "accn": "0000866374-26-000030",
+              "end": "2026-06-26",
+              "filed": "2026-07-31",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q2",
+              "fy": 2027,
+              "start": "2026-04-01",
+              "val": 51000000
+            }
+          ]
+        }
+      },
+      "NetCashProvidedByUsedInOperatingActivities": {
+        "description": "Amount of cash inflow (outflow) from operating activities, including discontinued operations. Operating activity cash flows include transactions, adjustments, and changes in value not defined as investing or financing activities.",
+        "label": "Net Cash Provided by (Used in) Operating Activities",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000866374-26-000012",
+              "end": "2025-03-31",
+              "filed": "2026-05-20",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2024",
+              "fy": 2026,
+              "start": "2024-04-01",
+              "val": 1505000000
+            },
+            {
+              "accn": "0000866374-26-000030",
+              "end": "2025-06-27",
+              "filed": "2026-07-31",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2025Q2",
+              "fy": 2027,
+              "start": "2025-04-01",
+              "val": 399000000
+            },
+            {
+              "accn": "0000866374-26-000012",
+              "end": "2026-03-31",
+              "filed": "2026-05-20",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2025",
+              "fy": 2026,
+              "start": "2025-04-01",
+              "val": 1685000000
+            },
+            {
+              "accn": "0000866374-26-000030",
+              "end": "2026-06-26",
+              "filed": "2026-07-31",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q2",
+              "fy": 2027,
+              "start": "2026-04-01",
+              "val": 276000000
+            }
+          ]
+        }
+      }
+    }
+  }
+}

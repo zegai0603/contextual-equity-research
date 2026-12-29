@@ -1,0 +1,38 @@
+{
+ "cik": "0001999001",
+ "companyfacts_sha256": "ec20eb96e465c11e7cbeb96154a9b70f573cd7bdc3629ff8ed4133817635d742",
+ "cutoff": "2026-10-15T01:36:37.643191+00:00",
+ "documents": [
+  {
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000096/fun-20260628.htm",
+   "content_type": "text/html",
+   "effective_at": "2026-08-06T17:22:23+00:00",
+   "first_seen_at": "2026-09-10T01:51:07.692690+00:00",
+   "provider_id": "0001999001-26-000096",
+   "provider_metadata": {
+    "_contextual_normalization_proof": {
+     "content_type": "text/html",
+     "contract_sha256": "b95c1bd1a99fc102b9dbaee3fc12e27915355ab623e1b4955d79dee6f5040857",
+     "normalized_text_sha256": "968a3a9978264dd7ee226d3cab065f408d6adc95cc2e40b70f330e5f228c106c",
+     "raw_sha256": "d636a4b4d5a480faa78f0701b8537b5830b26326f483cf9f5236c39a11864f1d"
+    },
+    "accession": "0001999001-26-000096",
+    "accession_filer_cik": "0001999001",
+    "authenticated_origin": "https://www.sec.gov",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000096/0001999001-26-000096-index.htm",
+    "form": "10-Q",
+    "header_accepted_at": "2026-08-06T17:22:23+00:00",
+    "issuer_cik": "0001999001",
+    "manifest_source": "sec_submissions",
+    "primary_document": "fun-20260628.htm",
+    "primary_document_resolved": true,
+    "public_available_at": "2026-08-06T17:22:23+00:00"
+   },
+   "published_at": "2026-08-06T17:22:23+00:00",
+   "retrieved_at": "2026-09-10T01:51:07.692690+00:00",
+   "sha256": "d636a4b4d5a480faa78f0701b8537b5830b26326f483cf9f5236c39a11864f1d",
+   "title": "SEC 10-Q 0001999001-26-000096"
+  }
+ ],
+ "ticker": "FUN"
+}

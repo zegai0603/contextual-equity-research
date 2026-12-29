@@ -1,0 +1,32 @@
+{
+  "source": {
+    "title": "SEC DEFA14A 0000029644-26-000116",
+    "provider_id": "0000029644-26-000116",
+    "source_name": "sec_edgar",
+    "source_type": "sec",
+    "content_type": "text/html",
+    "effective_at": "2026-10-06T17:36:09Z",
+    "published_at": "2026-10-06T17:36:09Z",
+    "retrieved_at": "2026-10-13T12:36:12.937250Z",
+    "canonical_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000116/defa14a2026.htm",
+    "evidence_tier": "tier_1_primary",
+    "first_seen_at": "2026-10-13T12:36:12.937250Z",
+    "provider_metadata": {
+      "form": "DEFA14A",
+      "accession": "0000029644-26-000116",
+      "issuer_cik": "0000029644",
+      "manifest_source": "sec_submissions",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000116/0000029644-26-000116-index.htm",
+      "primary_document": "defa14a2026.htm",
+      "header_accepted_at": "2026-10-06T17:36:09+00:00",
+      "accession_filer_cik": "0000029644",
+      "public_available_at": "2026-10-06T17:36:09+00:00",
+      "authenticated_origin": "https://www.sec.gov",
+      "primary_document_resolved": true
+    }
+  },
+  "complete_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000116/0000029644-26-000116.txt",
+  "complete_retrieved_at": "2026-10-13T22:47:04.461788+00:00",
+  "primary_sha256": "b4a61d1a8dd03a9734c4ee2159b08b05b5c1c6d7ec07b955adcaba7a4c909b66",
+  "complete_sha256": "a4f214a5f363743c6a94f6ae4d5052fae0a1ffbc91c5571b5c6cb2ab62a3cef8"
+}

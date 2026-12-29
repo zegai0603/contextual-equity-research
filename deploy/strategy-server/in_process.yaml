@@ -1,0 +1,4 @@
+# One process per run instead of a subprocess per step, which keeps a 2 GB server's peak down.
+execution:
+  config:
+    in_process: {}

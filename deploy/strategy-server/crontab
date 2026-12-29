@@ -1,0 +1,23 @@
+# Strategy server schedule, in the server's America/New_York clock (setup.sh sets it).
+# Installed by `make server-deploy`. The strategy layers are scheduled only here: 08:45 for
+# signals, 10:45 for entries, 11:15 for the market retry and stop of an entry 10:45 could not
+# settle; 09:45, 10:45 and 11:15 for exits and market retries of exits that ended short.
+# The other lines mirror orchestration/definitions.py.
+45 8,9,10 * * 1-5 /opt/contextual/deploy/strategy-server/run-job.sh strategy_layers_job
+15 11 * * 1-5 /opt/contextual/deploy/strategy-server/run-job.sh strategy_layers_job
+# The overlay's month-end tilt trades in the session's last 15 minutes (12:45 on the two half
+# days a month-end can hold); the pass itself does nothing on any other day or minute. Its sale
+# goes first and its buy on a later pass. From the 15th: February's first decision day can be
+# the 18th. Day-of-month and weekday are not combined: cron would run on either.
+45,50,55 15 15-31 * * /opt/contextual/deploy/strategy-server/run-job.sh overlay_close_job
+45,50,55 12 24 12 * /opt/contextual/deploy/strategy-server/run-job.sh overlay_close_job
+45,50,55 12 23-29 11 * /opt/contextual/deploy/strategy-server/run-job.sh overlay_close_job
+# The closed-end fund year-end basket (research account): its pass buys only on the 5th-last
+# December session between 10:45 and 12:45 and sells from 10:45 on the 10th January session
+# (a missed sale goes on the next pass); every other pass sends nothing.
+20,50 10-12 * 1,12 1-5 /opt/contextual/deploy/strategy-server/run-cef-basket.sh
+5 9,17 * * 1-5 /opt/contextual/deploy/strategy-server/run-job.sh earnings_calendar_job
+0,30 9-15 * * 1-5 /opt/contextual/deploy/strategy-server/run-job.sh account_equity_job
+0 16 * * 1-5 /opt/contextual/deploy/strategy-server/run-job.sh account_equity_job
+15 22 * * 1-5 /opt/contextual/deploy/strategy-server/run-job.sh account_equity_job
+30 3 * * * /opt/contextual/deploy/strategy-server/run-job.sh operational_retention_job

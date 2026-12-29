@@ -1,0 +1,38 @@
+{
+ "cik": "0001289877",
+ "companyfacts_sha256": "3aca109c23c5a5d543baafa14afd9b99d970875db8fca0c97cc54832c18c4d74",
+ "cutoff": "2026-10-16T01:39:59.680376+00:00",
+ "documents": [
+  {
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/1289877/000128987726000027/sfl-20260630.htm",
+   "content_type": "text/html",
+   "effective_at": "2026-08-26T20:14:21+00:00",
+   "first_seen_at": "2026-10-07T12:12:48.872977+00:00",
+   "provider_id": "0001289877-26-000027",
+   "provider_metadata": {
+    "_contextual_normalization_proof": {
+     "content_type": "text/html",
+     "contract_sha256": "afff10cf9ee3083dc73cd1f034191b701bfa87a3e9b83659ada44ec7da0a8475",
+     "normalized_text_sha256": "f76e3b7aa3387cee41b2d99ae36daa73089b9420a640a2ac0f050328437195e9",
+     "raw_sha256": "d437b31fb128d2145261c944e14ec2a7e870338f3650e19d6cd974b0c459d3a6"
+    },
+    "accession": "0001289877-26-000027",
+    "accession_filer_cik": "0001289877",
+    "authenticated_origin": "https://www.sec.gov",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1289877/000128987726000027/0001289877-26-000027-index.htm",
+    "form": "6-K",
+    "header_accepted_at": "2026-08-26T20:14:21+00:00",
+    "issuer_cik": "0001289877",
+    "manifest_source": "sec_submissions",
+    "primary_document": "sfl-20260630.htm",
+    "primary_document_resolved": true,
+    "public_available_at": "2026-08-26T20:14:21+00:00"
+   },
+   "published_at": "2026-08-26T20:14:21+00:00",
+   "retrieved_at": "2026-10-07T12:12:48.872977+00:00",
+   "sha256": "d437b31fb128d2145261c944e14ec2a7e870338f3650e19d6cd974b0c459d3a6",
+   "title": "SEC 6-K 0001289877-26-000027"
+  }
+ ],
+ "ticker": "SFL"
+}

@@ -1,0 +1,14 @@
+{
+  "accession": "0001205613-26-000056",
+  "primary_url": "https://www.sec.gov/Archives/edgar/data/314590/000120561326000056/sasol_edgar.htm",
+  "complete_url": "https://www.sec.gov/Archives/edgar/data/314590/000120561326000056/0001205613-26-000056.txt",
+  "primary_clocks": {
+    "published_at": "2026-09-01T12:54:51Z",
+    "effective_at": "2026-09-01T12:54:51Z",
+    "first_seen_at": "2026-10-13T12:36:54.480869Z",
+    "retrieved_at": "2026-10-13T12:36:54.480869Z"
+  },
+  "complete_retrieved_at": "2026-10-13T21:59:35.598455+00:00",
+  "primary_sha256": "7b598347c8f3fec1e27c3495e883cfbc12d6e1ade37e9e110fc6ceb8c9ef90df",
+  "complete_sha256": "b40ae6ea27a8b8f7ff883255362a4e135ad082dfbe9477ebade256eb9ddeed26"
+}

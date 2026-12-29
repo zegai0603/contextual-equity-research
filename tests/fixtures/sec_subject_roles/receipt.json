@@ -1,0 +1,75 @@
+{
+  "description": "Genuine four official SEC HTTP200 headers captured2026-10-10. Tests use synthetic API/body/local delivery where labelled; no authentic complete packet or approval claim.",
+  "documents": [
+    {
+      "ticker": "ABVX",
+      "expected_cik": "0001956827",
+      "accession": "0001193805-26-001261",
+      "form": "F-6EF",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1956827/000119380526001261/0001193805-26-001261-index-headers.html",
+      "requested_at": "2026-10-10T22:37:49.953300+00:00",
+      "verified_at": "2026-10-10T22:37:50.051287+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 5447,
+      "sha256": "c0fd7d2883eb1774cb28c1d17104f6b4772db643ea43aaa70bd4816431487471",
+      "artifact": "0001193805-26-001261-index-headers.html"
+    },
+    {
+      "ticker": "LEGN",
+      "expected_cik": "0001801198",
+      "accession": "0001104659-26-075190",
+      "form": "F-6EF",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1801198/000110465926075190/0001104659-26-075190-index-headers.html",
+      "requested_at": "2026-10-10T22:37:50.051315+00:00",
+      "verified_at": "2026-10-10T22:37:50.234054+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 5260,
+      "sha256": "1547b8c7c84c27b9edab74871acdb7ef6ceac874edb8f7cd39b2b73528fd1930",
+      "artifact": "0001104659-26-075190-index-headers.html"
+    },
+    {
+      "ticker": "ETD",
+      "expected_cik": "0000896156",
+      "accession": "0000921895-26-002652",
+      "form": "DFRN14A",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/896156/000092189526002652/0000921895-26-002652-index-headers.html",
+      "requested_at": "2026-10-10T22:37:50.234109+00:00",
+      "verified_at": "2026-10-10T22:37:50.653781+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 3674,
+      "sha256": "f794bca964da657a03f587f8d5293a2247012dda2c038e1c273a0e330a2810e8",
+      "artifact": "0000921895-26-002652-index-headers.html"
+    },
+    {
+      "ticker": "SBLK",
+      "expected_cik": "0001386716",
+      "accession": "0000950157-26-000669",
+      "form": "DFAN14A",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1386716/000095015726000669/0000950157-26-000669-index-headers.html",
+      "requested_at": "2026-10-10T22:37:50.653806+00:00",
+      "verified_at": "2026-10-10T22:37:50.754383+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 3942,
+      "sha256": "1ff0c4d24b7cdc5ee4cdf87ed6bf8164b2b6ad989f1d4cc55218f7591a91bde3",
+      "artifact": "0000950157-26-000669-index-headers.html"
+    },
+    {
+      "ticker": "BCE",
+      "expected_cik": "0000718940",
+      "accession": "0001193125-26-140906",
+      "form": "F-X",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/718940/000119312526140906/0001193125-26-140906-index-headers.html",
+      "requested_at": "2026-10-13T11:03:58.235470+00:00",
+      "verified_at": "2026-10-13T11:03:58.336059+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 4032,
+      "sha256": "a84947a0ae92100503af2b1a2483da858a3888b46eefa62fa292f3cf26a66ffb",
+      "artifact": "0001193125-26-140906-index-headers.html"
+    }
+  ]
+}

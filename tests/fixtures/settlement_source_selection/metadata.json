@@ -1,0 +1,1872 @@
+{
+  "issuer_cik": "0001396536",
+  "source_cutoff": "2026-10-09T21:49:47.906149+00:00",
+  "logical_sha256": "e73be3b0eb9c220b61b7bb997c9922c645237dc05097c7bd123b70c40de0fe3c",
+  "selected_facts": {
+    "revenue": {
+      "latest": {
+        "accn": "0001079973-26-001151",
+        "end": "2026-06-30",
+        "filed": "2026-08-19",
+        "form": "10-Q",
+        "fp": "Q2",
+        "fy": 2026,
+        "start": "2026-01-01",
+        "val": 8320724,
+        "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "label": "Revenue from Contract with Customer, Excluding Assessed Tax"
+      },
+      "annual": {
+        "accn": "0001079973-26-000405",
+        "end": "2025-12-31",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2025",
+        "fy": 2025,
+        "start": "2025-01-01",
+        "val": 27023651,
+        "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "label": "Revenue from Contract with Customer, Excluding Assessed Tax"
+      },
+      "ltm": {
+        "value": "26661222",
+        "unit": "USD",
+        "concept": "LTM(RevenueFromContractWithCustomerExcludingAssessedTax)",
+        "form": "calculated",
+        "fiscal_period": "LTM",
+        "start": "2025-07-01",
+        "end": "2026-06-30",
+        "filed": "2026-08-19",
+        "accession": "0001079973-26-001151",
+        "frame": null,
+        "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+        "components": {
+          "annual": {
+            "value": "27023651",
+            "unit": "USD",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "form": "10-K",
+            "fiscal_period": "FY",
+            "start": "2025-01-01",
+            "end": "2025-12-31",
+            "filed": "2026-03-31",
+            "accession": "0001079973-26-000405",
+            "frame": "CY2025"
+          },
+          "current_ytd": {
+            "value": "8320724",
+            "unit": "USD",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2026-01-01",
+            "end": "2026-06-30",
+            "filed": "2026-08-19",
+            "accession": "0001079973-26-001151",
+            "frame": null
+          },
+          "prior_ytd": {
+            "value": "8683153",
+            "unit": "USD",
+            "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2025-01-01",
+            "end": "2025-06-30",
+            "filed": "2026-08-19",
+            "accession": "0001079973-26-001151",
+            "frame": null
+          }
+        }
+      }
+    },
+    "operating_cash_flow": {
+      "latest": {
+        "accn": "0001079973-26-001151",
+        "end": "2026-06-30",
+        "filed": "2026-08-19",
+        "form": "10-Q",
+        "fp": "Q2",
+        "fy": 2026,
+        "start": "2026-01-01",
+        "val": 11910625,
+        "concept": "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+        "unit": "USD",
+        "label": "Net Cash Provided by (Used in) Operating Activities, Continuing Operations"
+      },
+      "annual": {
+        "accn": "0001079973-26-000405",
+        "end": "2025-12-31",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2025",
+        "fy": 2025,
+        "start": "2025-01-01",
+        "val": -13748223,
+        "concept": "NetCashProvidedByUsedInOperatingActivities",
+        "unit": "USD",
+        "label": "Net Cash Provided by (Used in) Operating Activities"
+      },
+      "ltm": {
+        "value": "5488279",
+        "unit": "USD",
+        "concept": "LTM(NetCashProvidedByUsedInOperatingActivities)",
+        "form": "calculated",
+        "fiscal_period": "LTM",
+        "start": "2025-07-01",
+        "end": "2026-06-30",
+        "filed": "2026-08-19",
+        "accession": "0001079973-26-001151",
+        "frame": null,
+        "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+        "components": {
+          "annual": {
+            "value": "-13748223",
+            "unit": "USD",
+            "concept": "NetCashProvidedByUsedInOperatingActivities",
+            "form": "10-K",
+            "fiscal_period": "FY",
+            "start": "2025-01-01",
+            "end": "2025-12-31",
+            "filed": "2026-03-31",
+            "accession": "0001079973-26-000405",
+            "frame": "CY2025"
+          },
+          "current_ytd": {
+            "value": "11360765",
+            "unit": "USD",
+            "concept": "NetCashProvidedByUsedInOperatingActivities",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2026-01-01",
+            "end": "2026-06-30",
+            "filed": "2026-08-19",
+            "accession": "0001079973-26-001151",
+            "frame": null
+          },
+          "prior_ytd": {
+            "value": "-7875737",
+            "unit": "USD",
+            "concept": "NetCashProvidedByUsedInOperatingActivities",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2025-01-01",
+            "end": "2025-06-30",
+            "filed": "2026-08-19",
+            "accession": "0001079973-26-001151",
+            "frame": null
+          }
+        }
+      }
+    },
+    "capital_expenditure_ppe": {
+      "latest": {
+        "accn": "0001079973-26-000405",
+        "end": "2025-12-31",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2025",
+        "fy": 2025,
+        "start": "2025-01-01",
+        "val": 23663033,
+        "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD",
+        "label": "Payments to Acquire Property, Plant, and Equipment"
+      },
+      "annual": {
+        "accn": "0001079973-26-000405",
+        "end": "2025-12-31",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2025",
+        "fy": 2025,
+        "start": "2025-01-01",
+        "val": 23663033,
+        "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD",
+        "label": "Payments to Acquire Property, Plant, and Equipment"
+      },
+      "ltm": null
+    },
+    "capital_expenditure_software": {
+      "latest": {
+        "accn": "0001553350-20-000282",
+        "end": "2018-12-31",
+        "filed": "2020-03-31",
+        "form": "10-K/A",
+        "fp": "FY",
+        "frame": "CY2018",
+        "fy": 2019,
+        "start": "2018-01-01",
+        "val": 60000,
+        "concept": "PaymentsForSoftware",
+        "unit": "USD",
+        "label": "Payments for Software"
+      },
+      "annual": {
+        "accn": "0001553350-20-000282",
+        "end": "2018-12-31",
+        "filed": "2020-03-31",
+        "form": "10-K/A",
+        "fp": "FY",
+        "frame": "CY2018",
+        "fy": 2019,
+        "start": "2018-01-01",
+        "val": 60000,
+        "concept": "PaymentsForSoftware",
+        "unit": "USD",
+        "label": "Payments for Software"
+      },
+      "ltm": null
+    },
+    "capital_expenditure_software_development": {
+      "latest": {
+        "accn": "0001079973-24-001218",
+        "end": "2024-06-30",
+        "filed": "2024-08-13",
+        "form": "10-Q",
+        "fp": "Q2",
+        "fy": 2024,
+        "start": "2024-01-01",
+        "val": 0,
+        "concept": "PaymentsToDevelopSoftware",
+        "unit": "USD",
+        "label": "Payments to Develop Software"
+      },
+      "annual": {
+        "accn": "0001079973-25-000555",
+        "end": "2023-12-31",
+        "filed": "2025-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2023",
+        "fy": 2024,
+        "start": "2023-01-01",
+        "val": 527896,
+        "concept": "PaymentsToDevelopSoftware",
+        "unit": "USD",
+        "label": "Payments to Develop Software"
+      },
+      "ltm": {
+        "value": "167459",
+        "unit": "USD",
+        "concept": "LTM(PaymentsToDevelopSoftware)",
+        "form": "calculated",
+        "fiscal_period": "LTM",
+        "start": "2023-07-01",
+        "end": "2024-06-30",
+        "filed": "2024-08-13",
+        "accession": "0001079973-24-001218",
+        "frame": null,
+        "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+        "components": {
+          "annual": {
+            "value": "527896",
+            "unit": "USD",
+            "concept": "PaymentsToDevelopSoftware",
+            "form": "10-K",
+            "fiscal_period": "FY",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "filed": "2025-03-31",
+            "accession": "0001079973-25-000555",
+            "frame": "CY2023"
+          },
+          "current_ytd": {
+            "value": "0",
+            "unit": "USD",
+            "concept": "PaymentsToDevelopSoftware",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2024-01-01",
+            "end": "2024-06-30",
+            "filed": "2024-08-13",
+            "accession": "0001079973-24-001218",
+            "frame": null
+          },
+          "prior_ytd": {
+            "value": "360437",
+            "unit": "USD",
+            "concept": "PaymentsToDevelopSoftware",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2023-01-01",
+            "end": "2023-06-30",
+            "filed": "2024-08-13",
+            "accession": "0001079973-24-001218",
+            "frame": null
+          }
+        }
+      }
+    },
+    "capital_expenditure_intangibles": {
+      "latest": {
+        "accn": "0001553350-26-000088",
+        "end": "2026-03-31",
+        "filed": "2026-05-15",
+        "form": "10-Q",
+        "fp": "Q1",
+        "frame": "CY2026Q1",
+        "fy": 2026,
+        "start": "2026-01-01",
+        "val": 11212,
+        "concept": "PaymentsToAcquireIntangibleAssets",
+        "unit": "USD",
+        "label": "Payments to Acquire Intangible Assets"
+      },
+      "annual": {
+        "accn": "0001079973-26-000405",
+        "end": "2025-12-31",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2025",
+        "fy": 2025,
+        "start": "2025-01-01",
+        "val": 71572,
+        "concept": "PaymentsToAcquireIntangibleAssets",
+        "unit": "USD",
+        "label": "Payments to Acquire Intangible Assets"
+      },
+      "ltm": {
+        "value": "73520",
+        "unit": "USD",
+        "concept": "LTM(PaymentsToAcquireIntangibleAssets)",
+        "form": "calculated",
+        "fiscal_period": "LTM",
+        "start": "2025-04-01",
+        "end": "2026-03-31",
+        "filed": "2026-05-15",
+        "accession": "0001553350-26-000088",
+        "frame": null,
+        "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+        "components": {
+          "annual": {
+            "value": "71572",
+            "unit": "USD",
+            "concept": "PaymentsToAcquireIntangibleAssets",
+            "form": "10-K",
+            "fiscal_period": "FY",
+            "start": "2025-01-01",
+            "end": "2025-12-31",
+            "filed": "2026-03-31",
+            "accession": "0001079973-26-000405",
+            "frame": "CY2025"
+          },
+          "current_ytd": {
+            "value": "11212",
+            "unit": "USD",
+            "concept": "PaymentsToAcquireIntangibleAssets",
+            "form": "10-Q",
+            "fiscal_period": "Q1",
+            "start": "2026-01-01",
+            "end": "2026-03-31",
+            "filed": "2026-05-15",
+            "accession": "0001553350-26-000088",
+            "frame": "CY2026Q1"
+          },
+          "prior_ytd": {
+            "value": "9264",
+            "unit": "USD",
+            "concept": "PaymentsToAcquireIntangibleAssets",
+            "form": "10-Q",
+            "fiscal_period": "Q1",
+            "start": "2025-01-01",
+            "end": "2025-03-31",
+            "filed": "2026-05-15",
+            "accession": "0001553350-26-000088",
+            "frame": "CY2025Q1"
+          }
+        }
+      }
+    },
+    "net_income": {
+      "latest": {
+        "accn": "0001079973-26-001151",
+        "end": "2026-06-30",
+        "filed": "2026-08-19",
+        "form": "10-Q",
+        "fp": "Q2",
+        "fy": 2026,
+        "start": "2026-01-01",
+        "val": 44352185,
+        "concept": "NetIncomeLoss",
+        "unit": "USD",
+        "label": "Net Income (Loss) Attributable to Parent"
+      },
+      "annual": {
+        "accn": "0001079973-26-000488",
+        "end": "2025-12-31",
+        "filed": "2026-04-15",
+        "form": "DEF 14A",
+        "fp": null,
+        "frame": "CY2025",
+        "fy": null,
+        "start": "2025-01-01",
+        "val": 9835,
+        "concept": "NetIncomeLoss",
+        "unit": "USD",
+        "label": "Net Income (Loss) Attributable to Parent"
+      },
+      "ltm": {
+        "value": "49959714",
+        "unit": "USD",
+        "concept": "LTM(NetIncomeLoss)",
+        "form": "calculated",
+        "fiscal_period": "LTM",
+        "start": "2025-07-01",
+        "end": "2026-06-30",
+        "filed": "2026-08-19",
+        "accession": "0001079973-26-001151",
+        "frame": null,
+        "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+        "components": {
+          "annual": {
+            "value": "9835",
+            "unit": "USD",
+            "concept": "NetIncomeLoss",
+            "form": "DEF 14A",
+            "fiscal_period": null,
+            "start": "2025-01-01",
+            "end": "2025-12-31",
+            "filed": "2026-04-15",
+            "accession": "0001079973-26-000488",
+            "frame": "CY2025"
+          },
+          "current_ytd": {
+            "value": "44352185",
+            "unit": "USD",
+            "concept": "NetIncomeLoss",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2026-01-01",
+            "end": "2026-06-30",
+            "filed": "2026-08-19",
+            "accession": "0001079973-26-001151",
+            "frame": null
+          },
+          "prior_ytd": {
+            "value": "-5597694",
+            "unit": "USD",
+            "concept": "NetIncomeLoss",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2025-01-01",
+            "end": "2025-06-30",
+            "filed": "2026-08-19",
+            "accession": "0001079973-26-001151",
+            "frame": null
+          }
+        }
+      }
+    },
+    "income_taxes_paid": {
+      "latest": {
+        "accn": "0001079973-26-000405",
+        "end": "2025-12-31",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2025",
+        "fy": 2025,
+        "start": "2025-01-01",
+        "val": 91457,
+        "concept": "IncomeTaxesPaidNet",
+        "unit": "USD",
+        "label": "Income Taxes Paid, Net"
+      },
+      "annual": {
+        "accn": "0001079973-26-000405",
+        "end": "2025-12-31",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2025",
+        "fy": 2025,
+        "start": "2025-01-01",
+        "val": 91457,
+        "concept": "IncomeTaxesPaidNet",
+        "unit": "USD",
+        "label": "Income Taxes Paid, Net"
+      },
+      "ltm": null
+    },
+    "stock_based_compensation": {
+      "latest": {
+        "accn": "0001079973-26-001151",
+        "end": "2026-06-30",
+        "filed": "2026-08-19",
+        "form": "10-Q",
+        "fp": "Q2",
+        "fy": 2026,
+        "start": "2026-01-01",
+        "val": 1752332,
+        "concept": "ShareBasedCompensation",
+        "unit": "USD",
+        "label": "Share-based Payment Arrangement, Noncash Expense"
+      },
+      "annual": {
+        "accn": "0001079973-26-000405",
+        "end": "2025-12-31",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2025",
+        "fy": 2025,
+        "start": "2025-01-01",
+        "val": 4064389,
+        "concept": "ShareBasedCompensation",
+        "unit": "USD",
+        "label": "Share-based Payment Arrangement, Noncash Expense"
+      },
+      "ltm": {
+        "value": "3682788",
+        "unit": "USD",
+        "concept": "LTM(ShareBasedCompensation)",
+        "form": "calculated",
+        "fiscal_period": "LTM",
+        "start": "2025-07-01",
+        "end": "2026-06-30",
+        "filed": "2026-08-19",
+        "accession": "0001079973-26-001151",
+        "frame": null,
+        "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+        "components": {
+          "annual": {
+            "value": "4064389",
+            "unit": "USD",
+            "concept": "ShareBasedCompensation",
+            "form": "10-K",
+            "fiscal_period": "FY",
+            "start": "2025-01-01",
+            "end": "2025-12-31",
+            "filed": "2026-03-31",
+            "accession": "0001079973-26-000405",
+            "frame": "CY2025"
+          },
+          "current_ytd": {
+            "value": "1752332",
+            "unit": "USD",
+            "concept": "ShareBasedCompensation",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2026-01-01",
+            "end": "2026-06-30",
+            "filed": "2026-08-19",
+            "accession": "0001079973-26-001151",
+            "frame": null
+          },
+          "prior_ytd": {
+            "value": "2133933",
+            "unit": "USD",
+            "concept": "ShareBasedCompensation",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2025-01-01",
+            "end": "2025-06-30",
+            "filed": "2026-08-19",
+            "accession": "0001079973-26-001151",
+            "frame": null
+          }
+        }
+      }
+    },
+    "stock_based_compensation_capitalized": {
+      "latest": null,
+      "annual": null,
+      "ltm": null
+    },
+    "cash": {
+      "latest": {
+        "accn": "0001079973-24-001587",
+        "end": "2024-09-30",
+        "filed": "2024-11-19",
+        "form": "10-Q",
+        "fp": "Q3",
+        "frame": "CY2024Q3I",
+        "fy": 2024,
+        "val": 613594,
+        "concept": "CashAndCashEquivalentsAtCarryingValue",
+        "unit": "USD",
+        "label": "Cash and Cash Equivalents, at Carrying Value"
+      },
+      "annual": null,
+      "ltm": null
+    },
+    "debt_noncurrent": {
+      "latest": null,
+      "annual": null,
+      "ltm": null
+    },
+    "debt_current": {
+      "latest": null,
+      "annual": null,
+      "ltm": null
+    },
+    "debt_long_term_current": {
+      "latest": {
+        "accn": "0001553350-17-001281",
+        "end": "2017-09-30",
+        "filed": "2017-11-21",
+        "form": "10-Q",
+        "fp": "Q3",
+        "frame": "CY2017Q3I",
+        "fy": 2017,
+        "val": 2124371,
+        "concept": "NotesPayableCurrent",
+        "unit": "USD",
+        "label": "Notes Payable, Current"
+      },
+      "annual": null,
+      "ltm": null
+    },
+    "debt_short_term": {
+      "latest": null,
+      "annual": null,
+      "ltm": null
+    },
+    "debt_commercial_paper": {
+      "latest": null,
+      "annual": null,
+      "ltm": null
+    },
+    "debt_secured_borrowings": {
+      "latest": null,
+      "annual": null,
+      "ltm": null
+    },
+    "debt_total": {
+      "latest": null,
+      "annual": null,
+      "ltm": null
+    },
+    "debt_long_term_total": {
+      "latest": {
+        "accn": "0001553350-17-001281",
+        "end": "2017-09-30",
+        "filed": "2017-11-21",
+        "form": "10-Q",
+        "fp": "Q3",
+        "frame": "CY2017Q3I",
+        "fy": 2017,
+        "val": 19108,
+        "concept": "LongTermDebt",
+        "unit": "USD",
+        "label": "Long-term Debt"
+      },
+      "annual": null,
+      "ltm": null
+    },
+    "diluted_shares": {
+      "latest": {
+        "accn": "0001079973-26-001151",
+        "end": "2026-08-18",
+        "filed": "2026-08-19",
+        "form": "10-Q",
+        "fp": "Q2",
+        "frame": "CY2026Q3I",
+        "fy": 2026,
+        "val": 31472499,
+        "concept": "EntityCommonStockSharesOutstanding",
+        "unit": "shares",
+        "label": "Entity Common Stock, Shares Outstanding"
+      },
+      "annual": {
+        "accn": "0001079973-26-000405",
+        "end": "2025-12-31",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2025",
+        "fy": 2025,
+        "start": "2025-01-01",
+        "val": 15265022,
+        "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "unit": "shares",
+        "label": "Weighted Average Number of Shares Outstanding, Diluted"
+      },
+      "ltm": {
+        "value": "35904043",
+        "unit": "shares",
+        "concept": "LTM(WeightedAverageNumberOfDilutedSharesOutstanding)",
+        "form": "calculated",
+        "fiscal_period": "LTM",
+        "start": "2025-07-01",
+        "end": "2026-06-30",
+        "filed": "2026-08-19",
+        "accession": "0001079973-26-001151",
+        "frame": null,
+        "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+        "components": {
+          "annual": {
+            "value": "15265022",
+            "unit": "shares",
+            "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+            "form": "10-K",
+            "fiscal_period": "FY",
+            "start": "2025-01-01",
+            "end": "2025-12-31",
+            "filed": "2026-03-31",
+            "accession": "0001079973-26-000405",
+            "frame": "CY2025"
+          },
+          "current_ytd": {
+            "value": "32258735",
+            "unit": "shares",
+            "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2026-01-01",
+            "end": "2026-06-30",
+            "filed": "2026-08-19",
+            "accession": "0001079973-26-001151",
+            "frame": null
+          },
+          "prior_ytd": {
+            "value": "11619714",
+            "unit": "shares",
+            "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2025-01-01",
+            "end": "2025-06-30",
+            "filed": "2026-08-19",
+            "accession": "0001079973-26-001151",
+            "frame": null
+          }
+        }
+      }
+    },
+    "restructuring_cash": {
+      "latest": null,
+      "annual": null,
+      "ltm": null
+    },
+    "interest_paid": {
+      "latest": {
+        "accn": "0001079973-26-000405",
+        "end": "2025-12-31",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2025",
+        "fy": 2025,
+        "start": "2025-01-01",
+        "val": 282826,
+        "concept": "InterestPaidNet",
+        "unit": "USD",
+        "label": "Interest Paid, Excluding Capitalized Interest, Operating Activities"
+      },
+      "annual": {
+        "accn": "0001079973-26-000405",
+        "end": "2025-12-31",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2025",
+        "fy": 2025,
+        "start": "2025-01-01",
+        "val": 282826,
+        "concept": "InterestPaidNet",
+        "unit": "USD",
+        "label": "Interest Paid, Excluding Capitalized Interest, Operating Activities"
+      },
+      "ltm": {
+        "value": "7292",
+        "unit": "USD",
+        "concept": "LTM(InterestPaid)",
+        "form": "calculated",
+        "fiscal_period": "LTM",
+        "start": "2022-04-01",
+        "end": "2023-03-31",
+        "filed": "2023-05-15",
+        "accession": "0001079973-23-000718",
+        "frame": null,
+        "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+        "components": {
+          "annual": {
+            "value": "9292",
+            "unit": "USD",
+            "concept": "InterestPaid",
+            "form": "10-K",
+            "fiscal_period": "FY",
+            "start": "2022-01-01",
+            "end": "2022-12-31",
+            "filed": "2023-03-31",
+            "accession": "0001553350-23-000241",
+            "frame": "CY2022"
+          },
+          "current_ytd": {
+            "value": "1180",
+            "unit": "USD",
+            "concept": "InterestPaid",
+            "form": "10-Q",
+            "fiscal_period": "Q1",
+            "start": "2023-01-01",
+            "end": "2023-03-31",
+            "filed": "2023-05-15",
+            "accession": "0001079973-23-000718",
+            "frame": "CY2023Q1"
+          },
+          "prior_ytd": {
+            "value": "3180",
+            "unit": "USD",
+            "concept": "InterestPaid",
+            "form": "10-Q",
+            "fiscal_period": "Q1",
+            "start": "2022-01-01",
+            "end": "2022-03-31",
+            "filed": "2023-05-15",
+            "accession": "0001079973-23-000718",
+            "frame": "CY2022Q1"
+          }
+        }
+      }
+    },
+    "tra_payments": {
+      "latest": null,
+      "annual": null,
+      "ltm": null
+    },
+    "settlement": {
+      "latest": {
+        "accn": "0001553350-18-000285",
+        "end": "2017-12-31",
+        "filed": "2018-04-02",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2017",
+        "fy": 2017,
+        "start": "2017-01-01",
+        "val": 64647,
+        "concept": "GainLossRelatedToLitigationSettlement",
+        "unit": "USD",
+        "label": "Gain (Loss) Related to Litigation Settlement"
+      },
+      "annual": {
+        "accn": "0001553350-18-000285",
+        "end": "2017-12-31",
+        "filed": "2018-04-02",
+        "form": "10-K",
+        "fp": "FY",
+        "frame": "CY2017",
+        "fy": 2017,
+        "start": "2017-01-01",
+        "val": 64647,
+        "concept": "GainLossRelatedToLitigationSettlement",
+        "unit": "USD",
+        "label": "Gain (Loss) Related to Litigation Settlement"
+      }
+    },
+    "productive": {
+      "latest": null,
+      "annual": null
+    }
+  },
+  "original_required_accessions": [
+    "0001079973-24-001587",
+    "0001079973-26-000405",
+    "0001553350-18-000285"
+  ],
+  "expected_required_accessions": [
+    "0001079973-24-001587",
+    "0001079973-26-000405"
+  ],
+  "fixture_kind": "Original immutable retained SEC CompanyFacts; adverses explicitly mutate it. Connected document bodies are synthetic mechanism fixtures, not authentic DUOT source completion.",
+  "captured_manifest": {
+    "schema_version": "sec-issuer-filing-manifest.v2",
+    "issuer_security_id": "159b875f-fcfa-4e52-8d52-c12d94be9286",
+    "issuer_cik": "0001396536",
+    "cutoff": "2026-10-09T21:49:47.906149+00:00",
+    "window_start": "2026-08-19T20:45:54+00:00",
+    "latest_periodic_accession": "0001079973-26-001151",
+    "listed_accessions": [
+      "0001553350-18-000285",
+      "0001079973-24-001587",
+      "0001079973-26-000405",
+      "0001079973-26-001151",
+      "0001079973-26-001180",
+      "0001079973-26-001181",
+      "0001553350-26-000123",
+      "0001079973-26-001266",
+      "0001553350-26-000136",
+      "0001079973-26-001318"
+    ],
+    "documents": [
+      {
+        "accession": "0001553350-18-000285",
+        "form": "10-K",
+        "accepted_at": "2018-04-02T20:36:22+00:00",
+        "public_available_at": "2018-04-02T20:36:22+00:00",
+        "primary_document": "duot_10k.htm",
+        "status": "unresolved",
+        "document_id": null,
+        "sha256": null,
+        "failure": {
+          "type": "filing_authentication_failed",
+          "message": "filing_authentication_failed:content_hash_mismatch"
+        }
+      },
+      {
+        "accession": "0001079973-24-001587",
+        "form": "10-Q",
+        "accepted_at": "2024-11-19T21:30:27+00:00",
+        "public_available_at": "2024-11-19T21:30:27+00:00",
+        "primary_document": "duot_10q-093024.htm",
+        "status": "persisted",
+        "document_id": "610bee6d-f185-4563-9052-7a8006c96c18",
+        "sha256": "ac080b6727b098ef09294c15400251820c11660c0a88aeb0e416f2d92e7f70c6",
+        "object_key": "sec_edgar/ac/ac080b6727b098ef09294c15400251820c11660c0a88aeb0e416f2d92e7f70c6-0001079973-24-001587",
+        "fetch_provenance": {
+          "contract": "sec-targeted-filing-fetch.v1",
+          "source_name": "sec_edgar",
+          "source_type": "sec",
+          "evidence_tier": "tier_1_primary",
+          "provider_id": "0001079973-24-001587",
+          "issuer_cik": "0001396536",
+          "published_at": "2024-11-19T21:30:27+00:00",
+          "accepted_at": "2024-11-19T21:30:27+00:00",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997324001587/duot_10q-093024.htm",
+          "authenticated_origin": "https://www.sec.gov",
+          "primary_document_resolved": true,
+          "primary_document": "duot_10q-093024.htm",
+          "form": "10-Q",
+          "raw_sha256": "ac080b6727b098ef09294c15400251820c11660c0a88aeb0e416f2d92e7f70c6",
+          "normalized_text_sha256": "0d480db35d7fb62e744e8f00c5c1fe4108c7f43a68b78ceafe1d52c0196e5ab6"
+        }
+      },
+      {
+        "accession": "0001079973-26-000405",
+        "form": "10-K",
+        "accepted_at": "2026-03-31T20:40:08+00:00",
+        "public_available_at": "2026-03-31T20:40:08+00:00",
+        "primary_document": "duos_10k-123125.htm",
+        "status": "persisted",
+        "document_id": "1db69b2c-a1ec-4039-9b52-c1d00731cace",
+        "sha256": "2bdf2c6bbb24c44860e9d1c21e977ce59301f5ec3640d79d68178797e6c4bff6",
+        "object_key": "sec_edgar/2b/2bdf2c6bbb24c44860e9d1c21e977ce59301f5ec3640d79d68178797e6c4bff6-0001079973-26-000405",
+        "fetch_provenance": {
+          "contract": "sec-targeted-filing-fetch.v1",
+          "source_name": "sec_edgar",
+          "source_type": "sec",
+          "evidence_tier": "tier_1_primary",
+          "provider_id": "0001079973-26-000405",
+          "issuer_cik": "0001396536",
+          "published_at": "2026-03-31T20:40:08+00:00",
+          "accepted_at": "2026-03-31T20:40:08+00:00",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326000405/duos_10k-123125.htm",
+          "authenticated_origin": "https://www.sec.gov",
+          "primary_document_resolved": true,
+          "primary_document": "duos_10k-123125.htm",
+          "form": "10-K",
+          "raw_sha256": "2bdf2c6bbb24c44860e9d1c21e977ce59301f5ec3640d79d68178797e6c4bff6",
+          "normalized_text_sha256": "8f8e2793b2b66f946e611c86224bd35a5ea882e6769ad1abc941a7edd2f5dbbf"
+        }
+      },
+      {
+        "accession": "0001079973-26-001151",
+        "form": "10-Q",
+        "accepted_at": "2026-08-19T20:45:54+00:00",
+        "public_available_at": "2026-08-19T20:45:54+00:00",
+        "primary_document": "duos_10q-063026.htm",
+        "status": "persisted",
+        "document_id": "83866241-1917-434f-b4e2-7188005cabec",
+        "sha256": "7a1d4cb4e97249b43fff0a04402e2f429f9095b983db4afcefe6d7673db53ac5",
+        "object_key": "sec_edgar/7a/7a1d4cb4e97249b43fff0a04402e2f429f9095b983db4afcefe6d7673db53ac5-0001079973-26-001151",
+        "fetch_provenance": {
+          "contract": "sec-targeted-filing-fetch.v1",
+          "source_name": "sec_edgar",
+          "source_type": "sec",
+          "evidence_tier": "tier_1_primary",
+          "provider_id": "0001079973-26-001151",
+          "issuer_cik": "0001396536",
+          "published_at": "2026-08-19T20:45:54+00:00",
+          "accepted_at": "2026-08-19T20:45:54+00:00",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001151/duos_10q-063026.htm",
+          "authenticated_origin": "https://www.sec.gov",
+          "primary_document_resolved": true,
+          "primary_document": "duos_10q-063026.htm",
+          "form": "10-Q",
+          "raw_sha256": "7a1d4cb4e97249b43fff0a04402e2f429f9095b983db4afcefe6d7673db53ac5",
+          "normalized_text_sha256": "5d5d77b54005667667d205bc45b4669f8e359fb3035855dd2e89f4ba8685b5ef"
+        }
+      },
+      {
+        "accession": "0001079973-26-001180",
+        "form": "3",
+        "accepted_at": "2026-08-26T12:51:04+00:00",
+        "public_available_at": "2026-08-26T12:51:04+00:00",
+        "primary_document": "xslF345X06/ownership.xml",
+        "status": "persisted",
+        "document_id": "7f2132e7-e37d-46a5-a7ab-0c69eecee130",
+        "sha256": "ef5c0e0ea7b20ff1ccc8e24cd30a4685255bfd1095634c36e64a93bdf48d9a3e",
+        "object_key": "sec_edgar/ef/ef5c0e0ea7b20ff1ccc8e24cd30a4685255bfd1095634c36e64a93bdf48d9a3e-0001079973-26-001180",
+        "fetch_provenance": {
+          "contract": "sec-targeted-filing-fetch.v1",
+          "source_name": "sec_edgar",
+          "source_type": "sec",
+          "evidence_tier": "tier_1_primary",
+          "provider_id": "0001079973-26-001180",
+          "issuer_cik": "0001396536",
+          "published_at": "2026-08-26T12:51:04+00:00",
+          "accepted_at": "2026-08-26T12:51:04+00:00",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001180/xslF345X06/ownership.xml",
+          "authenticated_origin": "https://www.sec.gov",
+          "primary_document_resolved": true,
+          "primary_document": "xslF345X06/ownership.xml",
+          "form": "3",
+          "raw_sha256": "ef5c0e0ea7b20ff1ccc8e24cd30a4685255bfd1095634c36e64a93bdf48d9a3e",
+          "normalized_text_sha256": "f02de656e4bb2e82339869abaeafe0ff058b8c4716fd7111f4e7b23c4f959d35"
+        }
+      },
+      {
+        "accession": "0001079973-26-001181",
+        "form": "8-K",
+        "accepted_at": "2026-08-26T13:00:15+00:00",
+        "public_available_at": "2026-08-26T13:00:15+00:00",
+        "primary_document": "duot_8k.htm",
+        "status": "persisted",
+        "document_id": "09c071a3-f89a-47a9-a0fe-357502417235",
+        "sha256": "57a0fe7124311522df4e6648363f97bdab0c5045f50f7c1bb24b893e3ffb8e1b",
+        "object_key": "sec_edgar/57/57a0fe7124311522df4e6648363f97bdab0c5045f50f7c1bb24b893e3ffb8e1b-0001079973-26-001181",
+        "fetch_provenance": {
+          "contract": "sec-targeted-filing-fetch.v1",
+          "source_name": "sec_edgar",
+          "source_type": "sec",
+          "evidence_tier": "tier_1_primary",
+          "provider_id": "0001079973-26-001181",
+          "issuer_cik": "0001396536",
+          "published_at": "2026-08-26T13:00:15+00:00",
+          "accepted_at": "2026-08-26T13:00:15+00:00",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001181/duot_8k.htm",
+          "authenticated_origin": "https://www.sec.gov",
+          "primary_document_resolved": true,
+          "primary_document": "duot_8k.htm",
+          "form": "8-K",
+          "raw_sha256": "57a0fe7124311522df4e6648363f97bdab0c5045f50f7c1bb24b893e3ffb8e1b",
+          "normalized_text_sha256": "857ee8ae72945dd3307d80ed707d0e8097a8131712f2e1a14ceeecd982a683ef"
+        }
+      },
+      {
+        "accession": "0001553350-26-000123",
+        "form": "8-K",
+        "accepted_at": "2026-09-16T23:00:18+00:00",
+        "public_available_at": "2026-09-16T23:00:18+00:00",
+        "primary_document": "duot_8k.htm",
+        "status": "persisted",
+        "document_id": "a2896ca4-ccd2-4c8d-b0ab-bd2a9b7f00cc",
+        "sha256": "d2104ef390bb9672516151c8395da71804dad6e7411fdd775efff8c5df8d9656",
+        "object_key": "sec_edgar/d2/d2104ef390bb9672516151c8395da71804dad6e7411fdd775efff8c5df8d9656-0001553350-26-000123",
+        "fetch_provenance": {
+          "contract": "sec-targeted-filing-fetch.v1",
+          "source_name": "sec_edgar",
+          "source_type": "sec",
+          "evidence_tier": "tier_1_primary",
+          "provider_id": "0001553350-26-000123",
+          "issuer_cik": "0001396536",
+          "published_at": "2026-09-16T23:00:18+00:00",
+          "accepted_at": "2026-09-16T23:00:18+00:00",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335026000123/duot_8k.htm",
+          "authenticated_origin": "https://www.sec.gov",
+          "primary_document_resolved": true,
+          "primary_document": "duot_8k.htm",
+          "form": "8-K",
+          "raw_sha256": "d2104ef390bb9672516151c8395da71804dad6e7411fdd775efff8c5df8d9656",
+          "normalized_text_sha256": "83844dd65f2ce1d9b5f0bf9e2d751a6991260cde2bdbf3b10ea4bf20172f23b7"
+        }
+      },
+      {
+        "accession": "0001079973-26-001266",
+        "form": "4",
+        "accepted_at": "2026-09-22T12:00:01+00:00",
+        "public_available_at": "2026-09-22T12:00:01+00:00",
+        "primary_document": "xslF345X06/ownership.xml",
+        "status": "persisted",
+        "document_id": "5c15b979-2f84-4dfd-a302-77358043a610",
+        "sha256": "3972d260223d85b764b6594aa8edb33f672c564d06d9d8bd2bb241df4cf27aa8",
+        "object_key": "sec_edgar/39/3972d260223d85b764b6594aa8edb33f672c564d06d9d8bd2bb241df4cf27aa8-0001079973-26-001266",
+        "fetch_provenance": {
+          "contract": "sec-targeted-filing-fetch.v1",
+          "source_name": "sec_edgar",
+          "source_type": "sec",
+          "evidence_tier": "tier_1_primary",
+          "provider_id": "0001079973-26-001266",
+          "issuer_cik": "0001396536",
+          "published_at": "2026-09-22T12:00:01+00:00",
+          "accepted_at": "2026-09-22T12:00:01+00:00",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001266/xslF345X06/ownership.xml",
+          "authenticated_origin": "https://www.sec.gov",
+          "primary_document_resolved": true,
+          "primary_document": "xslF345X06/ownership.xml",
+          "form": "4",
+          "raw_sha256": "3972d260223d85b764b6594aa8edb33f672c564d06d9d8bd2bb241df4cf27aa8",
+          "normalized_text_sha256": "18b3785ba20c0f6e27d0aea41d899e2cd18cb9c548127ef73cb017dd15b5e595"
+        }
+      },
+      {
+        "accession": "0001553350-26-000136",
+        "form": "4",
+        "accepted_at": "2026-09-23T20:30:09+00:00",
+        "public_available_at": "2026-09-23T20:30:09+00:00",
+        "primary_document": "xslF345X06/ownership.xml",
+        "status": "persisted",
+        "document_id": "f991023b-3291-48dd-8590-93b108f50310",
+        "sha256": "c0a6918f9cb123a63d6825dc4c582721cd3222b0f43d9580570e7706297a7966",
+        "object_key": "sec_edgar/c0/c0a6918f9cb123a63d6825dc4c582721cd3222b0f43d9580570e7706297a7966-0001553350-26-000136",
+        "fetch_provenance": {
+          "contract": "sec-targeted-filing-fetch.v1",
+          "source_name": "sec_edgar",
+          "source_type": "sec",
+          "evidence_tier": "tier_1_primary",
+          "provider_id": "0001553350-26-000136",
+          "issuer_cik": "0001396536",
+          "published_at": "2026-09-23T20:30:09+00:00",
+          "accepted_at": "2026-09-23T20:30:09+00:00",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335026000136/xslF345X06/ownership.xml",
+          "authenticated_origin": "https://www.sec.gov",
+          "primary_document_resolved": true,
+          "primary_document": "xslF345X06/ownership.xml",
+          "form": "4",
+          "raw_sha256": "c0a6918f9cb123a63d6825dc4c582721cd3222b0f43d9580570e7706297a7966",
+          "normalized_text_sha256": "3a2e95f9d3df0a01d6ab68f368dfb50bfe310edcb4bbda81a035e30434f6ab90"
+        }
+      },
+      {
+        "accession": "0001079973-26-001318",
+        "form": "8-K",
+        "accepted_at": "2026-10-05T13:25:12+00:00",
+        "public_available_at": "2026-10-05T13:25:12+00:00",
+        "primary_document": "duot_8k.htm",
+        "status": "persisted",
+        "document_id": "382c8f17-0670-4376-920b-b6b729bd9ac7",
+        "sha256": "6545406426c0c024ce8ff3b0f6415104b01d905456d418e93bf7cbe8d856d501",
+        "object_key": "sec_edgar/65/6545406426c0c024ce8ff3b0f6415104b01d905456d418e93bf7cbe8d856d501-0001079973-26-001318",
+        "fetch_provenance": {
+          "contract": "sec-targeted-filing-fetch.v1",
+          "source_name": "sec_edgar",
+          "source_type": "sec",
+          "evidence_tier": "tier_1_primary",
+          "provider_id": "0001079973-26-001318",
+          "issuer_cik": "0001396536",
+          "published_at": "2026-10-05T13:25:12+00:00",
+          "accepted_at": "2026-10-05T13:25:12+00:00",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001318/duot_8k.htm",
+          "authenticated_origin": "https://www.sec.gov",
+          "primary_document_resolved": true,
+          "primary_document": "duot_8k.htm",
+          "form": "8-K",
+          "raw_sha256": "6545406426c0c024ce8ff3b0f6415104b01d905456d418e93bf7cbe8d856d501",
+          "normalized_text_sha256": "c3c7db5b8671e2284f2cfe129ef15dfd623276548b7f195a8cfd9ba15b8ed67a"
+        }
+      }
+    ],
+    "clock_sources": {
+      "0000000000-07-026194": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2007-05-25T17:59:10.000Z",
+        "accepted_at": "2007-05-25T13:59:10+00:00",
+        "public_available_at": "2008-03-11T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/74/74e7bc8e030cc7517512f61ddb88994169bb0144570991a31cc8555de20fa5d4-0000000000-07-026194",
+        "sha256": "74e7bc8e030cc7517512f61ddb88994169bb0144570991a31cc8555de20fa5d4",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000007026194/0000000000-07-026194.hdr.sgml",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2008/QTR1/master.20080310.idx",
+          "sha256": "2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75",
+          "object_key": "sec_public_release_index/20/2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75-2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75"
+        }
+      },
+      "0000000000-07-027833": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2007-06-06T15:34:31.000Z",
+        "accepted_at": "2007-06-06T11:34:31+00:00",
+        "public_available_at": "2008-03-11T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/87/87d0a8d9945da62da7d9f45b8997cfee53ce5a0791899597a09efeab2359032d-0000000000-07-027833",
+        "sha256": "87d0a8d9945da62da7d9f45b8997cfee53ce5a0791899597a09efeab2359032d",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000007027833/0000000000-07-027833.hdr.sgml",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2008/QTR1/master.20080310.idx",
+          "sha256": "2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75",
+          "object_key": "sec_public_release_index/20/2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75-2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75"
+        }
+      },
+      "0000000000-07-039311": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2007-08-10T23:04:12.000Z",
+        "accepted_at": "2007-08-10T19:04:12+00:00",
+        "public_available_at": "2008-03-11T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/44/44ae1d6bdb556c406a4685a5f5a69e5f393cd5ac1516c0450d0756affcda5a74-0000000000-07-039311",
+        "sha256": "44ae1d6bdb556c406a4685a5f5a69e5f393cd5ac1516c0450d0756affcda5a74",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000007039311/0000000000-07-039311.hdr.sgml",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2008/QTR1/master.20080310.idx",
+          "sha256": "2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75",
+          "object_key": "sec_public_release_index/20/2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75-2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75"
+        }
+      },
+      "0000000000-07-056518": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2007-11-19T21:17:22.000Z",
+        "accepted_at": "2007-11-19T16:17:22+00:00",
+        "public_available_at": "2008-03-11T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/9b/9b126277ab8adc8bff39b80f33a9364e8df0bb5a0a258b7ea162ab1bd0011c5d-0000000000-07-056518",
+        "sha256": "9b126277ab8adc8bff39b80f33a9364e8df0bb5a0a258b7ea162ab1bd0011c5d",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000007056518/0000000000-07-056518.hdr.sgml",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2008/QTR1/master.20080310.idx",
+          "sha256": "2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75",
+          "object_key": "sec_public_release_index/20/2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75-2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75"
+        }
+      },
+      "0000000000-08-005084": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2008-01-30T02:04:48.000Z",
+        "accepted_at": "2008-01-29T21:04:48+00:00",
+        "public_available_at": "2008-03-11T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/4b/4b1919525b663b6a30b6109cc1a5a25cc03a1abd616986fb08c319e7742fc7d4-0000000000-08-005084",
+        "sha256": "4b1919525b663b6a30b6109cc1a5a25cc03a1abd616986fb08c319e7742fc7d4",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000008005084/0000000000-08-005084.hdr.sgml",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2008/QTR1/master.20080310.idx",
+          "sha256": "2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75",
+          "object_key": "sec_public_release_index/20/2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75-2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75"
+        }
+      },
+      "0001264931-08-000008": {
+        "form": "CORRESP",
+        "api_accepted_at": "2008-01-25T02:45:56.000Z",
+        "accepted_at": "2008-01-24T21:45:56+00:00",
+        "public_available_at": "2008-03-11T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/4c/4c6dc79042448184f811bdf3d33bd7066fa416b7276ac66319f8566821a84c7b-0001264931-08-000008",
+        "sha256": "4c6dc79042448184f811bdf3d33bd7066fa416b7276ac66319f8566821a84c7b",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000126493108000008/0001264931-08-000008.hdr.sgml",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2008/QTR1/master.20080310.idx",
+          "sha256": "2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75",
+          "object_key": "sec_public_release_index/20/2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75-2082ba32ecbc981cee4384a3e656cad03e2c6cb16613049bf14030609c485e75"
+        }
+      },
+      "0000000000-17-003169": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2017-01-31T00:08:57.000Z",
+        "accepted_at": "2017-01-30T19:08:57+00:00",
+        "public_available_at": "2017-03-09T05:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/f3/f31b2488dbdff9cd818201c9933be5237e79cfd90eedb66f1d5957c51fba29c3-0000000000-17-003169",
+        "sha256": "f31b2488dbdff9cd818201c9933be5237e79cfd90eedb66f1d5957c51fba29c3",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000017003169/0000000000-17-003169-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2017/QTR1/master.20170308.idx",
+          "sha256": "d61da1fd357b69a73ca16962711dc92ecde68d8c2933a9a9e80a4a9cc0dc055a",
+          "object_key": "sec_public_release_index/d6/d61da1fd357b69a73ca16962711dc92ecde68d8c2933a9a9e80a4a9cc0dc055a-d61da1fd357b69a73ca16962711dc92ecde68d8c2933a9a9e80a4a9cc0dc055a"
+        }
+      },
+      "0000000000-17-003975": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2017-02-04T02:12:38.000Z",
+        "accepted_at": "2017-02-03T21:12:38+00:00",
+        "public_available_at": "2017-03-09T05:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/f1/f109221460dbd583cd733035f17a394912d9915be08293a297cd7756e67ac46d-0000000000-17-003975",
+        "sha256": "f109221460dbd583cd733035f17a394912d9915be08293a297cd7756e67ac46d",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000017003975/0000000000-17-003975-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2017/QTR1/master.20170308.idx",
+          "sha256": "d61da1fd357b69a73ca16962711dc92ecde68d8c2933a9a9e80a4a9cc0dc055a",
+          "object_key": "sec_public_release_index/d6/d61da1fd357b69a73ca16962711dc92ecde68d8c2933a9a9e80a4a9cc0dc055a-d61da1fd357b69a73ca16962711dc92ecde68d8c2933a9a9e80a4a9cc0dc055a"
+        }
+      },
+      "0000000000-17-045346": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2017-12-29T20:38:58.000Z",
+        "accepted_at": "2017-12-29T15:38:58+00:00",
+        "public_available_at": "2018-01-31T05:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/54/548f98278235c65a2ec7fe5c4fde43ea956f72cf083567b3223de566cfef9003-0000000000-17-045346",
+        "sha256": "548f98278235c65a2ec7fe5c4fde43ea956f72cf083567b3223de566cfef9003",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000017045346/0000000000-17-045346-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2018/QTR1/master.20180130.idx",
+          "sha256": "5f8035fa42681f3ae778dc9a5cdfffd4ab272a7d4330da99cea7a677443b9e39",
+          "object_key": "sec_public_release_index/5f/5f8035fa42681f3ae778dc9a5cdfffd4ab272a7d4330da99cea7a677443b9e39-5f8035fa42681f3ae778dc9a5cdfffd4ab272a7d4330da99cea7a677443b9e39"
+        }
+      },
+      "0001553350-17-001454": {
+        "form": "CORRESP",
+        "api_accepted_at": "2017-12-29T23:40:08.000Z",
+        "accepted_at": "2017-12-29T18:40:08+00:00",
+        "public_available_at": "2018-01-31T05:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/e8/e83ce656c19a1b59ac231377871da7532004645569804347bbaeeb8376d2a24b-0001553350-17-001454",
+        "sha256": "e83ce656c19a1b59ac231377871da7532004645569804347bbaeeb8376d2a24b",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335017001454/0001553350-17-001454-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2018/QTR1/master.20180130.idx",
+          "sha256": "5f8035fa42681f3ae778dc9a5cdfffd4ab272a7d4330da99cea7a677443b9e39",
+          "object_key": "sec_public_release_index/5f/5f8035fa42681f3ae778dc9a5cdfffd4ab272a7d4330da99cea7a677443b9e39-5f8035fa42681f3ae778dc9a5cdfffd4ab272a7d4330da99cea7a677443b9e39"
+        }
+      },
+      "0001553350-17-001456": {
+        "form": "CORRESP",
+        "api_accepted_at": "2017-12-30T00:20:26.000Z",
+        "accepted_at": "2017-12-29T19:20:26+00:00",
+        "public_available_at": "2018-01-31T05:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/2b/2b9cd54cc0a514fd00f904a0a510d806ace9b0fd27d40624bed41cb328d0d65a-0001553350-17-001456",
+        "sha256": "2b9cd54cc0a514fd00f904a0a510d806ace9b0fd27d40624bed41cb328d0d65a",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335017001456/0001553350-17-001456-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2018/QTR1/master.20180130.idx",
+          "sha256": "5f8035fa42681f3ae778dc9a5cdfffd4ab272a7d4330da99cea7a677443b9e39",
+          "object_key": "sec_public_release_index/5f/5f8035fa42681f3ae778dc9a5cdfffd4ab272a7d4330da99cea7a677443b9e39-5f8035fa42681f3ae778dc9a5cdfffd4ab272a7d4330da99cea7a677443b9e39"
+        }
+      },
+      "0001553350-18-000285": {
+        "form": "10-K",
+        "api_accepted_at": "2018-04-03T00:36:22.000Z",
+        "accepted_at": "2018-04-02T20:36:22+00:00",
+        "public_available_at": "2018-04-02T20:36:22+00:00",
+        "public_availability_basis": "sec_acceptance_header",
+        "object_key": "sec_index_header/da/da9a6b692d93ee2cf8ae350d2059d341adc55de08ed127fd9f10f1de422b3430-0001553350-18-000285",
+        "sha256": "da9a6b692d93ee2cf8ae350d2059d341adc55de08ed127fd9f10f1de422b3430",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335018000285/0001553350-18-000285-index-headers.html"
+      },
+      "0000000000-19-016478": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2019-12-17T23:38:42.000Z",
+        "accepted_at": "2019-12-17T18:38:42+00:00",
+        "public_available_at": "2020-03-13T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/35/35b3a93a3b944288912063eba14877f2d47d5209aca51b30bbf1e5f8b856344a-0000000000-19-016478",
+        "sha256": "35b3a93a3b944288912063eba14877f2d47d5209aca51b30bbf1e5f8b856344a",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000019016478/0000000000-19-016478-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2020/QTR1/master.20200312.idx",
+          "sha256": "fecdb5dc213451abd7031124ec16395a3da5b035d7a756586e35bd06666bcc02",
+          "object_key": "sec_public_release_index/fe/fecdb5dc213451abd7031124ec16395a3da5b035d7a756586e35bd06666bcc02-fecdb5dc213451abd7031124ec16395a3da5b035d7a756586e35bd06666bcc02"
+        }
+      },
+      "0001553350-20-000133": {
+        "form": "CORRESP",
+        "api_accepted_at": "2020-02-10T22:40:18.000Z",
+        "accepted_at": "2020-02-10T17:40:18+00:00",
+        "public_available_at": "2020-03-13T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/d1/d1160b50afbfd200116ac003a87f237f16f6ddb14ad3d754da9aad32f3142064-0001553350-20-000133",
+        "sha256": "d1160b50afbfd200116ac003a87f237f16f6ddb14ad3d754da9aad32f3142064",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335020000133/0001553350-20-000133-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2020/QTR1/master.20200312.idx",
+          "sha256": "fecdb5dc213451abd7031124ec16395a3da5b035d7a756586e35bd06666bcc02",
+          "object_key": "sec_public_release_index/fe/fecdb5dc213451abd7031124ec16395a3da5b035d7a756586e35bd06666bcc02-fecdb5dc213451abd7031124ec16395a3da5b035d7a756586e35bd06666bcc02"
+        }
+      },
+      "0001553350-20-000134": {
+        "form": "CORRESP",
+        "api_accepted_at": "2020-02-10T22:41:11.000Z",
+        "accepted_at": "2020-02-10T17:41:11+00:00",
+        "public_available_at": "2020-03-13T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/36/36b9ea6f19491929138ddc03e93cb10b963101eb3c977306e3c8a6d671b13502-0001553350-20-000134",
+        "sha256": "36b9ea6f19491929138ddc03e93cb10b963101eb3c977306e3c8a6d671b13502",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335020000134/0001553350-20-000134-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2020/QTR1/master.20200312.idx",
+          "sha256": "fecdb5dc213451abd7031124ec16395a3da5b035d7a756586e35bd06666bcc02",
+          "object_key": "sec_public_release_index/fe/fecdb5dc213451abd7031124ec16395a3da5b035d7a756586e35bd06666bcc02-fecdb5dc213451abd7031124ec16395a3da5b035d7a756586e35bd06666bcc02"
+        }
+      },
+      "0000000000-20-002490": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2020-03-23T17:54:15.000Z",
+        "accepted_at": "2020-03-23T13:54:15+00:00",
+        "public_available_at": "2020-06-23T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/9c/9ccfb2a4efbb2cb98c8fdaeb59b4f7c4d636febde9d132d353207c0c90ec66c8-0000000000-20-002490",
+        "sha256": "9ccfb2a4efbb2cb98c8fdaeb59b4f7c4d636febde9d132d353207c0c90ec66c8",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000020002490/0000000000-20-002490-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2020/QTR2/master.20200622.idx",
+          "sha256": "a73921d3e8eaa33e9e98b3f845b33d641bc8d99401c9d5de128e5351f77b6a01",
+          "object_key": "sec_public_release_index/a7/a73921d3e8eaa33e9e98b3f845b33d641bc8d99401c9d5de128e5351f77b6a01-a73921d3e8eaa33e9e98b3f845b33d641bc8d99401c9d5de128e5351f77b6a01"
+        }
+      },
+      "0001553350-20-000483": {
+        "form": "CORRESP",
+        "api_accepted_at": "2020-05-21T21:08:55.000Z",
+        "accepted_at": "2020-05-21T17:08:55+00:00",
+        "public_available_at": "2020-06-23T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/fb/fb7721fbdfa2a88b8dd6889695ccca28cd1a59d1ee53447f8e4bd32f4eb6051d-0001553350-20-000483",
+        "sha256": "fb7721fbdfa2a88b8dd6889695ccca28cd1a59d1ee53447f8e4bd32f4eb6051d",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335020000483/0001553350-20-000483-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2020/QTR2/master.20200622.idx",
+          "sha256": "a73921d3e8eaa33e9e98b3f845b33d641bc8d99401c9d5de128e5351f77b6a01",
+          "object_key": "sec_public_release_index/a7/a73921d3e8eaa33e9e98b3f845b33d641bc8d99401c9d5de128e5351f77b6a01-a73921d3e8eaa33e9e98b3f845b33d641bc8d99401c9d5de128e5351f77b6a01"
+        }
+      },
+      "0000000000-21-006387": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2021-05-20T19:30:05.000Z",
+        "accepted_at": "2021-05-20T15:30:05+00:00",
+        "public_available_at": "2021-07-02T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/fe/feb75336eed32cd948fb102b08c95fe8f273e190500f9c21442508dec49b5999-0000000000-21-006387",
+        "sha256": "feb75336eed32cd948fb102b08c95fe8f273e190500f9c21442508dec49b5999",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000021006387/0000000000-21-006387-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2021/QTR3/master.20210701.idx",
+          "sha256": "bad0619f05b8c85d673941d40dd8b2577f672736c1241a90320d5d351820a1b0",
+          "object_key": "sec_public_release_index/ba/bad0619f05b8c85d673941d40dd8b2577f672736c1241a90320d5d351820a1b0-bad0619f05b8c85d673941d40dd8b2577f672736c1241a90320d5d351820a1b0"
+        }
+      },
+      "0001079973-21-000453": {
+        "form": "CORRESP",
+        "api_accepted_at": "2021-06-02T22:15:05.000Z",
+        "accepted_at": "2021-06-02T18:15:05+00:00",
+        "public_available_at": "2021-07-02T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/77/77df0ae9dd00d4d7d9788a8035b3c8d2491a7b828fbc7eac9f8b08545571f1f5-0001079973-21-000453",
+        "sha256": "77df0ae9dd00d4d7d9788a8035b3c8d2491a7b828fbc7eac9f8b08545571f1f5",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997321000453/0001079973-21-000453-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2021/QTR3/master.20210701.idx",
+          "sha256": "bad0619f05b8c85d673941d40dd8b2577f672736c1241a90320d5d351820a1b0",
+          "object_key": "sec_public_release_index/ba/bad0619f05b8c85d673941d40dd8b2577f672736c1241a90320d5d351820a1b0-bad0619f05b8c85d673941d40dd8b2577f672736c1241a90320d5d351820a1b0"
+        }
+      },
+      "0000000000-22-013267": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2022-12-09T17:30:17.000Z",
+        "accepted_at": "2022-12-09T12:30:17+00:00",
+        "public_available_at": "2023-03-15T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/c7/c7b3baa4808e1961b55dc5d92256e41bdea948c236599b9cfd84e16eb79b7ba8-0000000000-22-013267",
+        "sha256": "c7b3baa4808e1961b55dc5d92256e41bdea948c236599b9cfd84e16eb79b7ba8",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000022013267/0000000000-22-013267-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2023/QTR1/master.20230314.idx",
+          "sha256": "8f8806c76cf1cd50b04d4e6aa4877bfe52b874224aaefc049ba8f4906111467d",
+          "object_key": "sec_public_release_index/8f/8f8806c76cf1cd50b04d4e6aa4877bfe52b874224aaefc049ba8f4906111467d-8f8806c76cf1cd50b04d4e6aa4877bfe52b874224aaefc049ba8f4906111467d"
+        }
+      },
+      "0001553350-23-000106": {
+        "form": "CORRESP",
+        "api_accepted_at": "2023-02-14T00:08:22.000Z",
+        "accepted_at": "2023-02-13T19:08:22+00:00",
+        "public_available_at": "2023-03-15T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/85/85d6037c6d1013406270a3805e74537716a7479bf6d657cf246ed94aa21ed4c7-0001553350-23-000106",
+        "sha256": "85d6037c6d1013406270a3805e74537716a7479bf6d657cf246ed94aa21ed4c7",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335023000106/0001553350-23-000106-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2023/QTR1/master.20230314.idx",
+          "sha256": "8f8806c76cf1cd50b04d4e6aa4877bfe52b874224aaefc049ba8f4906111467d",
+          "object_key": "sec_public_release_index/8f/8f8806c76cf1cd50b04d4e6aa4877bfe52b874224aaefc049ba8f4906111467d-8f8806c76cf1cd50b04d4e6aa4877bfe52b874224aaefc049ba8f4906111467d"
+        }
+      },
+      "0000000000-23-006555": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2023-06-20T16:30:07.000Z",
+        "accepted_at": "2023-06-20T12:30:07+00:00",
+        "public_available_at": "2023-07-21T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/63/632e433a878c0cf1ad59970a3f71e318af10472964ef99f927372e2b5bf4e5c4-0000000000-23-006555",
+        "sha256": "632e433a878c0cf1ad59970a3f71e318af10472964ef99f927372e2b5bf4e5c4",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000023006555/0000000000-23-006555-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2023/QTR3/master.20230720.idx",
+          "sha256": "eedb90eeb2c3067b050cbce1b83ed2f6739db77726d8726eeda10ed758eb2a0b",
+          "object_key": "sec_public_release_index/ee/eedb90eeb2c3067b050cbce1b83ed2f6739db77726d8726eeda10ed758eb2a0b-eedb90eeb2c3067b050cbce1b83ed2f6739db77726d8726eeda10ed758eb2a0b"
+        }
+      },
+      "0001553350-23-000328": {
+        "form": "CORRESP",
+        "api_accepted_at": "2023-06-20T19:23:15.000Z",
+        "accepted_at": "2023-06-20T15:23:15+00:00",
+        "public_available_at": "2023-07-21T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/39/394858630ae6c0bba71805019fe60e605dea0502e5bea36deef03e916ac668da-0001553350-23-000328",
+        "sha256": "394858630ae6c0bba71805019fe60e605dea0502e5bea36deef03e916ac668da",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335023000328/0001553350-23-000328-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2023/QTR3/master.20230720.idx",
+          "sha256": "eedb90eeb2c3067b050cbce1b83ed2f6739db77726d8726eeda10ed758eb2a0b",
+          "object_key": "sec_public_release_index/ee/eedb90eeb2c3067b050cbce1b83ed2f6739db77726d8726eeda10ed758eb2a0b-eedb90eeb2c3067b050cbce1b83ed2f6739db77726d8726eeda10ed758eb2a0b"
+        }
+      },
+      "0000000000-23-007824": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2023-07-22T02:30:05.000Z",
+        "accepted_at": "2023-07-21T22:30:05+00:00",
+        "public_available_at": "2023-09-08T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/26/26f54e02501e5d41bf10104c0f6623142a843b5d3d22420e37089fe882414290-0000000000-23-007824",
+        "sha256": "26f54e02501e5d41bf10104c0f6623142a843b5d3d22420e37089fe882414290",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000023007824/0000000000-23-007824-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2023/QTR3/master.20230907.idx",
+          "sha256": "26ba8f8650dc6992544b84f80d131c81c04f34c7a188dc4ecf6ae0cd8e0158c2",
+          "object_key": "sec_public_release_index/26/26ba8f8650dc6992544b84f80d131c81c04f34c7a188dc4ecf6ae0cd8e0158c2-26ba8f8650dc6992544b84f80d131c81c04f34c7a188dc4ecf6ae0cd8e0158c2"
+        }
+      },
+      "0001079973-23-001073": {
+        "form": "CORRESP",
+        "api_accepted_at": "2023-08-08T18:02:10.000Z",
+        "accepted_at": "2023-08-08T14:02:10+00:00",
+        "public_available_at": "2023-09-08T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/42/4297cfc65be2919b07b55fbc993d0b5f7327c0ddc0edd90776885267b1b90ea3-0001079973-23-001073",
+        "sha256": "4297cfc65be2919b07b55fbc993d0b5f7327c0ddc0edd90776885267b1b90ea3",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997323001073/0001079973-23-001073-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2023/QTR3/master.20230907.idx",
+          "sha256": "26ba8f8650dc6992544b84f80d131c81c04f34c7a188dc4ecf6ae0cd8e0158c2",
+          "object_key": "sec_public_release_index/26/26ba8f8650dc6992544b84f80d131c81c04f34c7a188dc4ecf6ae0cd8e0158c2-26ba8f8650dc6992544b84f80d131c81c04f34c7a188dc4ecf6ae0cd8e0158c2"
+        }
+      },
+      "0000000000-24-000265": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2024-01-09T02:36:07.000Z",
+        "accepted_at": "2024-01-08T21:36:07+00:00",
+        "public_available_at": "2024-03-15T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/a5/a5ea2e1f9b2b2cf35da987d703ac82ab383be9c0f229afe3d849346b401e40b7-0000000000-24-000265",
+        "sha256": "a5ea2e1f9b2b2cf35da987d703ac82ab383be9c0f229afe3d849346b401e40b7",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000024000265/0000000000-24-000265-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2024/QTR1/master.20240314.idx",
+          "sha256": "aba8cc484d5da6cf36b428f281fcbb5025674c9e7530b6916f2bb4da7438c172",
+          "object_key": "sec_public_release_index/ab/aba8cc484d5da6cf36b428f281fcbb5025674c9e7530b6916f2bb4da7438c172-aba8cc484d5da6cf36b428f281fcbb5025674c9e7530b6916f2bb4da7438c172"
+        }
+      },
+      "0001079973-24-000222": {
+        "form": "CORRESP",
+        "api_accepted_at": "2024-02-13T17:50:37.000Z",
+        "accepted_at": "2024-02-13T12:50:37+00:00",
+        "public_available_at": "2024-03-15T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/9a/9a450b5b912d7185daa3c700b0dbaa0be234f7d8c643e4c8d2ee1f2b017e30ad-0001079973-24-000222",
+        "sha256": "9a450b5b912d7185daa3c700b0dbaa0be234f7d8c643e4c8d2ee1f2b017e30ad",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997324000222/0001079973-24-000222-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2024/QTR1/master.20240314.idx",
+          "sha256": "aba8cc484d5da6cf36b428f281fcbb5025674c9e7530b6916f2bb4da7438c172",
+          "object_key": "sec_public_release_index/ab/aba8cc484d5da6cf36b428f281fcbb5025674c9e7530b6916f2bb4da7438c172-aba8cc484d5da6cf36b428f281fcbb5025674c9e7530b6916f2bb4da7438c172"
+        }
+      },
+      "0000000000-24-004246": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2024-04-18T20:36:07.000Z",
+        "accepted_at": "2024-04-18T16:36:07+00:00",
+        "public_available_at": "2024-05-22T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/b5/b5d1e8d53aef0a37523a39633f221dc3e42e70fb90a2069c0825e2dffc533683-0000000000-24-004246",
+        "sha256": "b5d1e8d53aef0a37523a39633f221dc3e42e70fb90a2069c0825e2dffc533683",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000024004246/0000000000-24-004246-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2024/QTR2/master.20240521.idx",
+          "sha256": "8c9a02de601aa4647907b7287552f606d690632841681c3ec07b9e83efb85005",
+          "object_key": "sec_public_release_index/8c/8c9a02de601aa4647907b7287552f606d690632841681c3ec07b9e83efb85005-8c9a02de601aa4647907b7287552f606d690632841681c3ec07b9e83efb85005"
+        }
+      },
+      "0001079973-24-000557": {
+        "form": "CORRESP",
+        "api_accepted_at": "2024-04-19T00:05:04.000Z",
+        "accepted_at": "2024-04-18T20:05:04+00:00",
+        "public_available_at": "2024-05-22T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/6f/6f648715bec238fc2b9b3fab9a6ed276ff0e2900d5ed87001a64e82069aa78d4-0001079973-24-000557",
+        "sha256": "6f648715bec238fc2b9b3fab9a6ed276ff0e2900d5ed87001a64e82069aa78d4",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997324000557/0001079973-24-000557-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2024/QTR2/master.20240521.idx",
+          "sha256": "8c9a02de601aa4647907b7287552f606d690632841681c3ec07b9e83efb85005",
+          "object_key": "sec_public_release_index/8c/8c9a02de601aa4647907b7287552f606d690632841681c3ec07b9e83efb85005-8c9a02de601aa4647907b7287552f606d690632841681c3ec07b9e83efb85005"
+        }
+      },
+      "0001079973-24-001587": {
+        "form": "10-Q",
+        "api_accepted_at": "2024-11-20T02:30:27.000Z",
+        "accepted_at": "2024-11-19T21:30:27+00:00",
+        "public_available_at": "2024-11-19T21:30:27+00:00",
+        "public_availability_basis": "sec_acceptance_header",
+        "object_key": "sec_index_header/ef/ef4efa64388772892631022ce11b8462203c83ce2998e69cf27a87d2ab303793-0001079973-24-001587",
+        "sha256": "ef4efa64388772892631022ce11b8462203c83ce2998e69cf27a87d2ab303793",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997324001587/0001079973-24-001587-index-headers.html"
+      },
+      "0000000000-25-007507": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2025-07-16T23:36:07.000Z",
+        "accepted_at": "2025-07-16T19:36:07+00:00",
+        "public_available_at": "2025-08-20T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/17/170ce6ae2067a2d7f8f53c86a42539b759d9c08c4b7f4c87d2fff7dea09a89b7-0000000000-25-007507",
+        "sha256": "170ce6ae2067a2d7f8f53c86a42539b759d9c08c4b7f4c87d2fff7dea09a89b7",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000025007507/0000000000-25-007507-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2025/QTR3/master.20250819.idx",
+          "sha256": "2ec1f282b3df9bd89fdab2ddbfb157231d6fdbd53ce564c57b7862d57fd43f22",
+          "object_key": "sec_public_release_index/2e/2ec1f282b3df9bd89fdab2ddbfb157231d6fdbd53ce564c57b7862d57fd43f22-2ec1f282b3df9bd89fdab2ddbfb157231d6fdbd53ce564c57b7862d57fd43f22"
+        }
+      },
+      "0001553350-25-000086": {
+        "form": "CORRESP",
+        "api_accepted_at": "2025-07-19T00:15:03.000Z",
+        "accepted_at": "2025-07-18T20:15:03+00:00",
+        "public_available_at": "2025-08-20T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/e5/e58be47fed1380c38a5f971e1a4fb2199fdb497c0ca03c6dd2c57dc9323ff349-0001553350-25-000086",
+        "sha256": "e58be47fed1380c38a5f971e1a4fb2199fdb497c0ca03c6dd2c57dc9323ff349",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335025000086/0001553350-25-000086-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2025/QTR3/master.20250819.idx",
+          "sha256": "2ec1f282b3df9bd89fdab2ddbfb157231d6fdbd53ce564c57b7862d57fd43f22",
+          "object_key": "sec_public_release_index/2e/2ec1f282b3df9bd89fdab2ddbfb157231d6fdbd53ce564c57b7862d57fd43f22-2ec1f282b3df9bd89fdab2ddbfb157231d6fdbd53ce564c57b7862d57fd43f22"
+        }
+      },
+      "0001079973-26-000405": {
+        "form": "10-K",
+        "api_accepted_at": "2026-04-01T00:40:08.000Z",
+        "accepted_at": "2026-03-31T20:40:08+00:00",
+        "public_available_at": "2026-03-31T20:40:08+00:00",
+        "public_availability_basis": "sec_acceptance_header",
+        "object_key": "sec_index_header/25/252e7c9aa04f92d6d885c372ca4aad8a0eb4951dd0dbb267a2276ada29041250-0001079973-26-000405",
+        "sha256": "252e7c9aa04f92d6d885c372ca4aad8a0eb4951dd0dbb267a2276ada29041250",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326000405/0001079973-26-000405-index-headers.html"
+      },
+      "0000000000-26-001426": {
+        "form": "UPLOAD",
+        "api_accepted_at": "2026-02-11T23:00:18.000Z",
+        "accepted_at": "2026-02-11T18:00:18+00:00",
+        "public_available_at": "2026-05-07T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/80/80f964b6056e0de9f645c396536a073c7cc51aefc41ce9bc714b2e6e9e6fe60c-0000000000-26-001426",
+        "sha256": "80f964b6056e0de9f645c396536a073c7cc51aefc41ce9bc714b2e6e9e6fe60c",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000000000026001426/0000000000-26-001426-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR2/master.20260506.idx",
+          "sha256": "c72a8ae9c5e105098e09eb46d24812bfa42a3b60e7c4c08ea02688eb59cc91a6",
+          "object_key": "sec_public_release_index/c7/c72a8ae9c5e105098e09eb46d24812bfa42a3b60e7c4c08ea02688eb59cc91a6-c72a8ae9c5e105098e09eb46d24812bfa42a3b60e7c4c08ea02688eb59cc91a6"
+        }
+      },
+      "0001079973-26-000192": {
+        "form": "CORRESP",
+        "api_accepted_at": "2026-02-12T02:30:02.000Z",
+        "accepted_at": "2026-02-11T21:30:02+00:00",
+        "public_available_at": "2026-05-07T04:00:00+00:00",
+        "public_availability_basis": "sec_daily_public_release_next_midnight_et",
+        "object_key": "sec_index_header/21/21b6ca4ab45eb77b9054409eabcb4e9b2a80b9eafc4c2ae04d6c947e9ced114b-0001079973-26-000192",
+        "sha256": "21b6ca4ab45eb77b9054409eabcb4e9b2a80b9eafc4c2ae04d6c947e9ced114b",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326000192/0001079973-26-000192-index-headers.html",
+        "public_release_index": {
+          "authenticated_origin": "https://www.sec.gov",
+          "source_url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR2/master.20260506.idx",
+          "sha256": "c72a8ae9c5e105098e09eb46d24812bfa42a3b60e7c4c08ea02688eb59cc91a6",
+          "object_key": "sec_public_release_index/c7/c72a8ae9c5e105098e09eb46d24812bfa42a3b60e7c4c08ea02688eb59cc91a6-c72a8ae9c5e105098e09eb46d24812bfa42a3b60e7c4c08ea02688eb59cc91a6"
+        }
+      },
+      "0001079973-26-001150": {
+        "form": "8-K",
+        "api_accepted_at": "2026-08-20T00:40:15.000Z",
+        "accepted_at": "2026-08-19T20:40:15+00:00",
+        "public_available_at": "2026-08-19T20:40:15+00:00",
+        "public_availability_basis": "sec_acceptance_header",
+        "object_key": "sec_index_header/a5/a54f6a9f59f6a8dfbf10f58271802b69d9ac506dcd97c0ddd7164b41d799963a-0001079973-26-001150",
+        "sha256": "a54f6a9f59f6a8dfbf10f58271802b69d9ac506dcd97c0ddd7164b41d799963a",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001150/0001079973-26-001150-index-headers.html"
+      },
+      "0001079973-26-001151": {
+        "form": "10-Q",
+        "api_accepted_at": "2026-08-20T00:45:54.000Z",
+        "accepted_at": "2026-08-19T20:45:54+00:00",
+        "public_available_at": "2026-08-19T20:45:54+00:00",
+        "public_availability_basis": "sec_acceptance_header",
+        "object_key": "sec_index_header/10/10c41cf0b4544efacb76538e45887d0a6764321162a891fc990d7ae1ea675ead-0001079973-26-001151",
+        "sha256": "10c41cf0b4544efacb76538e45887d0a6764321162a891fc990d7ae1ea675ead",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001151/0001079973-26-001151-index-headers.html"
+      },
+      "0001079973-26-001180": {
+        "form": "3",
+        "api_accepted_at": "2026-08-26T16:51:04.000Z",
+        "accepted_at": "2026-08-26T12:51:04+00:00",
+        "public_available_at": "2026-08-26T12:51:04+00:00",
+        "public_availability_basis": "sec_acceptance_header",
+        "object_key": "sec_index_header/b6/b6b15ed1c1f3141308df591dba733ce9632a3839d4e2c94663458da2b8bbb828-0001079973-26-001180",
+        "sha256": "b6b15ed1c1f3141308df591dba733ce9632a3839d4e2c94663458da2b8bbb828",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001180/0001079973-26-001180-index-headers.html"
+      },
+      "0001079973-26-001181": {
+        "form": "8-K",
+        "api_accepted_at": "2026-08-26T17:00:15.000Z",
+        "accepted_at": "2026-08-26T13:00:15+00:00",
+        "public_available_at": "2026-08-26T13:00:15+00:00",
+        "public_availability_basis": "sec_acceptance_header",
+        "object_key": "sec_index_header/15/150446af2195c7b8d831b10baf6b7c0374df899ec015ce8ec5b585d114194f2d-0001079973-26-001181",
+        "sha256": "150446af2195c7b8d831b10baf6b7c0374df899ec015ce8ec5b585d114194f2d",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001181/0001079973-26-001181-index-headers.html"
+      },
+      "0001553350-26-000123": {
+        "form": "8-K",
+        "api_accepted_at": "2026-09-17T03:00:18.000Z",
+        "accepted_at": "2026-09-16T23:00:18+00:00",
+        "public_available_at": "2026-09-16T23:00:18+00:00",
+        "public_availability_basis": "sec_acceptance_header",
+        "object_key": "sec_index_header/1c/1c6975a0c5ad745d9cea2da2f98a55f947d899bb63a29a3ec32c5928b15fd448-0001553350-26-000123",
+        "sha256": "1c6975a0c5ad745d9cea2da2f98a55f947d899bb63a29a3ec32c5928b15fd448",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335026000123/0001553350-26-000123-index-headers.html"
+      },
+      "0001079973-26-001266": {
+        "form": "4",
+        "api_accepted_at": "2026-09-22T16:00:01.000Z",
+        "accepted_at": "2026-09-22T12:00:01+00:00",
+        "public_available_at": "2026-09-22T12:00:01+00:00",
+        "public_availability_basis": "sec_acceptance_header",
+        "object_key": "sec_index_header/79/791a1506e7034d34d8235a8efe1c3a004c19c2028464250648341368ec376e04-0001079973-26-001266",
+        "sha256": "791a1506e7034d34d8235a8efe1c3a004c19c2028464250648341368ec376e04",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001266/0001079973-26-001266-index-headers.html"
+      },
+      "0001553350-26-000136": {
+        "form": "4",
+        "api_accepted_at": "2026-09-24T00:30:09.000Z",
+        "accepted_at": "2026-09-23T20:30:09+00:00",
+        "public_available_at": "2026-09-23T20:30:09+00:00",
+        "public_availability_basis": "sec_acceptance_header",
+        "object_key": "sec_index_header/12/122f220a23263814314d457028f8be378181f9c760cfc60d596a714e37a6f9e7-0001553350-26-000136",
+        "sha256": "122f220a23263814314d457028f8be378181f9c760cfc60d596a714e37a6f9e7",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000155335026000136/0001553350-26-000136-index-headers.html"
+      },
+      "0001079973-26-001318": {
+        "form": "8-K",
+        "api_accepted_at": "2026-10-05T17:25:12.000Z",
+        "accepted_at": "2026-10-05T13:25:12+00:00",
+        "public_available_at": "2026-10-05T13:25:12+00:00",
+        "public_availability_basis": "sec_acceptance_header",
+        "object_key": "sec_index_header/88/8888367e0c808507efd82dffd45f9272d2aa8cefb8f796ca6fbb47156312c498-0001079973-26-001318",
+        "sha256": "8888367e0c808507efd82dffd45f9272d2aa8cefb8f796ca6fbb47156312c498",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001318/0001079973-26-001318-index-headers.html"
+      }
+    },
+    "complete": false,
+    "incomplete_reason": "unresolved_filings:0001553350-18-000285",
+    "manifest_hash": "71ca18196cf4645a8a055638b3c2a37c19118c3e69492afe57378b11747e5a3d"
+  },
+  "submissions": {
+    "cik": "0001396536",
+    "filings": {
+      "recent": {
+        "accessionNumber": [
+          "0001553350-18-000285",
+          "0001079973-24-001587",
+          "0001079973-26-000405",
+          "0001079973-26-001151",
+          "0001079973-26-001180",
+          "0001079973-26-001181",
+          "0001553350-26-000123",
+          "0001079973-26-001266",
+          "0001553350-26-000136",
+          "0001079973-26-001318"
+        ],
+        "form": [
+          "10-K",
+          "10-Q",
+          "10-K",
+          "10-Q",
+          "3",
+          "8-K",
+          "8-K",
+          "4",
+          "4",
+          "8-K"
+        ],
+        "acceptanceDateTime": [
+          "2018-04-02T20:36:22+00:00",
+          "2024-11-19T21:30:27+00:00",
+          "2026-03-31T20:40:08+00:00",
+          "2026-08-19T20:45:54+00:00",
+          "2026-08-26T12:51:04+00:00",
+          "2026-08-26T13:00:15+00:00",
+          "2026-09-16T23:00:18+00:00",
+          "2026-09-22T12:00:01+00:00",
+          "2026-09-23T20:30:09+00:00",
+          "2026-10-05T13:25:12+00:00"
+        ],
+        "primaryDocument": [
+          "duot_10k.htm",
+          "duot_10q-093024.htm",
+          "duos_10k-123125.htm",
+          "duos_10q-063026.htm",
+          "xslF345X06/ownership.xml",
+          "duot_8k.htm",
+          "duot_8k.htm",
+          "xslF345X06/ownership.xml",
+          "xslF345X06/ownership.xml",
+          "duot_8k.htm"
+        ]
+      }
+    }
+  },
+  "sibling_expected": {
+    "CRI": [
+      "0001060822-26-000016",
+      "0001060822-26-000109"
+    ],
+    "GIII": [
+      "0001104659-26-033891",
+      "0001104659-26-105950"
+    ],
+    "XRAY": [
+      "0000818479-26-000075",
+      "0000818479-26-000255"
+    ],
+    "HNI": [
+      "0000048287-26-000125"
+    ],
+    "WEC": [
+      "0000783325-26-000087"
+    ]
+  }
+}

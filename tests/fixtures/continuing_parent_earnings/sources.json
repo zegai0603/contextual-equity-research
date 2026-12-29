@@ -1,0 +1,104 @@
+[
+  {
+    "provider_id": "0000807882-26-000091",
+    "source_name": "sec_edgar",
+    "source_type": "sec",
+    "evidence_tier": "tier_1_primary",
+    "canonical_url": "https://www.sec.gov/Archives/edgar/data/807882/000080788226000091/jack-20260705.htm",
+    "title": "SEC 10-Q 0000807882-26-000091",
+    "content_type": "text/html",
+    "published_at": "2026-08-12 20:17:00+00:00",
+    "first_seen_at": "2026-09-09 02:06:36.948563+00:00",
+    "retrieved_at": "2026-09-09 02:06:36.948563+00:00",
+    "effective_at": "2026-08-12 20:17:00+00:00",
+    "provider_metadata": {
+      "form": "10-Q",
+      "accession": "0000807882-26-000091",
+      "issuer_cik": "0000807882",
+      "accession_filer_cik": "0000807882",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/807882/000080788226000091/0000807882-26-000091-index.htm",
+      "primary_document": "jack-20260705.htm",
+      "primary_document_resolved": true,
+      "authenticated_origin": "https://www.sec.gov",
+      "manifest_source": "sec_submissions",
+      "_contextual_normalization_proof": {
+        "contract_sha256": "651b4c1807416d64b82f825a8bcce0b57c0a5f44eb75487ba06ca59c0712c49a",
+        "raw_sha256": "b47bcade0cdb3e15d061de6fc51d961c563c572b88430733bc893e2a86a14143",
+        "content_type": "text/html",
+        "normalized_text_sha256": "e5342790af37ba6a89a5e820c7ca0547181f6381826f35700386ff1a0314ecc1"
+      },
+      "header_accepted_at": "2026-08-12T20:17:00+00:00",
+      "public_available_at": "2026-08-12T20:17:00+00:00"
+    },
+    "sha256": "b47bcade0cdb3e15d061de6fc51d961c563c572b88430733bc893e2a86a14143",
+    "file": "0000807882-26-000091.gz",
+    "reconciled_clock": {
+      "file": "current-header.html.gz",
+      "sha256": "a9b73d39f2f13e854a3b387260c2f226c9680b03b0ff9cb7be114e58254c3481",
+      "basis": "Retained SEC header and latest native filing-manifest scope; metadata reconstructed by ordinary retained_issuer_filing_evidence"
+    }
+  },
+  {
+    "provider_id": "0000807882-25-000072",
+    "source_name": "sec_edgar",
+    "source_type": "sec",
+    "evidence_tier": "tier_1_primary",
+    "canonical_url": "https://www.sec.gov/Archives/edgar/data/807882/000080788225000072/jack-20250928.htm",
+    "title": "SEC 10-K 0000807882-25-000072",
+    "content_type": "text/html",
+    "published_at": "2025-11-19 21:17:12+00:00",
+    "first_seen_at": "2026-09-09 22:17:45.934092+00:00",
+    "retrieved_at": "2026-09-09 22:17:45.934092+00:00",
+    "effective_at": "2025-11-19 21:17:12+00:00",
+    "provider_metadata": {
+      "form": "10-K",
+      "accession": "0000807882-25-000072",
+      "issuer_cik": "0000807882",
+      "accession_filer_cik": "0000807882",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/807882/000080788225000072/0000807882-25-000072-index.htm",
+      "primary_document": "jack-20250928.htm",
+      "primary_document_resolved": true,
+      "authenticated_origin": "https://www.sec.gov",
+      "manifest_source": "sec_submissions",
+      "header_accepted_at": "2025-11-19T21:17:12+00:00",
+      "public_available_at": "2025-11-19T21:17:12+00:00",
+      "_contextual_normalization_proof": {
+        "contract_sha256": "b95c1bd1a99fc102b9dbaee3fc12e27915355ab623e1b4955d79dee6f5040857",
+        "raw_sha256": "3bb72423d4bf1733b83c044a460feb083c71d3f9fc5c4434c1a2cdc69cde4528",
+        "content_type": "text/html",
+        "normalized_text_sha256": "f65f732ac45cb7337b86b01eaa23a3a1dc2bc1cb1d7b5226b08c20937dbb0800"
+      }
+    },
+    "sha256": "3bb72423d4bf1733b83c044a460feb083c71d3f9fc5c4434c1a2cdc69cde4528",
+    "file": "0000807882-25-000072.gz"
+  },
+  {
+    "provider_id": "0000807882-25-000084",
+    "source_name": "sec_edgar",
+    "source_type": "sec",
+    "evidence_tier": "tier_1_primary",
+    "canonical_url": "https://www.sec.gov/Archives/edgar/data/807882/0000807882-25-000084.txt",
+    "title": "SEC 8-K/A 0000807882-25-000084",
+    "content_type": "text/plain",
+    "published_at": "2025-12-29T21:15:27Z",
+    "first_seen_at": "2026-10-13T08:12:37.421135Z",
+    "retrieved_at": "2026-10-13T08:12:37.421136Z",
+    "effective_at": "2025-12-29T21:15:27Z",
+    "provider_metadata": {
+      "form": "8-K/A",
+      "header_accepted_at": "2025-12-29T21:15:27+00:00",
+      "public_available_at": "2025-12-29T21:15:27+00:00",
+      "accession": "0000807882-25-000084",
+      "issuer_cik": "0000807882",
+      "filer_ciks": [
+        "0000807882"
+      ],
+      "archive_path": "edgar/data/807882/0000807882-25-000084.txt",
+      "complete_submission": true,
+      "authenticated_origin": "https://www.sec.gov",
+      "acceptance_source": "submission_header"
+    },
+    "sha256": "6b561ca394817361e0a01ed2b51d8b1685878e743c3016a5125deeaeed22694f",
+    "file": "0000807882-25-000084.gz"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "mode": "Unchanged retained native source fixture; original v18 packet is never retagged as current. Fresh producer test outputs are separate offline reconstructions.",
+  "native_packet_sha256": "b5f53f3fb4a712a2567867a4d2b273a5c899e5f992527468080ea437900dedbd",
+  "fixture_hashes": {
+    "0001364479-26-000050.html.gz": "32ccdc3b2d6f4754fdf61de23e0c3864cad24fd6e870497e6da7b7338f2d7948",
+    "HRI-companyfacts.json.gz": "4456a2d84c9005a202c3c5ec48ade97b8da2a2f71f40adc2d5eeb05013098b79",
+    "0001364479-26-000109.html.gz": "4c01b1353d4e6626c76bca9f7e9277f00328f3b48660ab7dd139eedbe674fb04",
+    "packet.json.gz": "7bf8d09d04cca7a6b90b8130a6d0331d3e3970b01ad11af967fc4cf0cae5e95f"
+  },
+  "original_proof_receipt": "artifacts/runtime/advancement-followthrough-2026-10-11/finance/audit-receipt-r1.json",
+  "original_proof_receipt_sha256": "a84c1d98055a6c3185386258884a3e97bde3d810492cabca769a4d8fcce67723"
+}

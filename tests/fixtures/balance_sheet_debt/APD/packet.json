@@ -1,0 +1,38 @@
+{
+ "cik": "0000002969",
+ "companyfacts_sha256": "47c3d1a828494fe4e34057b49392a551d36c3e72e0a732a26bb8ca8b8b126817",
+ "cutoff": "2026-10-16T01:55:54.496926+00:00",
+ "documents": [
+  {
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/2969/000000296926000036/apd-20260630.htm",
+   "content_type": "text/html",
+   "effective_at": "2026-07-30T17:31:08+00:00",
+   "first_seen_at": "2026-10-10T23:15:47.153145+00:00",
+   "provider_id": "0000002969-26-000036",
+   "provider_metadata": {
+    "_contextual_normalization_proof": {
+     "content_type": "text/html",
+     "contract_sha256": "afff10cf9ee3083dc73cd1f034191b701bfa87a3e9b83659ada44ec7da0a8475",
+     "normalized_text_sha256": "6d9e5e1a0dceab3b6c99acf92b21d799b89cac8fde717beb914de72ec974c6a7",
+     "raw_sha256": "e7cb05918c238dbd6b08a149b4f3dc2bdae4f66a4c59a936862df61846ecddfe"
+    },
+    "accession": "0000002969-26-000036",
+    "accession_filer_cik": "0000002969",
+    "authenticated_origin": "https://www.sec.gov",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/2969/000000296926000036/0000002969-26-000036-index.htm",
+    "form": "10-Q",
+    "header_accepted_at": "2026-07-30T17:31:08+00:00",
+    "issuer_cik": "0000002969",
+    "manifest_source": "sec_submissions",
+    "primary_document": "apd-20260630.htm",
+    "primary_document_resolved": true,
+    "public_available_at": "2026-07-30T17:31:08+00:00"
+   },
+   "published_at": "2026-07-30T17:31:08+00:00",
+   "retrieved_at": "2026-10-10T23:15:47.153145+00:00",
+   "sha256": "e7cb05918c238dbd6b08a149b4f3dc2bdae4f66a4c59a936862df61846ecddfe",
+   "title": "SEC 10-Q 0000002969-26-000036"
+  }
+ ],
+ "ticker": "APD"
+}

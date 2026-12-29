@@ -1,0 +1,11 @@
+{
+  "packet.json.gz": {
+    "raw_sha256": "a57436c64710e11358e742300ee8a9a8766797ebd7cf206fa3ed1d64b6cb9959"
+  },
+  "current.html.gz": {
+    "raw_sha256": "db7d43a8af7c5fda990db6aca26baebc1995273efcbfbda56b7396fd03646f59"
+  },
+  "companyfacts.json.gz": {
+    "raw_sha256": "23a30b716871656eecf34a48aada7c973de2eef938578cc4bee66e132f0571b7"
+  }
+}

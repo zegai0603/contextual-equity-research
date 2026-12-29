@@ -1,0 +1,634 @@
+[
+  {
+    "ticker": "BBWI",
+    "cik": "0000701985",
+    "fixture_source_sha256": "9827443fcb6fd36b3504be2e06905fe3f34d849a19f75384d922401f97801a03",
+    "operating_cash_flow_ltm": {
+      "value": "1273000000",
+      "unit": "currency",
+      "concept": "LTM(NetCashProvidedByUsedInOperatingActivities)",
+      "form": "calculated",
+      "fiscal_period": "LTM",
+      "start": "2025-08-03",
+      "end": "2026-08-01",
+      "filed": "2026-08-26",
+      "accession": "0000701985-26-000029",
+      "frame": null,
+      "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+      "components": {
+        "annual": {
+          "value": "1102000000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-K",
+          "fiscal_period": "FY",
+          "start": "2025-02-02",
+          "end": "2026-01-31",
+          "filed": "2026-03-12",
+          "accession": "0000701985-26-000008",
+          "frame": "CY2025",
+          "metric_id": "sec:operating_cash_flow_ltm.annual:NetCashProvidedByUsedInOperatingActivities:2026-01-31:0000701985-26-000008"
+        },
+        "current_ytd": {
+          "value": "316000000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-Q",
+          "fiscal_period": "Q2",
+          "start": "2026-02-01",
+          "end": "2026-08-01",
+          "filed": "2026-08-26",
+          "accession": "0000701985-26-000029",
+          "frame": null,
+          "metric_id": "sec:operating_cash_flow_ltm.current_ytd:NetCashProvidedByUsedInOperatingActivities:2026-08-01:0000701985-26-000029"
+        },
+        "prior_ytd": {
+          "value": "145000000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-Q",
+          "fiscal_period": "Q2",
+          "start": "2025-02-02",
+          "end": "2025-08-02",
+          "filed": "2026-08-26",
+          "accession": "0000701985-26-000029",
+          "frame": null,
+          "metric_id": "sec:operating_cash_flow_ltm.prior_ytd:NetCashProvidedByUsedInOperatingActivities:2025-08-02:0000701985-26-000029"
+        }
+      },
+      "metric_id": "sec:operating_cash_flow_ltm:LTM(NetCashProvidedByUsedInOperatingActivities):2026-08-01:0000701985-26-000029",
+      "metric_name": "operating_cash_flow_ltm",
+      "currency": "USD",
+      "period_type": "ltm",
+      "as_of": "2026-08-26",
+      "status": "derived",
+      "source": {
+        "url": null,
+        "document": "0000701985-26-000029",
+        "location": "LTM(NetCashProvidedByUsedInOperatingActivities)"
+      },
+      "gaap_status": "gaap",
+      "capital_claim": "equity_level",
+      "leverage": "levered",
+      "cash_status": "cash",
+      "sbc_treatment": "non_cash_addback",
+      "treatments": {
+        "interest": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "taxes": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "capital_expenditure": {
+          "disposition": "excluded",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "working_capital": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "restructuring": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "litigation": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "tra_payments": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        }
+      },
+      "normalization_period": "reported_or_guided",
+      "confidence": 0.95,
+      "validation_flags": [],
+      "source_metric_ids": [
+        "sec:operating_cash_flow_ltm.annual:NetCashProvidedByUsedInOperatingActivities:2026-01-31:0000701985-26-000008",
+        "sec:operating_cash_flow_ltm.current_ytd:NetCashProvidedByUsedInOperatingActivities:2026-08-01:0000701985-26-000029",
+        "sec:operating_cash_flow_ltm.prior_ytd:NetCashProvidedByUsedInOperatingActivities:2025-08-02:0000701985-26-000029"
+      ],
+      "share_count_definition": null,
+      "assumption_label": null
+    },
+    "raw": {
+      "provider_id": "0000701985-26-000029",
+      "source_name": "sec_edgar",
+      "source_type": "sec",
+      "evidence_tier": "tier_1_primary",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/701985/000070198526000029/bbwi-20260801.htm",
+      "title": "SEC 10-Q 0000701985-26-000029",
+      "raw_text": "<html><body><p>In the second quarter of 2026, the Company received approximately $ 85 million of IEEPA tariff refunds and related interest. The Company recognized approximately $ 80 million of these refunds as a reduction to Cost of Goods Sold, Buying and Occupancy, with the interest portion recognized in Other Income, Net, in the 2026 Consolidated Statements of Income. This represents the significant majority of refunds the Company expects to receive.</p><p>(a) In year-to-date 2026, the Company received $ 88 million, net of legal fees, related to favorable settlements of payment card interchange fee litigation. The gain was recognized as a reduction to Selling Expenses and was excluded from the Adjusted Operating Income details provided to the CODM.</p><p>(a) In the first quarter of 2026, we recognized an $88 million pre-tax gain ($66 million after tax) as a reduction to General, Administrative and Store Operating Expenses, related to cash proceeds received, net of legal fees, for favorable settlements of payment card interchange fee litigation.</p><p>For the second quarter of 2026, our Other Income, Net was $11 million, compared to $6 million in the second quarter of 2025. The increase was primarily due to interest received in connection with IEEPA tariff refunds.</p><p>For year-to-date 2026, our total General, Administrative and Store Operating Expenses were $832 million, which decreased $88 million compared to year-to-date 2025, and the rate (expressed as a percentage of Net Sales) was 28.8%, which decreased from 30.9% year-to-date 2025. Selling Expenses decreased primarily driven by an $88 million pre-tax gain related to cash proceeds received, net of legal fees, for favorable settlements of payment card interchange fee litigation, as well as lower store sales. General and Administrative Expenses decreased primarily driven by $15 million of costs related to the transition of certain members of the leadership team in 2025 and lower share-based compensation expense in 2026, partially offset by business transformation activities and other discrete items in 2026. The increase in Marketing Expenses was driven by incremental spend and strategic investments to support the Consumer First Formula in 2026.</p><p>Net cash provided by operating activities for year-to-date 2026 was $316 million, including net income of $301 million. Net income included depreciation expense of $120 million, $88 million received related to settlements of payment card interchange fee litigation, $85 million of IEEPA tariff refunds and related interest, a $62 million tax benefit related to the resolution of certain tax matters, share-based compensation expense of $10 million and loss on extinguishment of debt of $8 million. Other changes in assets and liabilities represent items that had a current period cash flow impact, such as changes in working capital. The most significant items in working capital were the seasonal changes in Inventories and Accounts Payable.</p></body></html>",
+      "content_type": "text/html",
+      "published_at": "2026-08-26 16:18:13+00:00",
+      "first_seen_at": "2026-08-26 20:35:58.584090+00:00",
+      "retrieved_at": "2026-08-26 20:35:58.584090+00:00",
+      "effective_at": "2026-08-26 16:18:13+00:00",
+      "provider_metadata": {
+        "form": "10-Q",
+        "accession": "0000701985-26-000029",
+        "issuer_cik": "0000701985",
+        "accession_filer_cik": "0000701985",
+        "filing_index_url": "https://www.sec.gov/Archives/edgar/data/701985/000070198526000029/0000701985-26-000029-index.htm",
+        "primary_document": "bbwi-20260801.htm",
+        "primary_document_resolved": true,
+        "authenticated_origin": "https://www.sec.gov",
+        "manifest_source": "sec_submissions"
+      }
+    }
+  },
+  {
+    "ticker": "CRI",
+    "cik": "0001060822",
+    "fixture_source_sha256": "2ff0f5f536d637cb376bc976bee17996450320bc75ae3674b177b2d42d35eb0e",
+    "operating_cash_flow_ltm": {
+      "value": "332967000",
+      "unit": "currency",
+      "concept": "LTM(NetCashProvidedByUsedInOperatingActivities)",
+      "form": "calculated",
+      "fiscal_period": "LTM",
+      "start": "2025-06-29",
+      "end": "2026-07-04",
+      "filed": "2026-07-31",
+      "accession": "0001060822-26-000109",
+      "frame": null,
+      "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+      "components": {
+        "annual": {
+          "value": "122334000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-K",
+          "fiscal_period": "FY",
+          "start": "2024-12-29",
+          "end": "2026-01-03",
+          "filed": "2026-02-27",
+          "accession": "0001060822-26-000016",
+          "frame": "CY2025",
+          "metric_id": "sec:operating_cash_flow_ltm.annual:NetCashProvidedByUsedInOperatingActivities:2026-01-03:0001060822-26-000016"
+        },
+        "current_ytd": {
+          "value": "202295000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-Q",
+          "fiscal_period": "Q2",
+          "start": "2026-01-04",
+          "end": "2026-07-04",
+          "filed": "2026-07-31",
+          "accession": "0001060822-26-000109",
+          "frame": null,
+          "metric_id": "sec:operating_cash_flow_ltm.current_ytd:NetCashProvidedByUsedInOperatingActivities:2026-07-04:0001060822-26-000109"
+        },
+        "prior_ytd": {
+          "value": "-8338000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-Q",
+          "fiscal_period": "Q2",
+          "start": "2024-12-29",
+          "end": "2025-06-28",
+          "filed": "2026-07-31",
+          "accession": "0001060822-26-000109",
+          "frame": null,
+          "metric_id": "sec:operating_cash_flow_ltm.prior_ytd:NetCashProvidedByUsedInOperatingActivities:2025-06-28:0001060822-26-000109"
+        }
+      },
+      "metric_id": "sec:operating_cash_flow_ltm:LTM(NetCashProvidedByUsedInOperatingActivities):2026-07-04:0001060822-26-000109",
+      "metric_name": "operating_cash_flow_ltm",
+      "currency": "USD",
+      "period_type": "ltm",
+      "as_of": "2026-07-31",
+      "status": "derived",
+      "source": {
+        "url": null,
+        "document": "0001060822-26-000109",
+        "location": "LTM(NetCashProvidedByUsedInOperatingActivities)"
+      },
+      "gaap_status": "gaap",
+      "capital_claim": "equity_level",
+      "leverage": "levered",
+      "cash_status": "cash",
+      "sbc_treatment": "non_cash_addback",
+      "treatments": {
+        "interest": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "taxes": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "capital_expenditure": {
+          "disposition": "excluded",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "working_capital": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "restructuring": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "litigation": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "tra_payments": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        }
+      },
+      "normalization_period": "reported_or_guided",
+      "confidence": 0.95,
+      "validation_flags": [],
+      "source_metric_ids": [
+        "sec:operating_cash_flow_ltm.annual:NetCashProvidedByUsedInOperatingActivities:2026-01-03:0001060822-26-000016",
+        "sec:operating_cash_flow_ltm.current_ytd:NetCashProvidedByUsedInOperatingActivities:2026-07-04:0001060822-26-000109",
+        "sec:operating_cash_flow_ltm.prior_ytd:NetCashProvidedByUsedInOperatingActivities:2025-06-28:0001060822-26-000109"
+      ],
+      "share_count_definition": null,
+      "assumption_label": null
+    },
+    "raw": {
+      "provider_id": "0001060822-26-000109",
+      "source_name": "sec_edgar",
+      "source_type": "sec",
+      "evidence_tier": "tier_1_primary",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1060822/000106082226000109/cri-20260704.htm",
+      "title": "SEC 10-Q 0001060822-26-000109",
+      "raw_text": "<html><body><p>(1) Related to $ 128 million of IEEPA tariff recoveries, excluding interest received, which are reflected as a reduction of Cost of goods sold in our condensed consolidated statement of operations.</p><p>(1) Related to $128 million of IEEPA tariff recoveries, excluding interest received, which are reflected as a reduction of Cost of goods sold in our condensed consolidated statement of operations.</p><p>(1) Related to $132 million of IEEPA tariff recoveries, including $4 million of interest received.</p></body></html>",
+      "content_type": "text/html",
+      "published_at": "2026-07-31 16:14:23+00:00",
+      "first_seen_at": "2026-08-24 20:12:59.494910+00:00",
+      "retrieved_at": "2026-08-24 20:12:59.494910+00:00",
+      "effective_at": "2026-07-31 16:14:23+00:00",
+      "provider_metadata": {
+        "form": "10-Q",
+        "accession": "0001060822-26-000109",
+        "issuer_cik": "0001060822",
+        "accession_filer_cik": "0001060822",
+        "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1060822/000106082226000109/0001060822-26-000109-index.htm",
+        "primary_document": "cri-20260704.htm",
+        "primary_document_resolved": true,
+        "authenticated_origin": "https://www.sec.gov",
+        "manifest_source": "sec_submissions"
+      }
+    }
+  },
+  {
+    "ticker": "GAP",
+    "cik": "0000039911",
+    "fixture_source_sha256": "786b64dc72243aaf6d652cb4afc2c81cfff71a079fd9f95592797d6529af3f22",
+    "operating_cash_flow_ltm": {
+      "value": "1535000000",
+      "unit": "currency",
+      "concept": "LTM(NetCashProvidedByUsedInOperatingActivities)",
+      "form": "calculated",
+      "fiscal_period": "LTM",
+      "start": "2025-08-03",
+      "end": "2026-08-01",
+      "filed": "2026-08-28",
+      "accession": "0001628280-26-059345",
+      "frame": null,
+      "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+      "components": {
+        "annual": {
+          "value": "1293000000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-K",
+          "fiscal_period": "FY",
+          "start": "2025-02-02",
+          "end": "2026-01-31",
+          "filed": "2026-03-17",
+          "accession": "0001628280-26-018573",
+          "frame": "CY2025",
+          "metric_id": "sec:operating_cash_flow_ltm.annual:NetCashProvidedByUsedInOperatingActivities:2026-01-31:0001628280-26-018573"
+        },
+        "current_ytd": {
+          "value": "550000000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-Q",
+          "fiscal_period": "Q2",
+          "start": "2026-02-01",
+          "end": "2026-08-01",
+          "filed": "2026-08-28",
+          "accession": "0001628280-26-059345",
+          "frame": null,
+          "metric_id": "sec:operating_cash_flow_ltm.current_ytd:NetCashProvidedByUsedInOperatingActivities:2026-08-01:0001628280-26-059345"
+        },
+        "prior_ytd": {
+          "value": "308000000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-Q",
+          "fiscal_period": "Q2",
+          "start": "2025-02-02",
+          "end": "2025-08-02",
+          "filed": "2026-08-28",
+          "accession": "0001628280-26-059345",
+          "frame": null,
+          "metric_id": "sec:operating_cash_flow_ltm.prior_ytd:NetCashProvidedByUsedInOperatingActivities:2025-08-02:0001628280-26-059345"
+        }
+      },
+      "metric_id": "sec:operating_cash_flow_ltm:LTM(NetCashProvidedByUsedInOperatingActivities):2026-08-01:0001628280-26-059345",
+      "metric_name": "operating_cash_flow_ltm",
+      "currency": "USD",
+      "period_type": "ltm",
+      "as_of": "2026-08-28",
+      "status": "derived",
+      "source": {
+        "url": null,
+        "document": "0001628280-26-059345",
+        "location": "LTM(NetCashProvidedByUsedInOperatingActivities)"
+      },
+      "gaap_status": "gaap",
+      "capital_claim": "equity_level",
+      "leverage": "levered",
+      "cash_status": "cash",
+      "sbc_treatment": "non_cash_addback",
+      "treatments": {
+        "interest": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "taxes": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "capital_expenditure": {
+          "disposition": "excluded",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "working_capital": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "restructuring": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "litigation": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "tra_payments": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        }
+      },
+      "normalization_period": "reported_or_guided",
+      "confidence": 0.95,
+      "validation_flags": [],
+      "source_metric_ids": [
+        "sec:operating_cash_flow_ltm.annual:NetCashProvidedByUsedInOperatingActivities:2026-01-31:0001628280-26-018573",
+        "sec:operating_cash_flow_ltm.current_ytd:NetCashProvidedByUsedInOperatingActivities:2026-08-01:0001628280-26-059345",
+        "sec:operating_cash_flow_ltm.prior_ytd:NetCashProvidedByUsedInOperatingActivities:2025-08-02:0001628280-26-059345"
+      ],
+      "share_count_definition": null,
+      "assumption_label": null
+    },
+    "raw": {
+      "provider_id": "0001628280-26-059345",
+      "source_name": "sec_edgar",
+      "source_type": "sec",
+      "evidence_tier": "tier_1_primary",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/39911/000162828026059345/gap-20260801.htm",
+      "title": "SEC 10-Q 0001628280-26-059345",
+      "raw_text": "<html><body><p>In April 2026, the U.S. Customs and Border Protection launched a platform for importers of record to submit claims for IEEPA tariff refunds that were previously collected. During the second quarter of fiscal 2026, we submitted eligible IEEPA tariff refund claims of approximately $ 512 million and recognized a corresponding reduction to cost of goods sold and occupancy expenses on the Condensed Consolidated Statements of Operations for the 13 and 26 weeks ended August 1, 2026. This was partially offset by our commitment of appreciation for certain vendors of approximately $ 95 million, which was recorded within current liabilities on the Condensed Consolidated Balance Sheets. As of August 1, 2026, we received tariff refunds of approximately $ 95 million with the remaining $ 417 million recorded within other current assets on the Condensed Consolidated Balance Sheets. Additionally, we received approximately $ 5 million of related interest on the refund amounts.</p><p>In February 2026, the Company entered into settlement agreements to resolve credit card interchange fee litigation matters in which we were a plaintiff. During the first quarter of fiscal 2026, we received settlement proceeds related to these agreements, and as a result, we recorded a gain of $ 313 million, net of legal fees, during the 26 weeks ended August 1, 2026, which was recognized within operating expenses on the Condensed Consolidated Statements of Operations.</p><p>In April 2026, the U.S. Customs and Border Protection launched a platform for importers of record to submit claims for IEEPA tariff refunds that were previously collected. During the second quarter of fiscal 2026, we submitted claims for previously paid eligible tariffs and have received tariff refunds of approximately $95 million with the remaining $417 million recorded within other current assets on the Condensed Consolidated Balance Sheets. In addition, we received approximately $5 million of related interest. We are monitoring developments related to the refund process and assessing the timing and extent of additional recoveries.</p></body></html>",
+      "content_type": "text/html",
+      "published_at": "2026-08-28 16:05:57+00:00",
+      "first_seen_at": "2026-09-09 06:39:42.543600+00:00",
+      "retrieved_at": "2026-09-09 06:39:42.543600+00:00",
+      "effective_at": "2026-08-28 16:05:57+00:00",
+      "provider_metadata": {
+        "form": "10-Q",
+        "accession": "0001628280-26-059345",
+        "issuer_cik": "0000039911",
+        "accession_filer_cik": "0001628280",
+        "filing_index_url": "https://www.sec.gov/Archives/edgar/data/39911/000162828026059345/0001628280-26-059345-index.htm",
+        "primary_document": "gap-20260801.htm",
+        "primary_document_resolved": true,
+        "authenticated_origin": "https://www.sec.gov",
+        "manifest_source": "sec_submissions",
+        "header_accepted_at": "2026-08-28T16:05:57+00:00",
+        "public_available_at": "2026-08-28T16:05:57+00:00",
+        "_contextual_normalization_proof": {
+          "contract_sha256": "b95c1bd1a99fc102b9dbaee3fc12e27915355ab623e1b4955d79dee6f5040857",
+          "raw_sha256": "786b64dc72243aaf6d652cb4afc2c81cfff71a079fd9f95592797d6529af3f22",
+          "content_type": "text/html",
+          "normalized_text_sha256": "45cad71e990cf6094741cec410fe4bd08ba2b5b7f1ea0e6e54242d156ac0a730"
+        }
+      }
+    }
+  },
+  {
+    "ticker": "M",
+    "cik": "0000794367",
+    "fixture_source_sha256": "a6243e582faf78518717b7df0ff5d35b1cb3bf4ce41605e3a74b7e0f47a5513f",
+    "operating_cash_flow_ltm": {
+      "value": "1761000000",
+      "unit": "currency",
+      "concept": "LTM(NetCashProvidedByUsedInOperatingActivities)",
+      "form": "calculated",
+      "fiscal_period": "LTM",
+      "start": "2025-08-03",
+      "end": "2026-08-01",
+      "filed": "2026-09-10",
+      "accession": "0001628280-26-061320",
+      "frame": null,
+      "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+      "components": {
+        "annual": {
+          "value": "1430000000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-K",
+          "fiscal_period": "FY",
+          "start": "2025-02-02",
+          "end": "2026-01-31",
+          "filed": "2026-03-27",
+          "accession": "0001628280-26-021721",
+          "frame": "CY2025",
+          "metric_id": "sec:operating_cash_flow_ltm.annual:NetCashProvidedByUsedInOperatingActivities:2026-01-31:0001628280-26-021721"
+        },
+        "current_ytd": {
+          "value": "586000000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-Q",
+          "fiscal_period": "Q2",
+          "start": "2026-02-01",
+          "end": "2026-08-01",
+          "filed": "2026-09-10",
+          "accession": "0001628280-26-061320",
+          "frame": null,
+          "metric_id": "sec:operating_cash_flow_ltm.current_ytd:NetCashProvidedByUsedInOperatingActivities:2026-08-01:0001628280-26-061320"
+        },
+        "prior_ytd": {
+          "value": "255000000",
+          "unit": "USD",
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "form": "10-Q",
+          "fiscal_period": "Q2",
+          "start": "2025-02-02",
+          "end": "2025-08-02",
+          "filed": "2026-09-10",
+          "accession": "0001628280-26-061320",
+          "frame": null,
+          "metric_id": "sec:operating_cash_flow_ltm.prior_ytd:NetCashProvidedByUsedInOperatingActivities:2025-08-02:0001628280-26-061320"
+        }
+      },
+      "metric_id": "sec:operating_cash_flow_ltm:LTM(NetCashProvidedByUsedInOperatingActivities):2026-08-01:0001628280-26-061320",
+      "metric_name": "operating_cash_flow_ltm",
+      "currency": "USD",
+      "period_type": "ltm",
+      "as_of": "2026-09-10",
+      "status": "derived",
+      "source": {
+        "url": null,
+        "document": "0001628280-26-061320",
+        "location": "LTM(NetCashProvidedByUsedInOperatingActivities)"
+      },
+      "gaap_status": "gaap",
+      "capital_claim": "equity_level",
+      "leverage": "levered",
+      "cash_status": "cash",
+      "sbc_treatment": "non_cash_addback",
+      "treatments": {
+        "interest": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "taxes": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "capital_expenditure": {
+          "disposition": "excluded",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "working_capital": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "restructuring": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "litigation": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        },
+        "tra_payments": {
+          "disposition": "captured_in_source",
+          "recurring": null,
+          "source_metric_ids": [],
+          "note": null
+        }
+      },
+      "normalization_period": "reported_or_guided",
+      "confidence": 0.95,
+      "validation_flags": [],
+      "source_metric_ids": [
+        "sec:operating_cash_flow_ltm.annual:NetCashProvidedByUsedInOperatingActivities:2026-01-31:0001628280-26-021721",
+        "sec:operating_cash_flow_ltm.current_ytd:NetCashProvidedByUsedInOperatingActivities:2026-08-01:0001628280-26-061320",
+        "sec:operating_cash_flow_ltm.prior_ytd:NetCashProvidedByUsedInOperatingActivities:2025-08-02:0001628280-26-061320"
+      ],
+      "share_count_definition": null,
+      "assumption_label": null
+    },
+    "raw": {
+      "provider_id": "0001628280-26-061320",
+      "source_name": "sec_edgar",
+      "source_type": "sec",
+      "evidence_tier": "tier_1_primary",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026061320/m-20260801.htm",
+      "title": "SEC 10-Q 0001628280-26-061320",
+      "raw_text": "<html><body><p>Macy\u2019s, Inc. has received all expected International Emergency Economic Powers Act (\u201cIEEPA\u201d) tariff refunds including $98 million in the second quarter of 2026 and $18 million following the quarter end, for a total of $116 million 3 . The company is taking a balanced approach to deploying benefits.</p><p>The decrease in net interest expense in the second quarter of 2026 compared to the second quarter of 2025 was primarily driven by an increase in interest income as the Company received $3 million in interest from tariff refunds in the second quarter of 2026.</p><p>Gross margin rate increased 70 basis points in 2026 compared to 2025. The increase in gross margin was primarily driven by the benefit of approximately $95 million received in gross tariff refunds in the second quarter of 2026.</p><p>The decrease in net interest expense, excluding loss on extinguishment of debt , in 2026 compared to 2025 was primarily driven by an increase in interest income as the Company received $3 million in interest from tariff refunds in the second quarter of 2026.</p><p>The net cash provided by operating activities in the current year versus the prior year was primarily driven by $328 million cash received in the first quarter of 2026 from the settlement agreements to resolve credit card interchange fee litigation matters in which the Company was a plaintiff.</p></body></html>",
+      "content_type": "text/html",
+      "published_at": "2026-09-10 20:02:54+00:00",
+      "first_seen_at": "2026-09-18 20:31:50.211217+00:00",
+      "retrieved_at": "2026-09-18 20:31:50.211217+00:00",
+      "effective_at": "2026-09-10 20:02:54+00:00",
+      "provider_metadata": {
+        "form": "10-Q",
+        "accession": "0001628280-26-061320",
+        "issuer_cik": "0000794367",
+        "accession_filer_cik": "0001628280",
+        "filing_index_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026061320/0001628280-26-061320-index.htm",
+        "primary_document": "m-20260801.htm",
+        "primary_document_resolved": true,
+        "authenticated_origin": "https://www.sec.gov",
+        "manifest_source": "sec_submissions",
+        "header_accepted_at": "2026-09-10T20:02:54+00:00",
+        "public_available_at": "2026-09-10T20:02:54+00:00",
+        "_contextual_normalization_proof": {
+          "contract_sha256": "b95c1bd1a99fc102b9dbaee3fc12e27915355ab623e1b4955d79dee6f5040857",
+          "raw_sha256": "a6243e582faf78518717b7df0ff5d35b1cb3bf4ce41605e3a74b7e0f47a5513f",
+          "content_type": "text/html",
+          "normalized_text_sha256": "e0d68fc5f50899ec627d9a355e28d40d3449c9024eed6c5c3c26b57ab7c97313"
+        }
+      }
+    }
+  }
+]

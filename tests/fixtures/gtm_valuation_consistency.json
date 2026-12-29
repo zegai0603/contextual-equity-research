@@ -1,0 +1,20 @@
+{
+  "purpose": "Calculation-consistency fixture only; not verified current market data",
+  "ticker": "GTM",
+  "currency": "USD",
+  "price": "4.15",
+  "current_shares": "291000000",
+  "net_debt": "1114000000",
+  "management_ufcf": "413000000",
+  "stock_based_compensation": "102000000",
+  "cash_interest": "61000000",
+  "exceptional_cash_costs": "62000000",
+  "near_term_tra_payment": "1000000",
+  "expected": {
+    "market_cap": "1207650000",
+    "enterprise_value": "2321650000",
+    "after_sbc_unlevered_cash": "311000000",
+    "potential_debt_repayment_cash": "289000000",
+    "fixed_share_owner_earnings": "187000000"
+  }
+}

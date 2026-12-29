@@ -1,0 +1,16 @@
+{
+  "ticker": "JACK",
+  "fundamental_id": "04bb50a8-3761-4723-9e86-cba1194658ee",
+  "cutoff": "2026-10-12 15:43:32.302609+00:00",
+  "version": "sec-companyfacts.v22",
+  "issuer_cik": "0000807882",
+  "object_key": "sec_companyfacts/15/155b9873a7628eb5511d19a3524ef00c9ef7f458ddd1310d4a9201847841812a-0000807882",
+  "sha256": "155b9873a7628eb5511d19a3524ef00c9ef7f458ddd1310d4a9201847841812a",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000807882.json",
+  "accessions": [
+    "0000807882-16-000033",
+    "0000807882-23-000020",
+    "0000807882-25-000072",
+    "0000807882-26-000091"
+  ]
+}

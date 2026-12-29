@@ -1,0 +1,38 @@
+{
+ "cik": "0000797468",
+ "companyfacts_sha256": "1a846b36066d8eaa3ff225df8dfdf1dce99fa5659a37cbe12a43cc81e6ebfa2c",
+ "cutoff": "2026-10-16T00:58:52.307623+00:00",
+ "documents": [
+  {
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026053388/oxy-20260630.htm",
+   "content_type": "text/html",
+   "effective_at": "2026-08-05T20:18:40+00:00",
+   "first_seen_at": "2026-09-10T11:24:55.824914+00:00",
+   "provider_id": "0001628280-26-053388",
+   "provider_metadata": {
+    "_contextual_normalization_proof": {
+     "content_type": "text/html",
+     "contract_sha256": "afff10cf9ee3083dc73cd1f034191b701bfa87a3e9b83659ada44ec7da0a8475",
+     "normalized_text_sha256": "06c43072f32ec99e8182b34b85bc9ff36f5be653fa0cdd20beff49b1aea6b04f",
+     "raw_sha256": "b16b1e489c310ad80fb8559a3aa6b1a69dab2d0c1f75f7ebb8f7e9f614b9e08f"
+    },
+    "accession": "0001628280-26-053388",
+    "accession_filer_cik": "0001628280",
+    "authenticated_origin": "https://www.sec.gov",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026053388/0001628280-26-053388-index.htm",
+    "form": "10-Q",
+    "header_accepted_at": "2026-08-05T20:18:40+00:00",
+    "issuer_cik": "0000797468",
+    "manifest_source": "sec_submissions",
+    "primary_document": "oxy-20260630.htm",
+    "primary_document_resolved": true,
+    "public_available_at": "2026-08-05T20:18:40+00:00"
+   },
+   "published_at": "2026-08-05T20:18:40+00:00",
+   "retrieved_at": "2026-09-10T11:24:55.824914+00:00",
+   "sha256": "b16b1e489c310ad80fb8559a3aa6b1a69dab2d0c1f75f7ebb8f7e9f614b9e08f",
+   "title": "SEC 10-Q 0001628280-26-053388"
+  }
+ ],
+ "ticker": "OXY"
+}

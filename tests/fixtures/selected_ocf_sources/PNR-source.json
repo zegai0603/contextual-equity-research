@@ -1,0 +1,147 @@
+{
+  "captured_at": "2026-10-12 13:32:43.994158+00:00",
+  "native_writes": 0,
+  "fundamental_id": "bb7b73ab-5b64-4f99-9f33-b012ea1fc1e3",
+  "cutoff": "2026-10-12 10:56:13.378973+00:00",
+  "issuer_cik": "0000077360",
+  "object_key": "sec_companyfacts/a7/a70161487d52f257c6f51a580b53f83715d85432d0eeaed5fb231faa0ec02e09-0000077360",
+  "sha256": "a70161487d52f257c6f51a580b53f83715d85432d0eeaed5fb231faa0ec02e09",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000077360.json",
+  "selected_operating": {
+    "value": "786300000",
+    "unit": "currency",
+    "concept": "LTM(NetCashProvidedByUsedInOperatingActivitiesContinuingOperations)",
+    "form": "calculated",
+    "fiscal_period": "LTM",
+    "start": "2025-04-01",
+    "end": "2026-03-31",
+    "filed": "2026-04-28",
+    "accession": "0000077360-26-000027",
+    "frame": null,
+    "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+    "components": {
+      "annual": {
+        "value": "814800000",
+        "unit": "USD",
+        "concept": "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+        "form": "10-K",
+        "fiscal_period": "FY",
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "filed": "2026-02-24",
+        "accession": "0000077360-26-000007",
+        "frame": "CY2025",
+        "metric_id": "sec:operating_cash_flow_ltm.annual:NetCashProvidedByUsedInOperatingActivitiesContinuingOperations:2025-12-31:0000077360-26-000007"
+      },
+      "current_ytd": {
+        "value": "-67400000",
+        "unit": "USD",
+        "concept": "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+        "form": "10-Q",
+        "fiscal_period": "Q1",
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "filed": "2026-04-28",
+        "accession": "0000077360-26-000027",
+        "frame": "CY2026Q1",
+        "metric_id": "sec:operating_cash_flow_ltm.current_ytd:NetCashProvidedByUsedInOperatingActivitiesContinuingOperations:2026-03-31:0000077360-26-000027"
+      },
+      "prior_ytd": {
+        "value": "-38900000",
+        "unit": "USD",
+        "concept": "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+        "form": "10-Q",
+        "fiscal_period": "Q1",
+        "start": "2025-01-01",
+        "end": "2025-03-31",
+        "filed": "2026-04-28",
+        "accession": "0000077360-26-000027",
+        "frame": "CY2025Q1",
+        "metric_id": "sec:operating_cash_flow_ltm.prior_ytd:NetCashProvidedByUsedInOperatingActivitiesContinuingOperations:2025-03-31:0000077360-26-000027"
+      }
+    },
+    "metric_id": "sec:operating_cash_flow_ltm:LTM(NetCashProvidedByUsedInOperatingActivitiesContinuingOperations):2026-03-31:0000077360-26-000027",
+    "metric_name": "operating_cash_flow_ltm",
+    "currency": "USD",
+    "period_type": "ltm",
+    "as_of": "2026-04-28",
+    "status": "derived",
+    "source": {
+      "url": null,
+      "document": "0000077360-26-000027",
+      "location": "LTM(NetCashProvidedByUsedInOperatingActivitiesContinuingOperations)"
+    },
+    "gaap_status": "gaap",
+    "capital_claim": "equity_level",
+    "leverage": "levered",
+    "cash_status": "cash",
+    "sbc_treatment": "non_cash_addback",
+    "treatments": {
+      "interest": {
+        "disposition": "captured_in_source",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "taxes": {
+        "disposition": "captured_in_source",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "capital_expenditure": {
+        "disposition": "excluded",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "working_capital": {
+        "disposition": "captured_in_source",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "restructuring": {
+        "disposition": "captured_in_source",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "litigation": {
+        "disposition": "captured_in_source",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "tra_payments": {
+        "disposition": "captured_in_source",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      }
+    },
+    "normalization_period": "reported_or_guided",
+    "confidence": 0.95,
+    "validation_flags": [],
+    "source_metric_ids": [
+      "sec:operating_cash_flow_ltm.annual:NetCashProvidedByUsedInOperatingActivitiesContinuingOperations:2025-12-31:0000077360-26-000007",
+      "sec:operating_cash_flow_ltm.current_ytd:NetCashProvidedByUsedInOperatingActivitiesContinuingOperations:2026-03-31:0000077360-26-000027",
+      "sec:operating_cash_flow_ltm.prior_ytd:NetCashProvidedByUsedInOperatingActivitiesContinuingOperations:2025-03-31:0000077360-26-000027"
+    ],
+    "share_count_definition": null,
+    "assumption_label": null
+  },
+  "read_only_repeatable_read_rolled_back": true,
+  "before_listed_accessions": [
+    "0000077360-26-000027",
+    "0000077360-26-000045",
+    "0000080255-26-000549",
+    "0000897069-26-001684",
+    "0001104659-26-104725",
+    "0000897069-26-001754",
+    "0000077360-26-000047",
+    "0000077360-26-000050",
+    "0000897069-26-001812"
+  ],
+  "source_note": "Exact retained SEC Company Facts bytes bound by SHA-256 to the selected native fundamental snapshot; no financial values or periods altered."
+}

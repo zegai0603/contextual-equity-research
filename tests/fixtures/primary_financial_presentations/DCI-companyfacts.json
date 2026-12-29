@@ -1,0 +1,112 @@
+{
+  "cik": 29644,
+  "entityName": "DONALDSON COMPANY, INC.",
+  "facts": {
+    "us-gaap": {
+      "CashAndCashEquivalentsAtCarryingValue": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0000029644-26-000026",
+              "end": "2026-01-31",
+              "filed": "2026-02-26",
+              "form": "10-Q",
+              "fp": "Q2",
+              "frame": "CY2025Q4I",
+              "fy": 2026,
+              "val": 194400000
+            },
+            {
+              "accn": "0000029644-26-000052",
+              "end": "2026-04-30",
+              "filed": "2026-06-02",
+              "form": "10-Q",
+              "fp": "Q3",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 204100000
+            }
+          ]
+        }
+      },
+      "LongTermDebtAndCapitalLeaseObligations": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0000029644-26-000026",
+              "end": "2026-01-31",
+              "filed": "2026-02-26",
+              "form": "10-Q",
+              "fp": "Q2",
+              "frame": "CY2025Q4I",
+              "fy": 2026,
+              "val": 674300000
+            },
+            {
+              "accn": "0000029644-26-000052",
+              "end": "2026-04-30",
+              "filed": "2026-06-02",
+              "form": "10-Q",
+              "fp": "Q3",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 591600000
+            }
+          ]
+        }
+      },
+      "LongTermDebtAndCapitalLeaseObligationsCurrent": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0000029644-26-000026",
+              "end": "2026-01-31",
+              "filed": "2026-02-26",
+              "form": "10-Q",
+              "fp": "Q2",
+              "frame": "CY2025Q4I",
+              "fy": 2026,
+              "val": 6500000
+            },
+            {
+              "accn": "0000029644-26-000052",
+              "end": "2026-04-30",
+              "filed": "2026-06-02",
+              "form": "10-Q",
+              "fp": "Q3",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 6400000
+            }
+          ]
+        }
+      },
+      "ShortTermBorrowings": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0000029644-26-000026",
+              "end": "2026-01-31",
+              "filed": "2026-02-26",
+              "form": "10-Q",
+              "fp": "Q2",
+              "frame": "CY2025Q4I",
+              "fy": 2026,
+              "val": 0
+            },
+            {
+              "accn": "0000029644-26-000052",
+              "end": "2026-04-30",
+              "filed": "2026-06-02",
+              "form": "10-Q",
+              "fp": "Q3",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 10300000
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "issuer_cik": "0001084048",
+  "documents": [
+    {
+      "artifact": "0000000000-15-030062-header.gz",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1084048/000000000015030062/0000000000-15-030062-index-headers.html",
+      "status": 200,
+      "started_at": "2026-10-10T20:45:43.197434+00:00",
+      "verified_at": "2026-10-10T20:45:43.638877+00:00",
+      "raw_sha256": "56594a07463f36445074740311ddcdb396ada6774b73c3ffafc6eaf006ec338f",
+      "bytes": 2697,
+      "header": {
+        "accession": "0000000000-15-030062",
+        "cik": "0001084048",
+        "filer_ciks": [],
+        "form": "UPLOAD",
+        "accepted_at": "2015-06-05 15:27:16+00:00",
+        "issuer_ciks": [],
+        "subject_company_ciks": [],
+        "filed_by_ciks": [],
+        "reporting_owner_ciks": [],
+        "filed_for_ciks": [
+          "0001084048"
+        ],
+        "private_to_public": true,
+        "public_release_date": null,
+        "archive_date": "2015-08-11"
+      },
+      "submissions_entry": {
+        "accession": "0000000000-15-030062",
+        "form": "UPLOAD",
+        "accepted_at": "2015-06-05 19:27:16+00:00",
+        "primary_document": "filename1.pdf",
+        "api_accepted_at": "2015-06-05T19:27:16.000Z",
+        "public_available_at": null
+      },
+      "current_reconciled_clock": null,
+      "exact_public_release": "Unknown without independently authenticated release proof; successful current GET only proves available by verified_at"
+    },
+    {
+      "artifact": "0001072613-15-000316-header.gz",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1084048/000107261315000316/0001072613-15-000316-index-headers.html",
+      "status": 200,
+      "started_at": "2026-10-10T20:45:43.642588+00:00",
+      "verified_at": "2026-10-10T20:45:44.039110+00:00",
+      "raw_sha256": "e993c4a8795d72f76a82331bc4466006870d8e99f954842165dbf61ac1467486",
+      "bytes": 2654,
+      "header": {
+        "accession": "0001072613-15-000316",
+        "cik": "0001084048",
+        "filer_ciks": [
+          "0001084048"
+        ],
+        "form": "CORRESP",
+        "accepted_at": "2015-06-11 15:55:19+00:00",
+        "issuer_ciks": [],
+        "subject_company_ciks": [],
+        "filed_by_ciks": [],
+        "reporting_owner_ciks": [],
+        "filed_for_ciks": [],
+        "private_to_public": true,
+        "public_release_date": null,
+        "archive_date": "2015-08-11"
+      },
+      "submissions_entry": {
+        "accession": "0001072613-15-000316",
+        "form": "CORRESP",
+        "accepted_at": "2015-06-11 19:55:19+00:00",
+        "primary_document": "filename1.htm",
+        "api_accepted_at": "2015-06-11T19:55:19.000Z",
+        "public_available_at": null
+      },
+      "current_reconciled_clock": null,
+      "exact_public_release": "Unknown without independently authenticated release proof; successful current GET only proves available by verified_at"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "cik": "0001375365",
+ "companyfacts_sha256": "a86287311caa0f1f61f559b16bce89d5e84bec8b1b7498793d84bd9be7647a13",
+ "cutoff": "2026-10-15T14:05:18.246579+00:00",
+ "documents": [
+  {
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+   "content_type": "text/html",
+   "effective_at": "2026-08-31T18:21:23+00:00",
+   "first_seen_at": "2026-10-09T04:07:14.756680+00:00",
+   "provider_id": "0001375365-26-000022",
+   "provider_metadata": {
+    "_contextual_normalization_proof": {
+     "content_type": "text/html",
+     "contract_sha256": "afff10cf9ee3083dc73cd1f034191b701bfa87a3e9b83659ada44ec7da0a8475",
+     "normalized_text_sha256": "211d60def84428a477d6915310eee40befb37fe76abf31bbd8b91e7104c069da",
+     "raw_sha256": "ff60bfb534690a6d87cbbb7c44a29efe26f5b22b55ac01b41f74446f7d04a20d"
+    },
+    "accession": "0001375365-26-000022",
+    "accession_filer_cik": "0001375365",
+    "authenticated_origin": "https://www.sec.gov",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/0001375365-26-000022-index.htm",
+    "form": "10-K",
+    "header_accepted_at": "2026-08-31T18:21:23+00:00",
+    "issuer_cik": "0001375365",
+    "manifest_source": "sec_submissions",
+    "primary_document": "smci-20260630.htm",
+    "primary_document_resolved": true,
+    "public_available_at": "2026-08-31T18:21:23+00:00"
+   },
+   "published_at": "2026-08-31T18:21:23+00:00",
+   "retrieved_at": "2026-10-09T04:07:14.756680+00:00",
+   "sha256": "ff60bfb534690a6d87cbbb7c44a29efe26f5b22b55ac01b41f74446f7d04a20d",
+   "title": "SEC 10-K 0001375365-26-000022"
+  }
+ ],
+ "ticker": "SMCI"
+}

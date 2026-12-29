@@ -1,0 +1,96 @@
+{
+  "native_writes": 0,
+  "broker_order_calls": 0,
+  "provider_gets": 3,
+  "references": [
+    {
+      "url": "https://paper-api.alpaca.markets/v2/assets/KOLD",
+      "retrieval_started": "2026-10-13 15:03:49.872823+00:00",
+      "retrieved_at": "2026-10-13 15:03:50.651218+00:00",
+      "raw_sha256": "7ffe1bfe72505ce12f17a833e533f7d86b84669f156b2a247de0d53fbff97df7",
+      "raw_bytes": 494,
+      "asset": {
+        "id": "81a38c81-9694-4a59-9a5d-65ddfda9091a",
+        "class": "us_equity",
+        "exchange": "ARCA",
+        "symbol": "KOLD",
+        "name": "ProShares UltraShort Bloomberg Natural Gas",
+        "status": "active",
+        "tradable": true,
+        "marginable": true,
+        "maintenance_margin_requirement": 100,
+        "margin_requirement_long": "100",
+        "margin_requirement_short": "100",
+        "shortable": false,
+        "easy_to_borrow": false,
+        "borrow_status": "hard_to_borrow",
+        "fractionable": true,
+        "attributes": [
+          "ptp_with_exception",
+          "fractional_eh_enabled",
+          "has_options",
+          "overnight_tradable"
+        ]
+      },
+      "inferred_type": "common_stock"
+    },
+    {
+      "url": "https://paper-api.alpaca.markets/v2/assets/GLDM",
+      "retrieval_started": "2026-10-13 15:03:50.651285+00:00",
+      "retrieved_at": "2026-10-13 15:03:50.888417+00:00",
+      "raw_sha256": "09cabfe1a415bfee6445f10189fe674d1da07eff2522883a9ab0e6518724c2a1",
+      "raw_bytes": 432,
+      "asset": {
+        "id": "b7fe5390-d746-4830-aedf-b9880865b48d",
+        "class": "us_equity",
+        "exchange": "ARCA",
+        "symbol": "GLDM",
+        "name": "SPDR Gold MiniShares",
+        "status": "active",
+        "tradable": true,
+        "marginable": true,
+        "maintenance_margin_requirement": 30,
+        "margin_requirement_long": "30",
+        "margin_requirement_short": "30",
+        "shortable": true,
+        "easy_to_borrow": true,
+        "borrow_status": "easy_to_borrow",
+        "fractionable": true,
+        "attributes": [
+          "fractional_eh_enabled",
+          "overnight_tradable"
+        ]
+      },
+      "inferred_type": "common_stock"
+    },
+    {
+      "url": "https://paper-api.alpaca.markets/v2/assets/GOOGM",
+      "retrieval_started": "2026-10-13 15:03:50.888436+00:00",
+      "retrieved_at": "2026-10-13 15:03:51.294445+00:00",
+      "raw_sha256": "4fca0733cfa2bd94ac1107a98ae1e87e755838a6b23cf72dadd8798e0d0a176a",
+      "raw_bytes": 538,
+      "asset": {
+        "id": "be4bfcd2-edc3-4609-9549-c4f12020e639",
+        "class": "us_equity",
+        "exchange": "NASDAQ",
+        "symbol": "GOOGM",
+        "name": "Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock",
+        "status": "active",
+        "tradable": true,
+        "marginable": true,
+        "maintenance_margin_requirement": 30,
+        "margin_requirement_long": "30",
+        "margin_requirement_short": "30",
+        "shortable": false,
+        "easy_to_borrow": false,
+        "borrow_status": "hard_to_borrow",
+        "fractionable": true,
+        "attributes": [
+          "fractional_eh_enabled",
+          "overnight_halted"
+        ]
+      },
+      "inferred_type": "adr"
+    }
+  ]
+}

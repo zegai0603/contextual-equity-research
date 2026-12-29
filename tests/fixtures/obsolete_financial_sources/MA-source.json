@@ -1,0 +1,10 @@
+{
+  "ticker": "MA",
+  "fundamental_id": "07df46ee-abd7-4d1f-ad49-90f7ac6f6168",
+  "cutoff": "2026-10-12 18:22:10.883507+00:00",
+  "version": "sec-companyfacts.v23",
+  "issuer_cik": "0001141391",
+  "object_key": "sec_companyfacts/dd/dd45d64e70e924f82dc27bedd22de1220a6f3a2ba5de36c4206baaad843c6f8e-0001141391",
+  "sha256": "dd45d64e70e924f82dc27bedd22de1220a6f3a2ba5de36c4206baaad843c6f8e",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001141391.json"
+}

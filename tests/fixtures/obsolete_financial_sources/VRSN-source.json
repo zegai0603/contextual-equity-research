@@ -1,0 +1,8 @@
+{
+  "ticker": "VRSN",
+  "cik": "0001014473",
+  "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001014473.json",
+  "observed_at": "2026-10-13T07:53:55.032963+00:00",
+  "sha256": "6f4d81e6d741988634de24edcb5a7422f2483c25a978837970eed258818bd2ea",
+  "cutoff": "2026-10-13T07:53:55.032963+00:00"
+}

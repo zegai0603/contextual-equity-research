@@ -1,0 +1,1127 @@
+{
+  "fixture_source_sha256": "fa9a2fc58e808aa61bfe01b8d3711f808eb36d8f6b7d52e8d5034331a4378df3",
+  "fixture_source_note": "Exact current balance table, its XBRL contexts and units extracted from immutable source; no amounts changed. Company Facts subset retains only original cash/ownership concepts.",
+  "companyfacts": {
+    "cik": 1679273,
+    "entityName": "LAMB WESTON HOLDINGS, INC.",
+    "facts": {
+      "us-gaap": {
+        "CashAndCashEquivalentsAtCarryingValue": {
+          "description": "Amount of currency on hand as well as demand deposits with banks or financial institutions. Includes other kinds of accounts that have the general characteristics of demand deposits. Also includes short-term, highly liquid investments that are both readily convertible to known amounts of cash and so near their maturity that they present insignificant risk of changes in value because of changes in interest rates. Excludes cash and cash equivalents within disposal group and discontinued operation.",
+          "label": "Cash and Cash Equivalents, at Carrying Value",
+          "units": {
+            "USD": [
+              {
+                "accn": "0001558370-17-005308",
+                "end": "2014-06-01",
+                "filed": "2017-07-25",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2014Q2I",
+                "fy": 2017,
+                "val": 27000000
+              },
+              {
+                "accn": "0001558370-17-000080",
+                "end": "2015-05-31",
+                "filed": "2017-01-10",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2017,
+                "val": 30600000
+              },
+              {
+                "accn": "0001558370-17-002479",
+                "end": "2015-05-31",
+                "filed": "2017-04-06",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2017,
+                "val": 30600000
+              },
+              {
+                "accn": "0001558370-17-005308",
+                "end": "2015-05-31",
+                "filed": "2017-07-25",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2017,
+                "val": 30600000
+              },
+              {
+                "accn": "0001558370-18-005726",
+                "end": "2015-05-31",
+                "filed": "2018-07-26",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2015Q2I",
+                "fy": 2018,
+                "val": 30600000
+              },
+              {
+                "accn": "0001558370-17-000080",
+                "end": "2015-11-29",
+                "filed": "2017-01-10",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2015Q4I",
+                "fy": 2017,
+                "val": 23900000
+              },
+              {
+                "accn": "0001558370-17-002479",
+                "end": "2016-02-28",
+                "filed": "2017-04-06",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2016Q1I",
+                "fy": 2017,
+                "val": 36600000
+              },
+              {
+                "accn": "0001558370-17-000080",
+                "end": "2016-05-29",
+                "filed": "2017-01-10",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2017,
+                "val": 36400000
+              },
+              {
+                "accn": "0001558370-17-002479",
+                "end": "2016-05-29",
+                "filed": "2017-04-06",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2017,
+                "val": 36400000
+              },
+              {
+                "accn": "0001558370-17-005308",
+                "end": "2016-05-29",
+                "filed": "2017-07-25",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2017,
+                "val": 36400000
+              },
+              {
+                "accn": "0001558370-17-007269",
+                "end": "2016-05-29",
+                "filed": "2017-10-04",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2018,
+                "val": 36400000
+              },
+              {
+                "accn": "0001558370-18-000022",
+                "end": "2016-05-29",
+                "filed": "2018-01-04",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2018,
+                "val": 36400000
+              },
+              {
+                "accn": "0001558370-18-002794",
+                "end": "2016-05-29",
+                "filed": "2018-04-05",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2018,
+                "val": 36400000
+              },
+              {
+                "accn": "0001558370-18-005726",
+                "end": "2016-05-29",
+                "filed": "2018-07-26",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2016Q2I",
+                "fy": 2018,
+                "val": 36400000
+              },
+              {
+                "accn": "0001558370-17-007269",
+                "end": "2016-08-28",
+                "filed": "2017-10-04",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2016Q3I",
+                "fy": 2018,
+                "val": 72400000
+              },
+              {
+                "accn": "0001558370-17-000080",
+                "end": "2016-11-27",
+                "filed": "2017-01-10",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2017,
+                "val": 69400000
+              },
+              {
+                "accn": "0001558370-18-000022",
+                "end": "2016-11-27",
+                "filed": "2018-01-04",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2016Q4I",
+                "fy": 2018,
+                "val": 69400000
+              },
+              {
+                "accn": "0001558370-17-002479",
+                "end": "2017-02-26",
+                "filed": "2017-04-06",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2017,
+                "val": 37500000
+              },
+              {
+                "accn": "0001558370-18-002794",
+                "end": "2017-02-26",
+                "filed": "2018-04-05",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2017Q1I",
+                "fy": 2018,
+                "val": 37500000
+              },
+              {
+                "accn": "0001558370-17-005308",
+                "end": "2017-05-28",
+                "filed": "2017-07-25",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2017,
+                "val": 57100000
+              },
+              {
+                "accn": "0001558370-17-007269",
+                "end": "2017-05-28",
+                "filed": "2017-10-04",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2018,
+                "val": 57100000
+              },
+              {
+                "accn": "0001558370-18-000022",
+                "end": "2017-05-28",
+                "filed": "2018-01-04",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2018,
+                "val": 57100000
+              },
+              {
+                "accn": "0001558370-18-002794",
+                "end": "2017-05-28",
+                "filed": "2018-04-05",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2018,
+                "val": 57100000
+              },
+              {
+                "accn": "0001558370-18-005726",
+                "end": "2017-05-28",
+                "filed": "2018-07-26",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2017Q2I",
+                "fy": 2018,
+                "val": 57100000
+              },
+              {
+                "accn": "0001558370-17-007269",
+                "end": "2017-08-27",
+                "filed": "2017-10-04",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2017Q3I",
+                "fy": 2018,
+                "val": 69800000
+              },
+              {
+                "accn": "0001558370-18-000022",
+                "end": "2017-11-26",
+                "filed": "2018-01-04",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2017Q4I",
+                "fy": 2018,
+                "val": 71100000
+              },
+              {
+                "accn": "0001558370-18-002794",
+                "end": "2018-02-25",
+                "filed": "2018-04-05",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2018Q1I",
+                "fy": 2018,
+                "val": 49400000
+              },
+              {
+                "accn": "0001558370-18-005726",
+                "end": "2018-05-27",
+                "filed": "2018-07-26",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2018,
+                "val": 55600000
+              },
+              {
+                "accn": "0001558370-18-007616",
+                "end": "2018-05-27",
+                "filed": "2018-10-02",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2019,
+                "val": 55600000
+              },
+              {
+                "accn": "0001558370-19-000033",
+                "end": "2018-05-27",
+                "filed": "2019-01-04",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2019,
+                "val": 55600000
+              },
+              {
+                "accn": "0001558370-19-002742",
+                "end": "2018-05-27",
+                "filed": "2019-04-02",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2019,
+                "val": 55600000
+              },
+              {
+                "accn": "0001558370-19-006311",
+                "end": "2018-05-27",
+                "filed": "2019-07-25",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2018Q2I",
+                "fy": 2019,
+                "val": 55600000
+              },
+              {
+                "accn": "0001558370-18-007616",
+                "end": "2018-08-26",
+                "filed": "2018-10-02",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2018Q3I",
+                "fy": 2019,
+                "val": 150500000
+              },
+              {
+                "accn": "0001558370-19-000033",
+                "end": "2018-11-25",
+                "filed": "2019-01-04",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2018Q4I",
+                "fy": 2019,
+                "val": 121600000
+              },
+              {
+                "accn": "0001558370-19-002742",
+                "end": "2019-02-24",
+                "filed": "2019-04-02",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2019Q1I",
+                "fy": 2019,
+                "val": 17200000
+              },
+              {
+                "accn": "0001558370-19-006311",
+                "end": "2019-05-26",
+                "filed": "2019-07-25",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2019,
+                "val": 12200000
+              },
+              {
+                "accn": "0001558370-19-008763",
+                "end": "2019-05-26",
+                "filed": "2019-10-02",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2020,
+                "val": 12200000
+              },
+              {
+                "accn": "0001558370-20-000031",
+                "end": "2019-05-26",
+                "filed": "2020-01-03",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2020,
+                "val": 12200000
+              },
+              {
+                "accn": "0001558370-20-003511",
+                "end": "2019-05-26",
+                "filed": "2020-04-01",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2020,
+                "val": 12200000
+              },
+              {
+                "accn": "0001558370-20-008501",
+                "end": "2019-05-26",
+                "filed": "2020-07-28",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2019Q2I",
+                "fy": 2020,
+                "val": 12200000
+              },
+              {
+                "accn": "0001558370-19-008763",
+                "end": "2019-08-25",
+                "filed": "2019-10-02",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2019Q3I",
+                "fy": 2020,
+                "val": 19000000
+              },
+              {
+                "accn": "0001558370-20-000031",
+                "end": "2019-11-24",
+                "filed": "2020-01-03",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2019Q4I",
+                "fy": 2020,
+                "val": 23800000
+              },
+              {
+                "accn": "0001558370-20-003511",
+                "end": "2020-02-23",
+                "filed": "2020-04-01",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2020Q1I",
+                "fy": 2020,
+                "val": 30100000
+              },
+              {
+                "accn": "0001558370-20-008501",
+                "end": "2020-05-31",
+                "filed": "2020-07-28",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2020,
+                "val": 1364000000
+              },
+              {
+                "accn": "0001558370-20-011400",
+                "end": "2020-05-31",
+                "filed": "2020-10-07",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2021,
+                "val": 1364000000
+              },
+              {
+                "accn": "0001558370-21-000077",
+                "end": "2020-05-31",
+                "filed": "2021-01-07",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2021,
+                "val": 1364000000
+              },
+              {
+                "accn": "0001558370-21-004037",
+                "end": "2020-05-31",
+                "filed": "2021-04-07",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2021,
+                "val": 1364000000
+              },
+              {
+                "accn": "0001558370-21-009330",
+                "end": "2020-05-31",
+                "filed": "2021-07-27",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2020Q2I",
+                "fy": 2021,
+                "val": 1364000000
+              },
+              {
+                "accn": "0001558370-20-011400",
+                "end": "2020-08-30",
+                "filed": "2020-10-07",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2020Q3I",
+                "fy": 2021,
+                "val": 1032500000
+              },
+              {
+                "accn": "0001558370-21-000077",
+                "end": "2020-11-29",
+                "filed": "2021-01-07",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2020Q4I",
+                "fy": 2021,
+                "val": 763900000
+              },
+              {
+                "accn": "0001558370-21-004037",
+                "end": "2021-02-28",
+                "filed": "2021-04-07",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2021Q1I",
+                "fy": 2021,
+                "val": 714300000
+              },
+              {
+                "accn": "0001558370-21-009330",
+                "end": "2021-05-30",
+                "filed": "2021-07-27",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2021,
+                "val": 783500000
+              },
+              {
+                "accn": "0001558370-21-013063",
+                "end": "2021-05-30",
+                "filed": "2021-10-07",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2022,
+                "val": 783500000
+              },
+              {
+                "accn": "0001558370-22-000090",
+                "end": "2021-05-30",
+                "filed": "2022-01-06",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2022,
+                "val": 783500000
+              },
+              {
+                "accn": "0001558370-22-005152",
+                "end": "2021-05-30",
+                "filed": "2022-04-07",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2022,
+                "val": 783500000
+              },
+              {
+                "accn": "0001558370-22-011121",
+                "end": "2021-05-30",
+                "filed": "2022-07-27",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2021Q2I",
+                "fy": 2022,
+                "val": 783500000
+              },
+              {
+                "accn": "0001558370-21-013063",
+                "end": "2021-08-29",
+                "filed": "2021-10-07",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2021Q3I",
+                "fy": 2022,
+                "val": 789700000
+              },
+              {
+                "accn": "0001558370-22-000090",
+                "end": "2021-11-28",
+                "filed": "2022-01-06",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2021Q4I",
+                "fy": 2022,
+                "val": 621900000
+              },
+              {
+                "accn": "0001558370-22-005152",
+                "end": "2022-02-27",
+                "filed": "2022-04-07",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2022Q1I",
+                "fy": 2022,
+                "val": 428600000
+              },
+              {
+                "accn": "0001558370-22-011121",
+                "end": "2022-05-29",
+                "filed": "2022-07-27",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2022,
+                "val": 525000000
+              },
+              {
+                "accn": "0001558370-22-014848",
+                "end": "2022-05-29",
+                "filed": "2022-10-05",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2023,
+                "val": 525000000
+              },
+              {
+                "accn": "0001558370-23-000048",
+                "end": "2022-05-29",
+                "filed": "2023-01-05",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2023,
+                "val": 525000000
+              },
+              {
+                "accn": "0001558370-23-005546",
+                "end": "2022-05-29",
+                "filed": "2023-04-06",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2023,
+                "val": 525000000
+              },
+              {
+                "accn": "0001558370-23-012203",
+                "end": "2022-05-29",
+                "filed": "2023-07-25",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2022Q2I",
+                "fy": 2023,
+                "val": 525000000
+              },
+              {
+                "accn": "0001558370-22-014848",
+                "end": "2022-08-28",
+                "filed": "2022-10-05",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2022Q3I",
+                "fy": 2023,
+                "val": 485300000
+              },
+              {
+                "accn": "0001558370-23-000048",
+                "end": "2022-11-27",
+                "filed": "2023-01-05",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2022Q4I",
+                "fy": 2023,
+                "val": 419400000
+              },
+              {
+                "accn": "0001558370-23-005546",
+                "end": "2023-02-26",
+                "filed": "2023-04-06",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2023Q1I",
+                "fy": 2023,
+                "val": 675000000
+              },
+              {
+                "accn": "0001558370-23-012203",
+                "end": "2023-05-28",
+                "filed": "2023-07-25",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2023,
+                "val": 304800000
+              },
+              {
+                "accn": "0001558370-23-016256",
+                "end": "2023-05-28",
+                "filed": "2023-10-05",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2024,
+                "val": 304800000
+              },
+              {
+                "accn": "0001558370-24-000050",
+                "end": "2023-05-28",
+                "filed": "2024-01-04",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2024,
+                "val": 304800000
+              },
+              {
+                "accn": "0001679273-24-000021",
+                "end": "2023-05-28",
+                "filed": "2024-04-04",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2024,
+                "val": 304800000
+              },
+              {
+                "accn": "0001679273-24-000036",
+                "end": "2023-05-28",
+                "filed": "2024-07-24",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2023Q2I",
+                "fy": 2024,
+                "val": 304800000
+              },
+              {
+                "accn": "0001558370-23-016256",
+                "end": "2023-08-27",
+                "filed": "2023-10-05",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2023Q3I",
+                "fy": 2024,
+                "val": 163300000
+              },
+              {
+                "accn": "0001558370-24-000050",
+                "end": "2023-11-26",
+                "filed": "2024-01-04",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2023Q4I",
+                "fy": 2024,
+                "val": 78300000
+              },
+              {
+                "accn": "0001679273-24-000021",
+                "end": "2024-02-25",
+                "filed": "2024-04-04",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2024Q1I",
+                "fy": 2024,
+                "val": 62300000
+              },
+              {
+                "accn": "0001679273-24-000036",
+                "end": "2024-05-26",
+                "filed": "2024-07-24",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2024,
+                "val": 71400000
+              },
+              {
+                "accn": "0001679273-24-000073",
+                "end": "2024-05-26",
+                "filed": "2024-10-02",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2025,
+                "val": 71400000
+              },
+              {
+                "accn": "0001679273-24-000087",
+                "end": "2024-05-26",
+                "filed": "2024-12-20",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2025,
+                "val": 71400000
+              },
+              {
+                "accn": "0001679273-25-000026",
+                "end": "2024-05-26",
+                "filed": "2025-04-03",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2025,
+                "val": 71400000
+              },
+              {
+                "accn": "0001679273-25-000049",
+                "end": "2024-05-26",
+                "filed": "2025-07-23",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2024Q2I",
+                "fy": 2025,
+                "val": 71400000
+              },
+              {
+                "accn": "0001679273-24-000073",
+                "end": "2024-08-25",
+                "filed": "2024-10-02",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2024Q3I",
+                "fy": 2025,
+                "val": 120800000
+              },
+              {
+                "accn": "0001679273-24-000087",
+                "end": "2024-11-24",
+                "filed": "2024-12-20",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2024Q4I",
+                "fy": 2025,
+                "val": 79000000
+              },
+              {
+                "accn": "0001679273-25-000026",
+                "end": "2025-02-23",
+                "filed": "2025-04-03",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2025Q1I",
+                "fy": 2025,
+                "val": 67500000
+              },
+              {
+                "accn": "0001679273-25-000049",
+                "end": "2025-05-25",
+                "filed": "2025-07-23",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2025,
+                "val": 70700000
+              },
+              {
+                "accn": "0001679273-25-000070",
+                "end": "2025-05-25",
+                "filed": "2025-09-30",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2026,
+                "val": 70700000
+              },
+              {
+                "accn": "0001679273-25-000076",
+                "end": "2025-05-25",
+                "filed": "2025-12-19",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2026,
+                "val": 70700000
+              },
+              {
+                "accn": "0001679273-26-000013",
+                "end": "2025-05-25",
+                "filed": "2026-04-01",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2026,
+                "val": 70700000
+              },
+              {
+                "accn": "0001679273-26-000026",
+                "end": "2025-05-25",
+                "filed": "2026-07-24",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2025Q2I",
+                "fy": 2026,
+                "val": 70700000
+              },
+              {
+                "accn": "0001679273-25-000070",
+                "end": "2025-08-24",
+                "filed": "2025-09-30",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2025Q3I",
+                "fy": 2026,
+                "val": 98600000
+              },
+              {
+                "accn": "0001679273-25-000076",
+                "end": "2025-11-23",
+                "filed": "2025-12-19",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2025Q4I",
+                "fy": 2026,
+                "val": 82700000
+              },
+              {
+                "accn": "0001679273-26-000013",
+                "end": "2026-02-22",
+                "filed": "2026-04-01",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2026Q1I",
+                "fy": 2026,
+                "val": 57500000
+              },
+              {
+                "accn": "0001679273-26-000026",
+                "end": "2026-05-31",
+                "filed": "2026-07-24",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2026,
+                "val": 68200000
+              },
+              {
+                "accn": "0001679273-26-000052",
+                "end": "2026-05-31",
+                "filed": "2026-10-06",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2026Q2I",
+                "fy": 2027,
+                "val": 68200000
+              },
+              {
+                "accn": "0001679273-26-000052",
+                "end": "2026-08-30",
+                "filed": "2026-10-06",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2026Q3I",
+                "fy": 2027,
+                "val": 166300000
+              }
+            ]
+          }
+        },
+        "RedeemableNoncontrollingInterestEquityCarryingAmount": {
+          "description": "As of the reporting date, the aggregate carrying amount of all noncontrolling interests which are redeemable by the (parent) entity (1) at a fixed or determinable price on a fixed or determinable date, (2) at the option of the holder of the noncontrolling interest, or (3) upon occurrence of an event that is not solely within the control of the (parent) entity. This item includes noncontrolling interest holder's ownership (or holders' ownership) regardless of the type of equity interest (common, preferred, other) including all potential organizational (legal) forms of the investee entity.",
+          "label": "Redeemable Noncontrolling Interest, Equity, Carrying Amount",
+          "units": {
+            "USD": [
+              {
+                "accn": "0001558370-17-000080",
+                "end": "2016-05-29",
+                "filed": "2017-01-10",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2017,
+                "val": 47400000
+              },
+              {
+                "accn": "0001558370-17-002479",
+                "end": "2016-05-29",
+                "filed": "2017-04-06",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2017,
+                "val": 47400000
+              },
+              {
+                "accn": "0001558370-17-005308",
+                "end": "2016-05-29",
+                "filed": "2017-07-25",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2016Q2I",
+                "fy": 2017,
+                "val": 47400000
+              },
+              {
+                "accn": "0001558370-17-000080",
+                "end": "2016-11-27",
+                "filed": "2017-01-10",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2016Q4I",
+                "fy": 2017,
+                "val": 50000000
+              },
+              {
+                "accn": "0001558370-17-002479",
+                "end": "2017-02-26",
+                "filed": "2017-04-06",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2017Q1I",
+                "fy": 2017,
+                "val": 50700000
+              },
+              {
+                "accn": "0001558370-17-005308",
+                "end": "2017-05-28",
+                "filed": "2017-07-25",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2017,
+                "val": 50700000
+              },
+              {
+                "accn": "0001558370-17-007269",
+                "end": "2017-05-28",
+                "filed": "2017-10-04",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2018,
+                "val": 50700000
+              },
+              {
+                "accn": "0001558370-18-000022",
+                "end": "2017-05-28",
+                "filed": "2018-01-04",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2018,
+                "val": 50700000
+              },
+              {
+                "accn": "0001558370-18-002794",
+                "end": "2017-05-28",
+                "filed": "2018-04-05",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2018,
+                "val": 50700000
+              },
+              {
+                "accn": "0001558370-18-005726",
+                "end": "2017-05-28",
+                "filed": "2018-07-26",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2017Q2I",
+                "fy": 2018,
+                "val": 50700000
+              },
+              {
+                "accn": "0001558370-17-007269",
+                "end": "2017-08-27",
+                "filed": "2017-10-04",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2017Q3I",
+                "fy": 2018,
+                "val": 54100000
+              },
+              {
+                "accn": "0001558370-18-000022",
+                "end": "2017-11-26",
+                "filed": "2018-01-04",
+                "form": "10-Q",
+                "fp": "Q2",
+                "frame": "CY2017Q4I",
+                "fy": 2018,
+                "val": 56500000
+              },
+              {
+                "accn": "0001558370-18-002794",
+                "end": "2018-02-25",
+                "filed": "2018-04-05",
+                "form": "10-Q",
+                "fp": "Q3",
+                "frame": "CY2018Q1I",
+                "fy": 2018,
+                "val": 54600000
+              },
+              {
+                "accn": "0001558370-18-005726",
+                "end": "2018-05-27",
+                "filed": "2018-07-26",
+                "form": "10-K",
+                "fp": "FY",
+                "fy": 2018,
+                "val": 55600000
+              },
+              {
+                "accn": "0001558370-18-007616",
+                "end": "2018-05-27",
+                "filed": "2018-10-02",
+                "form": "10-Q",
+                "fp": "Q1",
+                "fy": 2019,
+                "val": 55600000
+              },
+              {
+                "accn": "0001558370-19-000033",
+                "end": "2018-05-27",
+                "filed": "2019-01-04",
+                "form": "10-Q",
+                "fp": "Q2",
+                "fy": 2019,
+                "val": 55600000
+              },
+              {
+                "accn": "0001558370-19-002742",
+                "end": "2018-05-27",
+                "filed": "2019-04-02",
+                "form": "10-Q",
+                "fp": "Q3",
+                "fy": 2019,
+                "val": 55600000
+              },
+              {
+                "accn": "0001558370-19-006311",
+                "end": "2018-05-27",
+                "filed": "2019-07-25",
+                "form": "10-K",
+                "fp": "FY",
+                "frame": "CY2018Q2I",
+                "fy": 2019,
+                "val": 55600000
+              },
+              {
+                "accn": "0001558370-18-007616",
+                "end": "2018-08-26",
+                "filed": "2018-10-02",
+                "form": "10-Q",
+                "fp": "Q1",
+                "frame": "CY2018Q3I",
+                "fy": 2019,
+                "val": 57200000
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "document": {
+    "provider_id": "0001679273-26-000052",
+    "source_name": "sec_edgar",
+    "source_type": "sec",
+    "evidence_tier": "tier_1_primary",
+    "canonical_url": "https://www.sec.gov/Archives/edgar/data/1679273/000167927326000052/lw-20260830.htm",
+    "title": "SEC 10-Q 0001679273-26-000052",
+    "content_type": "text/html",
+    "published_at": "2026-10-06T14:11:29+00:00",
+    "first_seen_at": "2026-10-07 17:16:38.004946+00:00",
+    "retrieved_at": "2026-10-07 17:16:38.004946+00:00",
+    "effective_at": "2026-10-06 14:11:29+00:00",
+    "provider_metadata": {
+      "form": "10-Q",
+      "accession": "0001679273-26-000052",
+      "issuer_cik": "0001679273",
+      "accession_filer_cik": "0001679273",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1679273/000167927326000052/0001679273-26-000052-index.htm",
+      "primary_document": "lw-20260830.htm",
+      "primary_document_resolved": true,
+      "authenticated_origin": "https://www.sec.gov",
+      "manifest_source": "sec_submissions",
+      "header_accepted_at": "2026-10-06T14:11:29+00:00",
+      "public_available_at": "2026-10-06T14:11:29+00:00"
+    },
+    "raw_text": "<html xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:ixt-sec=\"http://www.sec.gov/inlineXBRL/transformation/2015-08-31\" xmlns:ix=\"http://www.xbrl.org/2013/inlineXBRL\" xmlns:ixt=\"http://www.xbrl.org/inlineXBRL/transformation/2020-02-12\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:dei=\"http://xbrl.sec.gov/dei/2026\" xmlns:us-gaap=\"http://fasb.org/us-gaap/2026\" xmlns:srt=\"http://fasb.org/srt/2026\" xmlns:xbrli=\"http://www.xbrl.org/2003/instance\" xmlns:iso4217=\"http://www.xbrl.org/2003/iso4217\" xmlns:xbrldi=\"http://xbrl.org/2006/xbrldi\" xmlns:ecd=\"http://xbrl.sec.gov/ecd/2026\" xmlns:lw=\"http://www.lambweston.com/20260830\" xmlns:link=\"http://www.xbrl.org/2003/linkbase\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><body><xbrli:unit id=\"shares\"><xbrli:measure>xbrli:shares</xbrli:measure></xbrli:unit><xbrli:unit id=\"usd\"><xbrli:measure>iso4217:USD</xbrli:measure></xbrli:unit><xbrli:unit id=\"usdPerShare\"><xbrli:divide><xbrli:unitnumerator><xbrli:measure>iso4217:USD</xbrli:measure></xbrli:unitnumerator><xbrli:unitdenominator><xbrli:measure>xbrli:shares</xbrli:measure></xbrli:unitdenominator></xbrli:divide></xbrli:unit><xbrli:context id=\"c-4\"><xbrli:entity><xbrli:identifier scheme=\"http://www.sec.gov/CIK\">0001679273</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-08-30</xbrli:instant></xbrli:period></xbrli:context><xbrli:context id=\"c-5\"><xbrli:entity><xbrli:identifier scheme=\"http://www.sec.gov/CIK\">0001679273</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2026-05-31</xbrli:instant></xbrli:period></xbrli:context><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:100.000%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:78.596%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:8.748%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.406%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:8.750%\"></td><td style=\"width:0.1%\"></td></tr><tr><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 1pt;text-align:center;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:8pt;font-weight:700;line-height:120%\">August 30,<br/>2026</span></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 1pt;text-align:center;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:8pt;font-weight:700;line-height:120%\">May 31, 2026</span></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:700;line-height:120%\">ASSETS</span></td><td colspan=\"3\" style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:0 1pt\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"3\" style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:0 1pt\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Current assets:</span></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Cash and cash equivalents</span></td><td style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">$</span></td><td style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 0;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-84\" name=\"us-gaap:CashAndCashEquivalentsAtCarryingValue\" scale=\"6\" unitref=\"usd\">166.3</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">$</span></td><td style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 0;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-85\" name=\"us-gaap:CashAndCashEquivalentsAtCarryingValue\" scale=\"6\" unitref=\"usd\">68.2</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><div style=\"padding-left:11.52pt\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Receivables, net of allowances of $<ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-86\" name=\"us-gaap:AllowanceForDoubtfulAccountsReceivableCurrent\" scale=\"6\" unitref=\"usd\">1.6</ix:nonfraction> and $<ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-87\" name=\"us-gaap:AllowanceForDoubtfulAccountsReceivableCurrent\" scale=\"6\" unitref=\"usd\">1.9</ix:nonfraction></span></div></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-88\" name=\"us-gaap:ReceivablesNetCurrent\" scale=\"6\" unitref=\"usd\">787.7</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-89\" name=\"us-gaap:ReceivablesNetCurrent\" scale=\"6\" unitref=\"usd\">779.1</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Inventories</span></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-90\" name=\"us-gaap:InventoryNet\" scale=\"6\" unitref=\"usd\">965.3</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-91\" name=\"us-gaap:InventoryNet\" scale=\"6\" unitref=\"usd\">968.5</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Prepaid expenses and other current assets</span></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-92\" name=\"us-gaap:PrepaidExpenseAndOtherAssetsCurrent\" scale=\"6\" unitref=\"usd\">130.5</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-93\" name=\"us-gaap:PrepaidExpenseAndOtherAssetsCurrent\" scale=\"6\" unitref=\"usd\">198.6</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 18.28pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:700;line-height:120%\">Total current assets</span></td><td colspan=\"2\" style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-94\" name=\"us-gaap:AssetsCurrent\" scale=\"6\" unitref=\"usd\">2,049.8</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"2\" style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-95\" name=\"us-gaap:AssetsCurrent\" scale=\"6\" unitref=\"usd\">2,014.4</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Property, plant and equipment, net</span></td><td colspan=\"2\" style=\"border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-96\" name=\"us-gaap:PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization\" scale=\"6\" unitref=\"usd\">3,618.9</ix:nonfraction>\u00a0</span></td><td style=\"border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-97\" name=\"us-gaap:PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization\" scale=\"6\" unitref=\"usd\">3,690.0</ix:nonfraction>\u00a0</span></td><td style=\"border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Operating lease assets</span></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-98\" name=\"us-gaap:OperatingLeaseRightOfUseAsset\" scale=\"6\" unitref=\"usd\">105.9</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-99\" name=\"us-gaap:OperatingLeaseRightOfUseAsset\" scale=\"6\" unitref=\"usd\">111.6</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Goodwill</span></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-100\" name=\"us-gaap:Goodwill\" scale=\"6\" unitref=\"usd\">1,124.9</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-101\" name=\"us-gaap:Goodwill\" scale=\"6\" unitref=\"usd\">1,130.1</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Intangible assets, net</span></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-102\" name=\"us-gaap:IntangibleAssetsNetExcludingGoodwill\" scale=\"6\" unitref=\"usd\">106.6</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-103\" name=\"us-gaap:IntangibleAssetsNetExcludingGoodwill\" scale=\"6\" unitref=\"usd\">108.3</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Other assets</span></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-104\" name=\"us-gaap:OtherAssetsNoncurrent\" scale=\"6\" unitref=\"usd\">317.2</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-105\" name=\"us-gaap:OtherAssetsNoncurrent\" scale=\"6\" unitref=\"usd\">325.7</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 18.28pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:700;line-height:120%\">Total assets</span></td><td style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">$</span></td><td style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 0;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-106\" name=\"us-gaap:Assets\" scale=\"6\" unitref=\"usd\">7,323.3</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">$</span></td><td style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 0;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-107\" name=\"us-gaap:Assets\" scale=\"6\" unitref=\"usd\">7,380.1</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr style=\"height:15pt\"><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"3\" style=\"border-top:3pt double #000000;padding:0 1pt\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"3\" style=\"border-top:3pt double #000000;padding:0 1pt\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:700;line-height:120%\">LIABILITIES AND STOCKHOLDERS\u2019 EQUITY</span></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Current liabilities:</span></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Short-term borrowings</span></td><td style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">$</span></td><td style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 0;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-108\" name=\"us-gaap:ShortTermBorrowings\" scale=\"6\" unitref=\"usd\">279.3</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">$</span></td><td style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 0;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-109\" name=\"us-gaap:ShortTermBorrowings\" scale=\"6\" unitref=\"usd\">249.4</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Current portion of long-term debt and financing obligations</span></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-110\" name=\"us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent\" scale=\"6\" unitref=\"usd\">70.8</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-111\" name=\"us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent\" scale=\"6\" unitref=\"usd\">70.6</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Accounts payable</span></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-112\" name=\"us-gaap:AccountsPayableCurrent\" scale=\"6\" unitref=\"usd\">631.1</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-113\" name=\"us-gaap:AccountsPayableCurrent\" scale=\"6\" unitref=\"usd\">613.1</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Accrued liabilities</span></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-114\" name=\"us-gaap:AccruedLiabilitiesCurrent\" scale=\"6\" unitref=\"usd\">427.8</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-115\" name=\"us-gaap:AccruedLiabilitiesCurrent\" scale=\"6\" unitref=\"usd\">482.4</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 18.28pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:700;line-height:120%\">Total current liabilities</span></td><td colspan=\"2\" style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-116\" name=\"us-gaap:LiabilitiesCurrent\" scale=\"6\" unitref=\"usd\">1,409.0</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"2\" style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-117\" name=\"us-gaap:LiabilitiesCurrent\" scale=\"6\" unitref=\"usd\">1,415.5</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Long-term liabilities:</span></td><td colspan=\"3\" style=\"border-top:0.75pt solid #000000;padding:0 1pt\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"3\" style=\"border-top:0.75pt solid #000000;padding:0 1pt\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Long-term debt and financing obligations, excluding current portion</span></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-118\" name=\"us-gaap:LongTermDebtAndCapitalLeaseObligations\" scale=\"6\" unitref=\"usd\">3,578.5</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-119\" name=\"us-gaap:LongTermDebtAndCapitalLeaseObligations\" scale=\"6\" unitref=\"usd\">3,595.2</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Deferred income taxes</span></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-120\" name=\"us-gaap:DeferredIncomeTaxLiabilitiesNet\" scale=\"6\" unitref=\"usd\">284.9</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-121\" name=\"us-gaap:DeferredIncomeTaxLiabilitiesNet\" scale=\"6\" unitref=\"usd\">297.5</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Other noncurrent liabilities</span></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-122\" name=\"us-gaap:OtherLiabilitiesNoncurrent\" scale=\"6\" unitref=\"usd\">244.2</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-123\" name=\"us-gaap:OtherLiabilitiesNoncurrent\" scale=\"6\" unitref=\"usd\">247.0</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 18.28pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:700;line-height:120%\">Total long-term liabilities</span></td><td colspan=\"2\" style=\"border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-124\" name=\"us-gaap:LiabilitiesNoncurrent\" scale=\"6\" unitref=\"usd\">4,107.6</ix:nonfraction>\u00a0</span></td><td style=\"border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-125\" name=\"us-gaap:LiabilitiesNoncurrent\" scale=\"6\" unitref=\"usd\">4,139.7</ix:nonfraction>\u00a0</span></td><td style=\"border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Commitments and contingencies</span></td><td colspan=\"3\" style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:0 1pt\"><ix:nonfraction contextref=\"c-4\" id=\"f-126\" name=\"us-gaap:CommitmentsAndContingencies\" unitref=\"usd\" xsi:nil=\"true\"></ix:nonfraction></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"3\" style=\"background-color:#cceeff;border-top:0.75pt solid #000000;padding:0 1pt\"><ix:nonfraction contextref=\"c-5\" id=\"f-127\" name=\"us-gaap:CommitmentsAndContingencies\" unitref=\"usd\" xsi:nil=\"true\"></ix:nonfraction></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Stockholders\u2019 equity:</span></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><div style=\"padding-left:11.52pt\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Common stock of $<ix:nonfraction contextref=\"c-5\" decimals=\"2\" id=\"f-128\" name=\"us-gaap:CommonStockParOrStatedValuePerShare\" scale=\"0\" unitref=\"usdPerShare\"><ix:nonfraction contextref=\"c-4\" decimals=\"2\" id=\"f-129\" name=\"us-gaap:CommonStockParOrStatedValuePerShare\" scale=\"0\" unitref=\"usdPerShare\">1.00</ix:nonfraction></ix:nonfraction> par value, <ix:nonfraction contextref=\"c-4\" decimals=\"INF\" format=\"ixt:num-dot-decimal\" id=\"f-130\" name=\"us-gaap:CommonStockSharesAuthorized\" scale=\"0\" unitref=\"shares\"><ix:nonfraction contextref=\"c-5\" decimals=\"INF\" format=\"ixt:num-dot-decimal\" id=\"f-131\" name=\"us-gaap:CommonStockSharesAuthorized\" scale=\"0\" unitref=\"shares\">600,000,000</ix:nonfraction></ix:nonfraction> shares authorized; <ix:nonfraction contextref=\"c-4\" decimals=\"INF\" format=\"ixt:num-dot-decimal\" id=\"f-132\" name=\"us-gaap:CommonStockSharesIssued\" scale=\"0\" unitref=\"shares\">152,590,803</ix:nonfraction> and <ix:nonfraction contextref=\"c-5\" decimals=\"INF\" format=\"ixt:num-dot-decimal\" id=\"f-133\" name=\"us-gaap:CommonStockSharesIssued\" scale=\"0\" unitref=\"shares\">152,134,757</ix:nonfraction> shares issued</span></div></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-134\" name=\"us-gaap:CommonStockValue\" scale=\"6\" unitref=\"usd\">152.6</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-135\" name=\"us-gaap:CommonStockValue\" scale=\"6\" unitref=\"usd\">152.1</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 1pt;text-align:left;vertical-align:bottom\"><div style=\"padding-left:11.52pt\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Treasury stock, at cost, <ix:nonfraction contextref=\"c-4\" decimals=\"INF\" format=\"ixt:num-dot-decimal\" id=\"f-136\" name=\"us-gaap:TreasuryStockCommonShares\" scale=\"0\" unitref=\"shares\">14,829,332</ix:nonfraction> and <ix:nonfraction contextref=\"c-5\" decimals=\"INF\" format=\"ixt:num-dot-decimal\" id=\"f-137\" name=\"us-gaap:TreasuryStockCommonShares\" scale=\"0\" unitref=\"shares\">14,679,316</ix:nonfraction> common shares</span></div></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">(<ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-138\" name=\"us-gaap:TreasuryStockCommonValue\" scale=\"6\" unitref=\"usd\">969.5</ix:nonfraction>)</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">(<ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-139\" name=\"us-gaap:TreasuryStockCommonValue\" scale=\"6\" unitref=\"usd\">961.8</ix:nonfraction>)</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Additional distributed capital</span></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">(<ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-140\" name=\"us-gaap:AdditionalPaidInCapitalCommonStock\" scale=\"6\" sign=\"-\" unitref=\"usd\">410.3</ix:nonfraction>)</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">(<ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-141\" name=\"us-gaap:AdditionalPaidInCapitalCommonStock\" scale=\"6\" sign=\"-\" unitref=\"usd\">426.9</ix:nonfraction>)</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Retained earnings</span></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-142\" name=\"us-gaap:RetainedEarningsAccumulatedDeficit\" scale=\"6\" unitref=\"usd\">2,904.8</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-143\" name=\"us-gaap:RetainedEarningsAccumulatedDeficit\" scale=\"6\" unitref=\"usd\">2,929.7</ix:nonfraction>\u00a0</span></td><td style=\"padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 12.52pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">Accumulated other comprehensive income</span></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" id=\"f-144\" name=\"us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax\" scale=\"6\" unitref=\"usd\">129.1</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td colspan=\"2\" style=\"background-color:#cceeff;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" id=\"f-145\" name=\"us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax\" scale=\"6\" unitref=\"usd\">131.8</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"padding:2.62pt 1pt 1.5pt 18.28pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:700;line-height:120%\">Total stockholders\u2019 equity</span></td><td colspan=\"2\" style=\"border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-146\" name=\"us-gaap:StockholdersEquity\" scale=\"6\" unitref=\"usd\">1,806.7</ix:nonfraction>\u00a0</span></td><td style=\"border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"padding:0 1pt\"></td><td colspan=\"2\" style=\"border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-147\" name=\"us-gaap:StockholdersEquity\" scale=\"6\" unitref=\"usd\">1,824.9</ix:nonfraction>\u00a0</span></td><td style=\"border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr><tr><td colspan=\"3\" style=\"background-color:#cceeff;padding:2.62pt 1pt 1.5pt 18.28pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:700;line-height:120%\">Total liabilities and stockholders\u2019 equity</span></td><td style=\"background-color:#cceeff;border-bottom:3pt double #000000;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">$</span></td><td style=\"background-color:#cceeff;border-bottom:3pt double #000000;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 0;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-4\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-148\" name=\"us-gaap:LiabilitiesAndStockholdersEquity\" scale=\"6\" unitref=\"usd\">7,323.3</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;border-bottom:3pt double #000000;border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td><td colspan=\"3\" style=\"background-color:#cceeff;padding:0 1pt\"></td><td style=\"background-color:#cceeff;border-bottom:3pt double #000000;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 1pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">$</span></td><td style=\"background-color:#cceeff;border-bottom:3pt double #000000;border-top:0.75pt solid #000000;padding:2.62pt 0 1.5pt 0;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\"><ix:nonfraction contextref=\"c-5\" decimals=\"-5\" format=\"ixt:num-dot-decimal\" id=\"f-149\" name=\"us-gaap:LiabilitiesAndStockholdersEquity\" scale=\"6\" unitref=\"usd\">7,380.1</ix:nonfraction>\u00a0</span></td><td style=\"background-color:#cceeff;border-bottom:3pt double #000000;border-top:0.75pt solid #000000;padding:2.62pt 1pt 1.5pt 0;text-align:right;vertical-align:bottom\"></td></tr></table></body></html>"
+  }
+}

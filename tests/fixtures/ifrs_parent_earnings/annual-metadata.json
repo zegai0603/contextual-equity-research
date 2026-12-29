@@ -1,0 +1,45 @@
+{
+  "id": "c9b6fd4c-a9ce-41f0-bd36-d7707ab328ca",
+  "provider_id": "0001628280-26-015034",
+  "canonical_url": "https://www.sec.gov/Archives/edgar/data/924613/000162828026015034/nok-20251231.htm",
+  "title": "SEC 20-F 0001628280-26-015034",
+  "content_type": "text/html",
+  "object_key": "sec_edgar/14/140b4d31b922fbd55ef0fa509406284000ee4cef314d6ef644d9e8403b1fdb98-0001628280-26-015034",
+  "sha256": "140b4d31b922fbd55ef0fa509406284000ee4cef314d6ef644d9e8403b1fdb98",
+  "published_at": "2026-03-05 15:19:13+00:00",
+  "first_seen_at": "2026-10-12 15:40:01.865557+00:00",
+  "retrieved_at": "2026-10-12 15:40:01.865557+00:00",
+  "effective_at": "2026-03-05 15:19:13+00:00",
+  "provider_metadata": {
+    "form": "20-F",
+    "accession": "0001628280-26-015034",
+    "issuer_cik": "0000924613",
+    "accession_filer_cik": "0001628280",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/924613/000162828026015034/0001628280-26-015034-index.htm",
+    "primary_document": "nok-20251231.htm",
+    "primary_document_resolved": true,
+    "authenticated_origin": "https://www.sec.gov",
+    "manifest_source": "sec_submissions",
+    "header_accepted_at": "2026-03-05T15:19:13+00:00",
+    "public_available_at": "2026-03-05T15:19:13+00:00",
+    "associated_earnings_discovery": {
+      "contract": "current-report-earnings-discovery.v1",
+      "status": "uncertain",
+      "periodic_accession": "0001628280-26-015034",
+      "periodic_sha256": "140b4d31b922fbd55ef0fa509406284000ee4cef314d6ef644d9e8403b1fdb98",
+      "period_end": null,
+      "reason": "current_report_metadata_unresolved"
+    },
+    "_contextual_normalization_proof": {
+      "contract_sha256": "afff10cf9ee3083dc73cd1f034191b701bfa87a3e9b83659ada44ec7da0a8475",
+      "raw_sha256": "140b4d31b922fbd55ef0fa509406284000ee4cef314d6ef644d9e8403b1fdb98",
+      "content_type": "text/html",
+      "normalized_text_sha256": "ca5a61cc0e450b8568e0c3247213bdba9d8531c67e3b1dcdd9a856235eacc7a5"
+    }
+  },
+  "ticker": "NOK",
+  "source_name": "sec_edgar",
+  "source_type": "sec",
+  "evidence_tier": "tier_1_primary",
+  "original_bytes": 15293519
+}

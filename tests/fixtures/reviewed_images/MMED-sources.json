@@ -1,0 +1,32 @@
+{
+  "source": {
+    "provider_id": "0001628280-26-062882",
+    "source_name": "sec_edgar",
+    "source_type": "sec",
+    "evidence_tier": "tier_1_primary",
+    "canonical_url": "https://www.sec.gov/Archives/edgar/data/2062583/000162828026062882/minimed-425splitxoff.htm",
+    "title": "SEC 425 0001628280-26-062882",
+    "content_type": "text/html",
+    "published_at": "2026-09-21T20:10:26Z",
+    "first_seen_at": "2026-10-14T01:05:38.279906Z",
+    "retrieved_at": "2026-10-14T01:05:38.279906Z",
+    "effective_at": "2026-09-21T20:10:26Z",
+    "provider_metadata": {
+      "form": "425",
+      "accession": "0001628280-26-062882",
+      "issuer_cik": "0002062583",
+      "accession_filer_cik": "0001628280",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/2062583/000162828026062882/0001628280-26-062882-index.htm",
+      "primary_document": "minimed-425splitxoff.htm",
+      "primary_document_resolved": true,
+      "authenticated_origin": "https://www.sec.gov",
+      "manifest_source": "sec_submissions",
+      "header_accepted_at": "2026-09-21T20:10:26+00:00",
+      "public_available_at": "2026-09-21T20:10:26+00:00"
+    }
+  },
+  "complete_url": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026062882/0001628280-26-062882.txt",
+  "complete_retrieved_at": "2026-10-13T22:50:20.927624+00:00",
+  "primary_sha256": "bff786291c61a6984fdf1ea8c077d9a696dbeb9af6e2d0c899567f13ae60f99b",
+  "complete_sha256": "a3d82ba626610db69edb09d8fc829621706aa02438e95313e55c34f159c23130"
+}

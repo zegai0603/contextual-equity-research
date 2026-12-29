@@ -1,0 +1,26 @@
+{
+  "ticker": "KFY",
+  "issuer": "KORN FERRY",
+  "url": "https://www.sec.gov/Archives/edgar/data/56679/0000056679-26-000033.txt",
+  "sha256": "4ede5831d2449917514395e9728b4d90d082ca810bde0fcc8c749d1875c77052",
+  "normalized_text_sha256": "528117c7e5ac9d32567c71d90fac0a4f99bbb4cee0360b7b34b6c887c2c46041",
+  "published_at": "2026-09-09T20:21:43+00:00",
+  "spans": [
+    {
+      "start": 2277,
+      "end": 2303,
+      "text": "Korn Ferry (the \u201cCompany\u201d)"
+    },
+    {
+      "start": 13680,
+      "end": 13767,
+      "text": "KORN FERRY\nIndex to Annual Report on Form 10-K for the Fiscal Year Ended April 30, 2026"
+    },
+    {
+      "start": 269995,
+      "end": 270276,
+      "text": "During fiscal 2026, 2025 and 2024, the Company repurchased (on the open market or through privately negotiated transactions) 1,790,225 shares of the Company\u2019s common stock for $ 116.1 million, 1,276,500 shares for $ 88.9 million and 930,000 shares for $ 52.5 million, respectively."
+    }
+  ],
+  "text": "Korn Ferry (the \u201cCompany\u201d)\nKORN FERRY\nIndex to Annual Report on Form 10-K for the Fiscal Year Ended April 30, 2026\nDuring fiscal 2026, 2025 and 2024, the Company repurchased (on the open market or through privately negotiated transactions) 1,790,225 shares of the Company\u2019s common stock for $ 116.1 million, 1,276,500 shares for $ 88.9 million and 930,000 shares for $ 52.5 million, respectively."
+}

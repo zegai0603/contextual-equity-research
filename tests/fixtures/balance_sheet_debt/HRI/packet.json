@@ -1,0 +1,38 @@
+{
+ "cik": "0001364479",
+ "companyfacts_sha256": "f65804db341a354a3d80d1779fa49566418e6baf97b3363da022779d9c2c692b",
+ "cutoff": "2026-10-14T23:23:42.720674+00:00",
+ "documents": [
+  {
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/1364479/000136447926000109/hri-20260630.htm",
+   "content_type": "text/html",
+   "effective_at": "2026-07-28T10:33:12+00:00",
+   "first_seen_at": "2026-09-10T09:16:55.762533+00:00",
+   "provider_id": "0001364479-26-000109",
+   "provider_metadata": {
+    "_contextual_normalization_proof": {
+     "content_type": "text/html",
+     "contract_sha256": "b95c1bd1a99fc102b9dbaee3fc12e27915355ab623e1b4955d79dee6f5040857",
+     "normalized_text_sha256": "6bb7733d4442ff004386260531b914d0d6f6568f5fea58f247e6ea58f2ca0f86",
+     "raw_sha256": "29696b406e67ee0595303b7b073a89a7c4279146dae49949dae03de2d7eede3f"
+    },
+    "accession": "0001364479-26-000109",
+    "accession_filer_cik": "0001364479",
+    "authenticated_origin": "https://www.sec.gov",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1364479/000136447926000109/0001364479-26-000109-index.htm",
+    "form": "10-Q",
+    "header_accepted_at": "2026-07-28T10:33:12+00:00",
+    "issuer_cik": "0001364479",
+    "manifest_source": "sec_submissions",
+    "primary_document": "hri-20260630.htm",
+    "primary_document_resolved": true,
+    "public_available_at": "2026-07-28T10:33:12+00:00"
+   },
+   "published_at": "2026-07-28T10:33:12+00:00",
+   "retrieved_at": "2026-09-10T09:16:55.762533+00:00",
+   "sha256": "29696b406e67ee0595303b7b073a89a7c4279146dae49949dae03de2d7eede3f",
+   "title": "SEC 10-Q 0001364479-26-000109"
+  }
+ ],
+ "ticker": "HRI"
+}

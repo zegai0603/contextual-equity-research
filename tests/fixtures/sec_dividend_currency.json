@@ -1,0 +1,16 @@
+{
+  "DINO": {
+    "issuer_cik": "0001915657",
+    "accession": "0001915657-26-000057",
+    "primary_document": "dino-20260630.htm",
+    "public_available_at": "2026-07-30T12:31:51+00:00",
+    "raw_excerpt": "<xbrli:unit id=\"usdPerShare\"><xbrli:divide><xbrli:unitnumerator><xbrli:measure>iso4217:USD</xbrli:measure></xbrli:unitnumerator><xbrli:unitdenominator><xbrli:measure>xbrli:shares</xbrli:measure></xbrli:unitdenominator></xbrli:divide></xbrli:unit><xbrli:context id=\"c-266\"><xbrli:entity><xbrli:identifier scheme=\"http://www.sec.gov/CIK\">0001915657</xbrli:identifier><xbrli:segment><xbrldi:explicitmember dimension=\"us-gaap:SubsequentEventTypeAxis\">us-gaap:SubsequentEventMember</xbrldi:explicitmember></xbrli:segment></xbrli:entity><xbrli:period><xbrli:startdate>2026-07-28</xbrli:startdate><xbrli:enddate>2026-07-28</xbrli:enddate></xbrli:period></xbrli:context><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">On July\u00a028, 2026, our Board of Directors declared a regular quarterly dividend in the amount of $<ix:nonfraction contextref=\"c-266\" decimals=\"3\" id=\"f-1049\" name=\"us-gaap:CommonStockDividendsPerShareDeclared\" scale=\"0\" unitref=\"usdPerShare\">0.525</ix:nonfraction> per share, an increase of <ix:nonfraction contextref=\"c-266\" decimals=\"2\" id=\"f-1050\" name=\"dino:CommonStockDividendsQuarterlyIncreasePercentage\" scale=\"-2\" unitref=\"number\">5</ix:nonfraction>% over our previous dividend of $<ix:nonfraction contextref=\"c-7\" decimals=\"2\" id=\"f-1051\" name=\"us-gaap:CommonStockDividendsPerShareDeclared\" scale=\"0\" unitref=\"usdPerShare\">0.50</ix:nonfraction> per share. The dividend is payable on September 2, 2026 to holders of record of common stock on August 11, 2026.</span>"
+  },
+  "BBWI": {
+    "issuer_cik": "0000701985",
+    "accession": "0000701985-26-000029",
+    "primary_document": "bbwi-20260801.htm",
+    "public_available_at": "2026-08-26T16:18:13+00:00",
+    "raw_excerpt": "<xbrli:unit id=\"usdPerShare\"><xbrli:divide><xbrli:unitnumerator><xbrli:measure>iso4217:USD</xbrli:measure></xbrli:unitnumerator><xbrli:unitdenominator><xbrli:measure>xbrli:shares</xbrli:measure></xbrli:unitdenominator></xbrli:divide></xbrli:unit><xbrli:context id=\"c-100\"><xbrli:entity><xbrli:identifier scheme=\"http://www.sec.gov/CIK\">0000701985</xbrli:identifier><xbrli:segment><xbrldi:explicitmember dimension=\"us-gaap:SubsequentEventTypeAxis\">us-gaap:SubsequentEventMember</xbrldi:explicitmember></xbrli:segment></xbrli:entity><xbrli:period><xbrli:startdate>2026-08-02</xbrli:startdate><xbrli:enddate>2026-08-26</xbrli:enddate></xbrli:period></xbrli:context><span style=\"color:#000000;font-family:'Times New Roman',serif;font-size:10pt;font-weight:400;line-height:120%\">In August 2026, the Company declared its third quarter 2026 ordinary dividend of $<ix:nonfraction contextref=\"c-100\" decimals=\"2\" id=\"f-513\" name=\"us-gaap:CommonStockDividendsPerShareDeclared\" scale=\"0\" unitref=\"usdPerShare\">0.20</ix:nonfraction> per share payable on September 4, 2026 to shareholders of record at the close of business on August 21, 2026.</span>"
+  }
+}

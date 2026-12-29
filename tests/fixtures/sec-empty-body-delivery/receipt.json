@@ -1,0 +1,16 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1869467/000091957425004270/d11903627_6-k.htm",
+  "native_capture": "2026-10-13",
+  "originals": [
+    {
+      "name": "retained",
+      "sha256": "30a2ececae8cf2c8ca0be9f7d91865755b8862308691eb2dec895a6fbe0fb8e5",
+      "bytes": 7666
+    },
+    {
+      "name": "fresh",
+      "sha256": "9fafbda05d679790824a918733d578de52bf67c57918639e3e86f304d7811ae9",
+      "bytes": 7675
+    }
+  ]
+}

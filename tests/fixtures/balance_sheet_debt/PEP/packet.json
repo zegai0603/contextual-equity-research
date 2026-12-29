@@ -1,0 +1,38 @@
+{
+ "cik": "0000077476",
+ "companyfacts_sha256": "fb3117fe3ef619f0bb38d61f6c88d5ff76433b3521f4e5b196796f30f0593fe2",
+ "cutoff": "2026-10-16T00:42:18.640876+00:00",
+ "documents": [
+  {
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm",
+   "content_type": "text/html",
+   "effective_at": "2026-10-07T21:52:53+00:00",
+   "first_seen_at": "2026-10-09T19:16:54.727776+00:00",
+   "provider_id": "0000077476-26-000048",
+   "provider_metadata": {
+    "_contextual_normalization_proof": {
+     "content_type": "text/html",
+     "contract_sha256": "afff10cf9ee3083dc73cd1f034191b701bfa87a3e9b83659ada44ec7da0a8475",
+     "normalized_text_sha256": "1e00b1f8f38009309804e04071fafb0e8d99c7c44f08db11d330ee877f547f5c",
+     "raw_sha256": "6de6c4c24708ef6bd5db01c0f05108e2d699387322e8cd83fc56af2413386a38"
+    },
+    "accession": "0000077476-26-000048",
+    "accession_filer_cik": "0000077476",
+    "authenticated_origin": "https://www.sec.gov",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/0000077476-26-000048-index.htm",
+    "form": "10-Q",
+    "header_accepted_at": "2026-10-07T21:52:53+00:00",
+    "issuer_cik": "0000077476",
+    "manifest_source": "sec_submissions",
+    "primary_document": "pep-20260905.htm",
+    "primary_document_resolved": true,
+    "public_available_at": "2026-10-07T21:52:53+00:00"
+   },
+   "published_at": "2026-10-07T21:52:53+00:00",
+   "retrieved_at": "2026-10-09T19:16:54.727776+00:00",
+   "sha256": "6de6c4c24708ef6bd5db01c0f05108e2d699387322e8cd83fc56af2413386a38",
+   "title": "SEC 10-Q 0000077476-26-000048"
+  }
+ ],
+ "ticker": "PEP"
+}

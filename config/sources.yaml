@@ -1,0 +1,58 @@
+sources:
+  - name: sec_edgar
+    enabled: true
+    type: sec
+    evidence_tier: primary
+    entitlement: public
+    retention: metadata_and_source_copy
+    cadence: hourly
+    rate_limit_per_second: 8
+    retry_policy: {max_attempts: 5, backoff: exponential}
+    # Polls every ~30 min so one or two failed polls stay inside the 2h SEC feed freshness lag.
+    configuration: {retention_days: 365, poll_interval_minutes: 30}
+    historical_policy: nightly_bulk_archives
+  - name: issuer_ir
+    enabled: true
+    type: issuer_ir
+    evidence_tier: primary
+    entitlement: public
+    retention: metadata_and_source_copy
+    cadence: fundamental_refresh
+    retry_policy: {max_attempts: 4, backoff: exponential}
+    configuration:
+      # Reviewed financial-release originals follow the current SEC report anchor.
+      retention_days: 365
+  - name: ecb_fx
+    enabled: true
+    type: market_data
+    evidence_tier: primary
+    entitlement: public
+    retention: metadata_and_source_copy
+    cadence: fundamental_refresh
+    retry_policy: {max_attempts: 2, backoff: exponential}
+    configuration: {retention_days: 365}
+    signal_use: currency_translation_only
+  - name: alpha_vantage_news
+    # Nothing polls news (NEWS_SENTIMENT is premium-only). This row keeps the Alpha Vantage
+    # key's daily request budget, which the earnings-calendar capture spends.
+    enabled: false
+    type: news
+    evidence_tier: reputable_news
+    entitlement: api_key_required
+    retention: provider_policy_applies
+    cadence: earnings_calendar
+    retry_policy: {max_attempts: 1, backoff: exponential}
+    configuration:
+      retention_days: 365
+    signal_use: metadata_only
+  - name: alpaca_basic
+    enabled: true
+    type: market_data
+    evidence_tier: primary
+    entitlement: api_key_required
+    retention: provider_policy_applies
+    cadence: after_close
+    retry_policy: {max_attempts: 5, backoff: exponential}
+    configuration:
+      # Consolidated SIP avoids venue-specific gaps in the canonical price read model.
+      feed: sip

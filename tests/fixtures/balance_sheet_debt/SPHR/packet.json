@@ -1,0 +1,38 @@
+{
+ "cik": "0001795250",
+ "companyfacts_sha256": "b2d2c2a276ae7aa1631c335722ce01eb416147f388cad73608bf004d0a11c77d",
+ "cutoff": "2026-10-15T07:27:44.768378+00:00",
+ "documents": [
+  {
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/1795250/000162828026051125/sphr-20260630.htm",
+   "content_type": "text/html",
+   "effective_at": "2026-07-30T20:58:50+00:00",
+   "first_seen_at": "2026-09-10T03:42:37.815496+00:00",
+   "provider_id": "0001628280-26-051125",
+   "provider_metadata": {
+    "_contextual_normalization_proof": {
+     "content_type": "text/html",
+     "contract_sha256": "b95c1bd1a99fc102b9dbaee3fc12e27915355ab623e1b4955d79dee6f5040857",
+     "normalized_text_sha256": "a45973ff3cefe818aa9e432287b9ad09084d6207ca949d8a80007b08040806a4",
+     "raw_sha256": "4cab55efebf36a127d810e2f6230a9825115733f30364d44aa4e3a3caf61815b"
+    },
+    "accession": "0001628280-26-051125",
+    "accession_filer_cik": "0001628280",
+    "authenticated_origin": "https://www.sec.gov",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1795250/000162828026051125/0001628280-26-051125-index.htm",
+    "form": "10-Q",
+    "header_accepted_at": "2026-07-30T20:58:50+00:00",
+    "issuer_cik": "0001795250",
+    "manifest_source": "sec_submissions",
+    "primary_document": "sphr-20260630.htm",
+    "primary_document_resolved": true,
+    "public_available_at": "2026-07-30T20:58:50+00:00"
+   },
+   "published_at": "2026-07-30T20:58:50+00:00",
+   "retrieved_at": "2026-09-10T03:42:37.815496+00:00",
+   "sha256": "4cab55efebf36a127d810e2f6230a9825115733f30364d44aa4e3a3caf61815b",
+   "title": "SEC 10-Q 0001628280-26-051125"
+  }
+ ],
+ "ticker": "SPHR"
+}

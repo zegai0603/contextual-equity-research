@@ -1,0 +1,5860 @@
+{
+  "components": {
+    "schemas": {
+      "AccountEquityLatestResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "captured_at": {
+            "format": "date-time",
+            "title": "Captured At",
+            "type": "string"
+          },
+          "cash": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cash"
+          },
+          "equity": {
+            "title": "Equity",
+            "type": "string"
+          },
+          "session": {
+            "format": "date",
+            "title": "Session",
+            "type": "string"
+          }
+        },
+        "required": [
+          "session",
+          "equity",
+          "cash",
+          "captured_at"
+        ],
+        "title": "AccountEquityLatestResponse",
+        "type": "object"
+      },
+      "AccountEquityPointResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "equity": {
+            "title": "Equity",
+            "type": "string"
+          },
+          "session": {
+            "format": "date",
+            "title": "Session",
+            "type": "string"
+          }
+        },
+        "required": [
+          "session",
+          "equity"
+        ],
+        "title": "AccountEquityPointResponse",
+        "type": "object"
+      },
+      "AccountHalfResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "base": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Base"
+          },
+          "benchmark_profit": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Benchmark Profit"
+          },
+          "bought": {
+            "title": "Bought",
+            "type": "number"
+          },
+          "daily": {
+            "items": {
+              "$ref": "#/components/schemas/HalfDayResponse"
+            },
+            "title": "Daily",
+            "type": "array"
+          },
+          "first_fill": {
+            "format": "date",
+            "title": "First Fill",
+            "type": "string"
+          },
+          "half": {
+            "enum": [
+              "drift",
+              "overlay"
+            ],
+            "title": "Half",
+            "type": "string"
+          },
+          "lines": {
+            "items": {
+              "$ref": "#/components/schemas/HalfLineResponse"
+            },
+            "title": "Lines",
+            "type": "array"
+          },
+          "profit": {
+            "title": "Profit",
+            "type": "number"
+          },
+          "share": {
+            "title": "Share",
+            "type": "number"
+          }
+        },
+        "required": [
+          "half",
+          "share",
+          "base",
+          "first_fill",
+          "profit",
+          "bought",
+          "benchmark_profit",
+          "daily",
+          "lines"
+        ],
+        "title": "AccountHalfResponse",
+        "type": "object"
+      },
+      "AccountPerformanceResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "account": {
+            "enum": [
+              "research",
+              "strategy"
+            ],
+            "title": "Account",
+            "type": "string"
+          },
+          "history": {
+            "items": {
+              "$ref": "#/components/schemas/AccountEquityPointResponse"
+            },
+            "title": "History",
+            "type": "array"
+          },
+          "latest": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AccountEquityLatestResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "metrics_start": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Metrics Start"
+          },
+          "previous_equity": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Previous Equity"
+          }
+        },
+        "required": [
+          "account",
+          "latest",
+          "previous_equity",
+          "history"
+        ],
+        "title": "AccountPerformanceResponse",
+        "type": "object"
+      },
+      "ActivityEventResponse": {
+        "additionalProperties": false,
+        "description": "One thing a paper account did. Prices are per share; returns are fractions.",
+        "properties": {
+          "account": {
+            "anyOf": [
+              {
+                "enum": [
+                  "research",
+                  "strategy"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Account"
+          },
+          "actor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Actor"
+          },
+          "at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "At"
+          },
+          "kind": {
+            "enum": [
+              "queued",
+              "bought",
+              "skipped",
+              "cancelled",
+              "sold",
+              "rejected",
+              "killed",
+              "stopped",
+              "resumed"
+            ],
+            "title": "Kind",
+            "type": "string"
+          },
+          "lot_return": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lot Return"
+          },
+          "path": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Path"
+          },
+          "price": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Price"
+          },
+          "quantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quantity"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason"
+          },
+          "session": {
+            "format": "date",
+            "title": "Session",
+            "type": "string"
+          },
+          "ticker": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ticker"
+          }
+        },
+        "required": [
+          "kind",
+          "account",
+          "session",
+          "at",
+          "path",
+          "ticker",
+          "quantity",
+          "price",
+          "lot_return",
+          "reason",
+          "actor"
+        ],
+        "title": "ActivityEventResponse",
+        "type": "object"
+      },
+      "ActivityResponse": {
+        "additionalProperties": false,
+        "description": "Both accounts' activity since the previous session began, newest first.",
+        "properties": {
+          "events": {
+            "items": {
+              "$ref": "#/components/schemas/ActivityEventResponse"
+            },
+            "title": "Events",
+            "type": "array"
+          },
+          "generated_at": {
+            "format": "date-time",
+            "title": "Generated At",
+            "type": "string"
+          },
+          "omitted": {
+            "minimum": 0.0,
+            "title": "Omitted",
+            "type": "integer"
+          },
+          "since": {
+            "format": "date",
+            "title": "Since",
+            "type": "string"
+          }
+        },
+        "required": [
+          "since",
+          "generated_at",
+          "events",
+          "omitted"
+        ],
+        "title": "ActivityResponse",
+        "type": "object"
+      },
+      "ApprovalMode": {
+        "enum": [
+          "normal",
+          "override",
+          "policy"
+        ],
+        "title": "ApprovalMode",
+        "type": "string"
+      },
+      "ApprovedReviewWaiverResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "approval_id": {
+            "format": "uuid",
+            "title": "Approval Id",
+            "type": "string"
+          },
+          "gate": {
+            "title": "Gate",
+            "type": "string"
+          },
+          "rationale": {
+            "title": "Rationale",
+            "type": "string"
+          }
+        },
+        "required": [
+          "gate",
+          "rationale",
+          "approval_id"
+        ],
+        "title": "ApprovedReviewWaiverResponse",
+        "type": "object"
+      },
+      "ApprovedTradeIntentInvalidationResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "created_at": {
+            "format": "date-time",
+            "title": "Created At",
+            "type": "string"
+          },
+          "details": {
+            "$ref": "#/components/schemas/StructuredObject"
+          },
+          "id": {
+            "format": "uuid",
+            "title": "Id",
+            "type": "string"
+          },
+          "observed_hash": {
+            "title": "Observed Hash",
+            "type": "string"
+          },
+          "reason": {
+            "title": "Reason",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "reason",
+          "observed_hash",
+          "details",
+          "created_at"
+        ],
+        "title": "ApprovedTradeIntentInvalidationResponse",
+        "type": "object"
+      },
+      "ApprovedTradeIntentResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "approval_id": {
+            "format": "uuid",
+            "title": "Approval Id",
+            "type": "string"
+          },
+          "approval_mode": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ApprovalMode"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "candidate_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Candidate Id"
+          },
+          "company_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Company Name"
+          },
+          "created_at": {
+            "format": "date-time",
+            "title": "Created At",
+            "type": "string"
+          },
+          "effective_status": {
+            "enum": [
+              "approved",
+              "expired",
+              "invalidated"
+            ],
+            "title": "Effective Status",
+            "type": "string"
+          },
+          "entry_ceiling": {
+            "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+            "title": "Entry Ceiling",
+            "type": "string"
+          },
+          "executable": {
+            "const": false,
+            "title": "Executable",
+            "type": "boolean"
+          },
+          "expires_at": {
+            "format": "date-time",
+            "title": "Expires At",
+            "type": "string"
+          },
+          "id": {
+            "format": "uuid",
+            "title": "Id",
+            "type": "string"
+          },
+          "input_hash": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Input Hash"
+          },
+          "invalidations": {
+            "items": {
+              "$ref": "#/components/schemas/ApprovedTradeIntentInvalidationResponse"
+            },
+            "title": "Invalidations",
+            "type": "array"
+          },
+          "maximum_notional": {
+            "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+            "title": "Maximum Notional",
+            "type": "string"
+          },
+          "price_timestamp": {
+            "format": "date-time",
+            "title": "Price Timestamp",
+            "type": "string"
+          },
+          "rationale": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rationale"
+          },
+          "research_snapshot_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Research Snapshot Id"
+          },
+          "reviewer": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reviewer"
+          },
+          "risk_constraints": {
+            "$ref": "#/components/schemas/StructuredObject"
+          },
+          "risk_proposal_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Risk Proposal Id"
+          },
+          "security_id": {
+            "format": "uuid",
+            "title": "Security Id",
+            "type": "string"
+          },
+          "side": {
+            "title": "Side",
+            "type": "string"
+          },
+          "ticker": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ticker"
+          }
+        },
+        "required": [
+          "id",
+          "approval_id",
+          "candidate_id",
+          "security_id",
+          "ticker",
+          "company_name",
+          "side",
+          "maximum_notional",
+          "entry_ceiling",
+          "expires_at",
+          "price_timestamp",
+          "risk_constraints",
+          "approval_mode",
+          "reviewer",
+          "rationale",
+          "research_snapshot_id",
+          "risk_proposal_id",
+          "input_hash",
+          "effective_status",
+          "created_at",
+          "executable",
+          "invalidations"
+        ],
+        "title": "ApprovedTradeIntentResponse",
+        "type": "object"
+      },
+      "BenchmarkCloseResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "At"
+          },
+          "close": {
+            "title": "Close",
+            "type": "number"
+          },
+          "session": {
+            "format": "date",
+            "title": "Session",
+            "type": "string"
+          }
+        },
+        "required": [
+          "session",
+          "close"
+        ],
+        "title": "BenchmarkCloseResponse",
+        "type": "object"
+      },
+      "EntryFillsResponse": {
+        "additionalProperties": false,
+        "description": "How far above the open the strategy account's broker entries have filled.",
+        "properties": {
+          "cost_above_open": {
+            "title": "Cost Above Open",
+            "type": "number"
+          },
+          "count": {
+            "minimum": 0.0,
+            "title": "Count",
+            "type": "integer"
+          },
+          "mean_above_open": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mean Above Open"
+          }
+        },
+        "required": [
+          "count",
+          "mean_above_open",
+          "cost_above_open"
+        ],
+        "title": "EntryFillsResponse",
+        "type": "object"
+      },
+      "ExecutableFalsifier": {
+        "additionalProperties": false,
+        "description": "A deterministic monitoring rule that can affect an approved paper case.",
+        "properties": {
+          "action": {
+            "enum": [
+              "review",
+              "break"
+            ],
+            "title": "Action",
+            "type": "string"
+          },
+          "id": {
+            "maxLength": 128,
+            "minLength": 1,
+            "pattern": "^[a-z0-9][a-z0-9_-]*$",
+            "title": "Id",
+            "type": "string"
+          },
+          "metric": {
+            "anyOf": [
+              {
+                "enum": [
+                  "current_review_price",
+                  "paper_mark_price"
+                ],
+                "type": "string"
+              },
+              {
+                "enum": [
+                  "fundamental_snapshot_changed",
+                  "research_case_rejected",
+                  "event_source_status_updated",
+                  "event_source_status_failed"
+                ],
+                "type": "string"
+              }
+            ],
+            "title": "Metric"
+          },
+          "operator": {
+            "enum": [
+              "lt",
+              "lte",
+              "gt",
+              "gte",
+              "eq"
+            ],
+            "title": "Operator",
+            "type": "string"
+          },
+          "source": {
+            "enum": [
+              "portfolio_snapshot",
+              "security_market_data",
+              "research_lineage"
+            ],
+            "title": "Source",
+            "type": "string"
+          },
+          "statement": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Statement",
+            "type": "string"
+          },
+          "threshold": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "boolean"
+              }
+            ],
+            "title": "Threshold"
+          }
+        },
+        "required": [
+          "id",
+          "statement",
+          "source",
+          "metric",
+          "operator",
+          "threshold",
+          "action"
+        ],
+        "title": "ExecutableFalsifier",
+        "type": "object"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "title": "Detail",
+            "type": "array"
+          }
+        },
+        "title": "HTTPValidationError",
+        "type": "object"
+      },
+      "HalfDayResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "profit": {
+            "title": "Profit",
+            "type": "number"
+          },
+          "session": {
+            "format": "date",
+            "title": "Session",
+            "type": "string"
+          }
+        },
+        "required": [
+          "session",
+          "profit"
+        ],
+        "title": "HalfDayResponse",
+        "type": "object"
+      },
+      "HalfLineResponse": {
+        "additionalProperties": false,
+        "description": "One stretch in a symbol, from its first buy until the account is flat in it again.",
+        "properties": {
+          "benchmark_profit": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Benchmark Profit"
+          },
+          "bought": {
+            "title": "Bought",
+            "type": "number"
+          },
+          "bought_shares": {
+            "title": "Bought Shares",
+            "type": "number"
+          },
+          "closed": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Closed"
+          },
+          "cost": {
+            "title": "Cost",
+            "type": "number"
+          },
+          "dividends": {
+            "title": "Dividends",
+            "type": "number"
+          },
+          "opened": {
+            "format": "date",
+            "title": "Opened",
+            "type": "string"
+          },
+          "profit": {
+            "title": "Profit",
+            "type": "number"
+          },
+          "sold": {
+            "title": "Sold",
+            "type": "number"
+          },
+          "sold_shares": {
+            "title": "Sold Shares",
+            "type": "number"
+          },
+          "symbol": {
+            "title": "Symbol",
+            "type": "string"
+          },
+          "value": {
+            "title": "Value",
+            "type": "number"
+          }
+        },
+        "required": [
+          "symbol",
+          "opened",
+          "closed",
+          "bought_shares",
+          "sold_shares",
+          "bought",
+          "sold",
+          "dividends",
+          "cost",
+          "value",
+          "profit",
+          "benchmark_profit"
+        ],
+        "title": "HalfLineResponse",
+        "type": "object"
+      },
+      "HealthResponse": {
+        "additionalProperties": false,
+        "description": "Small operator summary; trading gates live in the services, not here.",
+        "properties": {
+          "attention": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Attention",
+            "type": "array"
+          },
+          "data_counts": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "title": "Data Counts",
+            "type": "object"
+          },
+          "generated_at": {
+            "format": "date-time",
+            "title": "Generated At",
+            "type": "string"
+          },
+          "orchestrator": {
+            "$ref": "#/components/schemas/OrchestratorHealthResponse"
+          },
+          "paper_control": {
+            "$ref": "#/components/schemas/PaperExecutionControlResponse"
+          },
+          "source_revision": {
+            "title": "Source Revision",
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "ok",
+              "degraded"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "unresolved_dead_letters": {
+            "minimum": 0.0,
+            "title": "Unresolved Dead Letters",
+            "type": "integer"
+          },
+          "workflows": {
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/WorkflowHealthResponse"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": "Workflows",
+            "type": "object"
+          }
+        },
+        "required": [
+          "status",
+          "attention",
+          "source_revision",
+          "generated_at",
+          "orchestrator",
+          "workflows",
+          "paper_control",
+          "unresolved_dead_letters",
+          "data_counts"
+        ],
+        "title": "HealthResponse",
+        "type": "object"
+      },
+      "LivenessResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "status": {
+            "const": "alive",
+            "default": "alive",
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "title": "LivenessResponse",
+        "type": "object"
+      },
+      "OrchestratorHealthResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "scheduler_heartbeat_age_seconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Scheduler Heartbeat Age Seconds"
+          },
+          "scheduler_heartbeat_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Scheduler Heartbeat At"
+          },
+          "scheduler_heartbeat_max_age_seconds": {
+            "title": "Scheduler Heartbeat Max Age Seconds",
+            "type": "integer"
+          },
+          "status": {
+            "enum": [
+              "ok",
+              "stale",
+              "missing",
+              "unavailable"
+            ],
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "scheduler_heartbeat_at",
+          "scheduler_heartbeat_age_seconds",
+          "scheduler_heartbeat_max_age_seconds"
+        ],
+        "title": "OrchestratorHealthResponse",
+        "type": "object"
+      },
+      "OverlayResponse": {
+        "additionalProperties": false,
+        "description": "The overlay half of the strategy account at the latest run that read it.",
+        "properties": {
+          "average": {
+            "title": "Average",
+            "type": "number"
+          },
+          "close": {
+            "title": "Close",
+            "type": "number"
+          },
+          "entry_prices": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "title": "Entry Prices",
+            "type": "object"
+          },
+          "held": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "title": "Held",
+            "type": "object"
+          },
+          "previous_closes": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "title": "Previous Closes",
+            "type": "object"
+          },
+          "prices": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "title": "Prices",
+            "type": "object"
+          },
+          "signal_day": {
+            "format": "date",
+            "title": "Signal Day",
+            "type": "string"
+          },
+          "status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Status"
+          },
+          "targets": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "title": "Targets",
+            "type": "object"
+          },
+          "volatility": {
+            "title": "Volatility",
+            "type": "number"
+          }
+        },
+        "required": [
+          "targets",
+          "signal_day",
+          "close",
+          "average",
+          "volatility",
+          "held",
+          "entry_prices",
+          "prices",
+          "previous_closes",
+          "status"
+        ],
+        "title": "OverlayResponse",
+        "type": "object"
+      },
+      "PaperCaseCheckCurrentReviewResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "as_of": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "As Of"
+          },
+          "price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Price"
+          },
+          "source": {
+            "title": "Source",
+            "type": "string"
+          }
+        },
+        "required": [
+          "price",
+          "as_of",
+          "source"
+        ],
+        "title": "PaperCaseCheckCurrentReviewResponse",
+        "type": "object"
+      },
+      "PaperCaseCheckDataQualityResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "executable_falsifiers": {
+            "default": 0,
+            "minimum": 0.0,
+            "title": "Executable Falsifiers",
+            "type": "integer"
+          },
+          "missing_fields": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Missing Fields",
+            "type": "array"
+          },
+          "unevaluated_falsifiers": {
+            "default": 0,
+            "minimum": 0.0,
+            "title": "Unevaluated Falsifiers",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "missing_fields"
+        ],
+        "title": "PaperCaseCheckDataQualityResponse",
+        "type": "object"
+      },
+      "PaperCaseCheckEntryExpectationsResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "base_value_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Base Value Per Share"
+          },
+          "downside_value_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Downside Value Per Share"
+          },
+          "entry_price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entry Price"
+          },
+          "evidence_deadline_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Evidence Deadline At"
+          },
+          "evidence_deadline_source": {
+            "title": "Evidence Deadline Source",
+            "type": "string"
+          },
+          "evidence_window": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Evidence Window"
+          },
+          "falsifiers": {
+            "items": {
+              "$ref": "#/components/schemas/PaperCaseCheckFalsifierResponse"
+            },
+            "title": "Falsifiers",
+            "type": "array"
+          },
+          "filled_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Filled At"
+          },
+          "filled_quantity": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Filled Quantity"
+          },
+          "frozen_base_value_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Frozen Base Value Per Share"
+          },
+          "frozen_downside_value_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Frozen Downside Value Per Share"
+          },
+          "frozen_entry_price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Frozen Entry Price"
+          },
+          "frozen_filled_quantity": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Frozen Filled Quantity"
+          },
+          "maximum_holding_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum Holding Days"
+          },
+          "valuation_horizon": {
+            "$ref": "#/components/schemas/StructuredScalar"
+          }
+        },
+        "required": [
+          "entry_price",
+          "filled_quantity",
+          "filled_at",
+          "base_value_per_share",
+          "downside_value_per_share",
+          "valuation_horizon",
+          "maximum_holding_days",
+          "evidence_window",
+          "evidence_deadline_at",
+          "evidence_deadline_source",
+          "falsifiers"
+        ],
+        "title": "PaperCaseCheckEntryExpectationsResponse",
+        "type": "object"
+      },
+      "PaperCaseCheckEvidenceWindowResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "checked_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Checked At"
+          },
+          "deadline_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Deadline At"
+          },
+          "overdue": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Overdue"
+          }
+        },
+        "required": [
+          "deadline_at",
+          "overdue"
+        ],
+        "title": "PaperCaseCheckEvidenceWindowResponse",
+        "type": "object"
+      },
+      "PaperCaseCheckFalsifierResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "anyOf": [
+              {
+                "enum": [
+                  "review",
+                  "break"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Action"
+          },
+          "evaluated_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Evaluated At"
+          },
+          "frozen_threshold": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Frozen Threshold"
+          },
+          "id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id"
+          },
+          "metric": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Metric"
+          },
+          "observed_value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observed Value"
+          },
+          "operator": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Operator"
+          },
+          "price_basis_factor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Price Basis Factor"
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source"
+          },
+          "statement": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Statement"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          },
+          "threshold": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Threshold"
+          }
+        },
+        "required": [
+          "status",
+          "evaluated_at"
+        ],
+        "title": "PaperCaseCheckFalsifierResponse",
+        "type": "object"
+      },
+      "PaperCaseCheckLineageResponse": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/StructuredValue"
+        },
+        "properties": {
+          "approval_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Approval Id"
+          },
+          "approval_input_hash": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Approval Input Hash"
+          },
+          "candidate_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Candidate Id"
+          },
+          "case_hash": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Case Hash"
+          },
+          "case_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Case Id"
+          },
+          "case_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Case Status"
+          },
+          "frozen_at_approval": {
+            "default": false,
+            "title": "Frozen At Approval",
+            "type": "boolean"
+          },
+          "research_as_of": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Research As Of"
+          },
+          "research_evidence_hash": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Research Evidence Hash"
+          },
+          "research_snapshot_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Research Snapshot Id"
+          },
+          "research_snapshot_version": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Research Snapshot Version"
+          },
+          "risk_portfolio_snapshot_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Risk Portfolio Snapshot Id"
+          },
+          "risk_proposal_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Risk Proposal Id"
+          },
+          "schema_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Schema Version"
+          },
+          "security_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Security Id"
+          },
+          "status": {
+            "default": "missing",
+            "title": "Status",
+            "type": "string"
+          },
+          "valuation_role": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Valuation Role"
+          },
+          "valuation_run_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Valuation Run Id"
+          }
+        },
+        "title": "PaperCaseCheckLineageResponse",
+        "type": "object"
+      },
+      "PaperCaseCheckMarkResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "as_of": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "As Of"
+          },
+          "market_value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Market Value"
+          },
+          "portfolio_snapshot_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Portfolio Snapshot Id"
+          },
+          "price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Price"
+          },
+          "quantity": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quantity"
+          },
+          "source": {
+            "title": "Source",
+            "type": "string"
+          }
+        },
+        "required": [
+          "price",
+          "as_of",
+          "portfolio_snapshot_id",
+          "source"
+        ],
+        "title": "PaperCaseCheckMarkResponse",
+        "type": "object"
+      },
+      "PaperCaseCheckMonitoringObservationResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "decision": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Decision"
+          },
+          "event_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Event At"
+          },
+          "event_id": {
+            "format": "uuid",
+            "title": "Event Id",
+            "type": "string"
+          },
+          "observed": {
+            "$ref": "#/components/schemas/StructuredObject"
+          },
+          "trigger": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Trigger"
+          }
+        },
+        "required": [
+          "event_id",
+          "event_at",
+          "trigger",
+          "decision",
+          "observed"
+        ],
+        "title": "PaperCaseCheckMonitoringObservationResponse",
+        "type": "object"
+      },
+      "PaperCaseCheckOutcomeResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "base_distance_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Base Distance Per Share"
+          },
+          "downside_distance_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Downside Distance Per Share"
+          },
+          "unrealized_pnl": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unrealized Pnl"
+          }
+        },
+        "required": [
+          "unrealized_pnl",
+          "base_distance_per_share",
+          "downside_distance_per_share"
+        ],
+        "title": "PaperCaseCheckOutcomeResponse",
+        "type": "object"
+      },
+      "PaperCaseCheckResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "approved_review_waivers": {
+            "items": {
+              "$ref": "#/components/schemas/ApprovedReviewWaiverResponse"
+            },
+            "title": "Approved Review Waivers",
+            "type": "array"
+          },
+          "base_value_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Base Value Per Share"
+          },
+          "case_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Case Id"
+          },
+          "case_readiness": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Case Readiness",
+            "type": "array"
+          },
+          "case_resolution_decision": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Case Resolution Decision"
+          },
+          "case_status": {
+            "title": "Case Status",
+            "type": "string"
+          },
+          "current_review": {
+            "$ref": "#/components/schemas/PaperCaseCheckCurrentReviewResponse"
+          },
+          "current_review_as_of": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Current Review As Of"
+          },
+          "current_review_price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Current Review Price"
+          },
+          "data_quality": {
+            "$ref": "#/components/schemas/PaperCaseCheckDataQualityResponse"
+          },
+          "downside_value_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Downside Value Per Share"
+          },
+          "entered_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entered At"
+          },
+          "entry_expectations": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaperCaseCheckEntryExpectationsResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "entry_price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entry Price"
+          },
+          "evidence_deadline_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Evidence Deadline At"
+          },
+          "evidence_deadline_source": {
+            "title": "Evidence Deadline Source",
+            "type": "string"
+          },
+          "evidence_overdue": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Evidence Overdue"
+          },
+          "evidence_window": {
+            "$ref": "#/components/schemas/PaperCaseCheckEvidenceWindowResponse"
+          },
+          "falsifiers": {
+            "items": {
+              "$ref": "#/components/schemas/PaperCaseCheckFalsifierResponse"
+            },
+            "title": "Falsifiers",
+            "type": "array"
+          },
+          "frozen_base_value_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Frozen Base Value Per Share"
+          },
+          "frozen_downside_value_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Frozen Downside Value Per Share"
+          },
+          "latest_position_review": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaperPositionReviewResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "lineage": {
+            "$ref": "#/components/schemas/PaperCaseCheckLineageResponse"
+          },
+          "maximum_holding_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum Holding Days"
+          },
+          "monitoring_controls": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaperMonitoringControlsResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "monitoring_controls_proposal": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaperMonitoringControlsResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "monitoring_controls_proposal_failures": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Monitoring Controls Proposal Failures",
+            "type": "array"
+          },
+          "monitoring_decision": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Monitoring Decision"
+          },
+          "monitoring_observation": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaperCaseCheckMonitoringObservationResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "next_evidence_window": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Evidence Window"
+          },
+          "outcome": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaperCaseCheckOutcomeResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "paper_mark": {
+            "$ref": "#/components/schemas/PaperCaseCheckMarkResponse"
+          },
+          "paper_mark_as_of": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Paper Mark As Of"
+          },
+          "paper_mark_price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Paper Mark Price"
+          },
+          "paper_mark_source": {
+            "title": "Paper Mark Source",
+            "type": "string"
+          },
+          "paper_portfolio_snapshot_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Paper Portfolio Snapshot Id"
+          },
+          "price_basis": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StructuredObject"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reasons": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Reasons",
+            "type": "array"
+          },
+          "recommended_monitoring_decision": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recommended Monitoring Decision"
+          },
+          "review_eligibility_failures": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Review Eligibility Failures",
+            "type": "array"
+          },
+          "review_evidence_hash": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Review Evidence Hash"
+          },
+          "review_input_hash": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Review Input Hash"
+          },
+          "review_required": {
+            "title": "Review Required",
+            "type": "boolean"
+          },
+          "same_security_research": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaperCaseCheckSameSecurityResearchResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "schema_version": {
+            "const": "paper-case-check.v1",
+            "title": "Schema Version",
+            "type": "string"
+          },
+          "server_now": {
+            "format": "date-time",
+            "title": "Server Now",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          },
+          "triggered_falsifiers": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Triggered Falsifiers",
+            "type": "array"
+          },
+          "unavailable_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unavailable Reason"
+          },
+          "valuation_horizon": {
+            "$ref": "#/components/schemas/StructuredScalar"
+          }
+        },
+        "required": [
+          "schema_version",
+          "status",
+          "unavailable_reason",
+          "review_required",
+          "reasons",
+          "case_id",
+          "case_status",
+          "case_readiness",
+          "paper_mark_price",
+          "paper_mark_source",
+          "paper_mark_as_of",
+          "paper_portfolio_snapshot_id",
+          "current_review_price",
+          "current_review_as_of",
+          "entry_price",
+          "entered_at",
+          "base_value_per_share",
+          "downside_value_per_share",
+          "valuation_horizon",
+          "maximum_holding_days",
+          "server_now",
+          "next_evidence_window",
+          "evidence_deadline_at",
+          "evidence_deadline_source",
+          "evidence_overdue",
+          "falsifiers",
+          "paper_mark",
+          "current_review",
+          "lineage",
+          "entry_expectations",
+          "evidence_window",
+          "same_security_research",
+          "data_quality"
+        ],
+        "title": "PaperCaseCheckResponse",
+        "type": "object"
+      },
+      "PaperCaseCheckSameSecurityResearchResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "candidate_id": {
+            "format": "uuid",
+            "title": "Candidate Id",
+            "type": "string"
+          },
+          "input_lineage": {
+            "$ref": "#/components/schemas/StructuredObject"
+          },
+          "newer_than_approved": {
+            "title": "Newer Than Approved",
+            "type": "boolean"
+          },
+          "readiness_failures": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Readiness Failures",
+            "type": "array"
+          },
+          "research_as_of": {
+            "format": "date-time",
+            "title": "Research As Of",
+            "type": "string"
+          },
+          "research_evidence_hash": {
+            "title": "Research Evidence Hash",
+            "type": "string"
+          },
+          "research_snapshot_id": {
+            "format": "uuid",
+            "title": "Research Snapshot Id",
+            "type": "string"
+          },
+          "research_snapshot_version": {
+            "title": "Research Snapshot Version",
+            "type": "integer"
+          },
+          "valuation_run_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Valuation Run Id"
+          }
+        },
+        "required": [
+          "newer_than_approved",
+          "candidate_id",
+          "research_snapshot_id",
+          "research_snapshot_version",
+          "research_as_of",
+          "research_evidence_hash",
+          "valuation_run_id"
+        ],
+        "title": "PaperCaseCheckSameSecurityResearchResponse",
+        "type": "object"
+      },
+      "PaperEntryQueueItemResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "approval_id": {
+            "format": "uuid",
+            "title": "Approval Id",
+            "type": "string"
+          },
+          "base_target": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Base Target"
+          },
+          "blocker": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Blocker"
+          },
+          "candidate_final_score": {
+            "title": "Candidate Final Score",
+            "type": "number"
+          },
+          "candidate_id": {
+            "format": "uuid",
+            "title": "Candidate Id",
+            "type": "string"
+          },
+          "daily_volatility": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Daily Volatility"
+          },
+          "downside_value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Downside Value"
+          },
+          "entry_ceiling": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entry Ceiling"
+          },
+          "execution_quality_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Execution Quality Score"
+          },
+          "exit_policy": {
+            "$ref": "#/components/schemas/StructuredObject"
+          },
+          "fallback_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fallback Reason"
+          },
+          "fifo_rank": {
+            "minimum": 1.0,
+            "title": "Fifo Rank",
+            "type": "integer"
+          },
+          "intent_created_at": {
+            "format": "date-time",
+            "title": "Intent Created At",
+            "type": "string"
+          },
+          "intent_expires_at": {
+            "format": "date-time",
+            "title": "Intent Expires At",
+            "type": "string"
+          },
+          "intent_id": {
+            "format": "uuid",
+            "title": "Intent Id",
+            "type": "string"
+          },
+          "market_price": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StructuredObject"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "maximum_holding_days": {
+            "minimum": 1.0,
+            "title": "Maximum Holding Days",
+            "type": "integer"
+          },
+          "move_sessions": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Move Sessions"
+          },
+          "net_target_return": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Net Target Return"
+          },
+          "observed_quote": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observed Quote"
+          },
+          "price_basis_cash_offset": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Price Basis Cash Offset"
+          },
+          "price_basis_factor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Price Basis Factor"
+          },
+          "quality_weight": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quality Weight"
+          },
+          "quote_fallback_rejection": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quote Fallback Rejection"
+          },
+          "quote_timestamp": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quote Timestamp"
+          },
+          "rank": {
+            "minimum": 1.0,
+            "title": "Rank",
+            "type": "integer"
+          },
+          "realization_velocity_bps": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Realization Velocity Bps"
+          },
+          "security_id": {
+            "format": "uuid",
+            "title": "Security Id",
+            "type": "string"
+          },
+          "state": {
+            "enum": [
+              "accelerated",
+              "fifo_fallback",
+              "blocked"
+            ],
+            "title": "State",
+            "type": "string"
+          },
+          "target_return": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Return"
+          },
+          "target_window": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Window"
+          },
+          "ticker": {
+            "title": "Ticker",
+            "type": "string"
+          },
+          "usable_return_count": {
+            "minimum": 0.0,
+            "title": "Usable Return Count",
+            "type": "integer"
+          },
+          "velocity_rank": {
+            "minimum": 1.0,
+            "title": "Velocity Rank",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "intent_id",
+          "approval_id",
+          "candidate_id",
+          "security_id",
+          "ticker",
+          "rank",
+          "fifo_rank",
+          "velocity_rank",
+          "intent_created_at",
+          "intent_expires_at",
+          "candidate_final_score",
+          "base_target",
+          "downside_value",
+          "entry_ceiling",
+          "maximum_holding_days",
+          "observed_quote",
+          "quote_timestamp",
+          "usable_return_count",
+          "target_window",
+          "target_return",
+          "net_target_return",
+          "daily_volatility",
+          "move_sessions",
+          "quality_weight",
+          "realization_velocity_bps",
+          "state",
+          "blocker",
+          "fallback_reason"
+        ],
+        "title": "PaperEntryQueueItemResponse",
+        "type": "object"
+      },
+      "PaperEntryQueueResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "earnings_calendar_snapshot_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Earnings Calendar Snapshot Id"
+          },
+          "generated_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Generated At"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/PaperEntryQueueItemResponse"
+            },
+            "title": "Items",
+            "type": "array"
+          },
+          "payload_sha256": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Payload Sha256"
+          },
+          "priority_mode": {
+            "enum": [
+              "realization_velocity",
+              "fifo"
+            ],
+            "title": "Priority Mode",
+            "type": "string"
+          },
+          "publication_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Publication Id"
+          },
+          "settings": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaperEntryQueueSettingsResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "strategy_version": {
+            "title": "Strategy Version",
+            "type": "string"
+          }
+        },
+        "required": [
+          "strategy_version",
+          "priority_mode",
+          "items"
+        ],
+        "title": "PaperEntryQueueResponse",
+        "type": "object"
+      },
+      "PaperEntryQueueSettingsResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "earnings_block_sessions": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Earnings Block Sessions"
+          },
+          "minimum_net_target_return": {
+            "title": "Minimum Net Target Return",
+            "type": "number"
+          },
+          "quote_max_age_seconds": {
+            "minimum": 1.0,
+            "title": "Quote Max Age Seconds",
+            "type": "integer"
+          },
+          "quote_max_spread_fraction": {
+            "anyOf": [
+              {
+                "exclusiveMinimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quote Max Spread Fraction"
+          },
+          "round_trip_cost_bps": {
+            "minimum": 0.0,
+            "title": "Round Trip Cost Bps",
+            "type": "number"
+          },
+          "volatility_lookback": {
+            "minimum": 1.0,
+            "title": "Volatility Lookback",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "volatility_lookback",
+          "minimum_net_target_return",
+          "round_trip_cost_bps",
+          "quote_max_age_seconds"
+        ],
+        "title": "PaperEntryQueueSettingsResponse",
+        "type": "object"
+      },
+      "PaperExecutionControlEventResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "enum": [
+              "enable",
+              "disable"
+            ],
+            "title": "Action",
+            "type": "string"
+          },
+          "created_at": {
+            "format": "date-time",
+            "title": "Created At",
+            "type": "string"
+          },
+          "id": {
+            "format": "uuid",
+            "title": "Id",
+            "type": "string"
+          },
+          "reason": {
+            "title": "Reason",
+            "type": "string"
+          },
+          "reviewer": {
+            "title": "Reviewer",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "action",
+          "reason",
+          "reviewer",
+          "created_at"
+        ],
+        "title": "PaperExecutionControlEventResponse",
+        "type": "object"
+      },
+      "PaperExecutionControlRequest": {
+        "additionalProperties": false,
+        "description": "A stop or resume from the console. Resuming needs the typed confirmation.",
+        "properties": {
+          "action": {
+            "enum": [
+              "disable",
+              "enable"
+            ],
+            "title": "Action",
+            "type": "string"
+          },
+          "confirmation": {
+            "default": "",
+            "maxLength": 100,
+            "title": "Confirmation",
+            "type": "string"
+          },
+          "expected_latest_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expected Latest Id"
+          },
+          "reason": {
+            "maxLength": 500,
+            "minLength": 3,
+            "title": "Reason",
+            "type": "string"
+          }
+        },
+        "required": [
+          "action",
+          "reason"
+        ],
+        "title": "PaperExecutionControlRequest",
+        "type": "object"
+      },
+      "PaperExecutionControlResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "autonomous_enabled": {
+            "title": "Autonomous Enabled",
+            "type": "boolean"
+          },
+          "blocking_failures": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Blocking Failures",
+            "type": "array"
+          },
+          "environment": {
+            "const": "paper",
+            "title": "Environment",
+            "type": "string"
+          },
+          "feature_enabled": {
+            "title": "Feature Enabled",
+            "type": "boolean"
+          },
+          "kill_switch": {
+            "enum": [
+              "enabled",
+              "locked"
+            ],
+            "title": "Kill Switch",
+            "type": "string"
+          },
+          "last_control_event": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaperExecutionControlEventResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "transmission_ready": {
+            "title": "Transmission Ready",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "environment",
+          "feature_enabled",
+          "autonomous_enabled",
+          "kill_switch",
+          "transmission_ready",
+          "blocking_failures",
+          "last_control_event"
+        ],
+        "title": "PaperExecutionControlResponse",
+        "type": "object"
+      },
+      "PaperExecutionEventResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "broker_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Broker Status"
+          },
+          "event_at": {
+            "format": "date-time",
+            "title": "Event At",
+            "type": "string"
+          },
+          "event_type": {
+            "title": "Event Type",
+            "type": "string"
+          },
+          "id": {
+            "format": "uuid",
+            "title": "Id",
+            "type": "string"
+          },
+          "payload": {
+            "$ref": "#/components/schemas/StructuredObject"
+          }
+        },
+        "required": [
+          "id",
+          "event_type",
+          "broker_status",
+          "event_at",
+          "payload"
+        ],
+        "title": "PaperExecutionEventResponse",
+        "type": "object"
+      },
+      "PaperExecutionResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "attempt_number": {
+            "title": "Attempt Number",
+            "type": "integer"
+          },
+          "broker_order_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Broker Order Id"
+          },
+          "candidate_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Candidate Id"
+          },
+          "case_check": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaperCaseCheckResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "client_order_id": {
+            "title": "Client Order Id",
+            "type": "string"
+          },
+          "created_at": {
+            "format": "date-time",
+            "title": "Created At",
+            "type": "string"
+          },
+          "environment": {
+            "const": "paper",
+            "title": "Environment",
+            "type": "string"
+          },
+          "event_count": {
+            "title": "Event Count",
+            "type": "integer"
+          },
+          "events": {
+            "items": {
+              "$ref": "#/components/schemas/PaperExecutionEventResponse"
+            },
+            "title": "Events",
+            "type": "array"
+          },
+          "filled_avg_price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Filled Avg Price"
+          },
+          "filled_quantity": {
+            "title": "Filled Quantity",
+            "type": "string"
+          },
+          "first_filled_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "First Filled At"
+          },
+          "id": {
+            "format": "uuid",
+            "title": "Id",
+            "type": "string"
+          },
+          "last_reconciled_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last Reconciled At"
+          },
+          "limit_price": {
+            "title": "Limit Price",
+            "type": "string"
+          },
+          "policy_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Policy Reason"
+          },
+          "position_diagnostics": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaperPositionDiagnosticsResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "quantity": {
+            "title": "Quantity",
+            "type": "string"
+          },
+          "reconciliation_error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reconciliation Error"
+          },
+          "side": {
+            "enum": [
+              "buy",
+              "sell"
+            ],
+            "title": "Side",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          },
+          "submission_mode": {
+            "enum": [
+              "manual",
+              "autonomous_policy"
+            ],
+            "title": "Submission Mode",
+            "type": "string"
+          },
+          "submitted_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Submitted At"
+          },
+          "symbol": {
+            "title": "Symbol",
+            "type": "string"
+          },
+          "trade_intent_id": {
+            "format": "uuid",
+            "title": "Trade Intent Id",
+            "type": "string"
+          },
+          "worst_case_notional": {
+            "title": "Worst Case Notional",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "environment",
+          "trade_intent_id",
+          "candidate_id",
+          "client_order_id",
+          "broker_order_id",
+          "symbol",
+          "side",
+          "submission_mode",
+          "policy_reason",
+          "attempt_number",
+          "quantity",
+          "limit_price",
+          "worst_case_notional",
+          "filled_quantity",
+          "filled_avg_price",
+          "first_filled_at",
+          "status",
+          "submitted_at",
+          "last_reconciled_at",
+          "reconciliation_error",
+          "position_diagnostics",
+          "created_at",
+          "event_count",
+          "events"
+        ],
+        "title": "PaperExecutionResponse",
+        "type": "object"
+      },
+      "PaperMonitoringControlsResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "approval_id": {
+            "format": "uuid",
+            "title": "Approval Id",
+            "type": "string"
+          },
+          "approved_exit_policy_hash": {
+            "title": "Approved Exit Policy Hash",
+            "type": "string"
+          },
+          "falsifiers": {
+            "items": {
+              "$ref": "#/components/schemas/ExecutableFalsifier"
+            },
+            "title": "Falsifiers",
+            "type": "array"
+          },
+          "frozen_downside_price": {
+            "title": "Frozen Downside Price",
+            "type": "string"
+          },
+          "hash": {
+            "title": "Hash",
+            "type": "string"
+          },
+          "price_basis": {
+            "const": "approved_research_market_price",
+            "title": "Price Basis",
+            "type": "string"
+          },
+          "security_id": {
+            "format": "uuid",
+            "title": "Security Id",
+            "type": "string"
+          },
+          "source": {
+            "const": "approved_exit_terms",
+            "title": "Source",
+            "type": "string"
+          },
+          "trade_intent_id": {
+            "format": "uuid",
+            "title": "Trade Intent Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "source",
+          "trade_intent_id",
+          "approval_id",
+          "security_id",
+          "approved_exit_policy_hash",
+          "price_basis",
+          "frozen_downside_price",
+          "falsifiers",
+          "hash"
+        ],
+        "title": "PaperMonitoringControlsResponse",
+        "type": "object"
+      },
+      "PaperPositionDiagnosticsResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "avg_entry_price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Avg Entry Price"
+          },
+          "cost_basis": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cost Basis"
+          },
+          "current_price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Current Price"
+          },
+          "qty": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Qty"
+          },
+          "symbol": {
+            "title": "Symbol",
+            "type": "string"
+          },
+          "unrealized_pl": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unrealized Pl"
+          },
+          "unrealized_plpc": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unrealized Plpc"
+          }
+        },
+        "required": [
+          "symbol"
+        ],
+        "title": "PaperPositionDiagnosticsResponse",
+        "type": "object"
+      },
+      "PaperPositionReviewResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "current": {
+            "title": "Current",
+            "type": "boolean"
+          },
+          "event_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Event At"
+          },
+          "event_id": {
+            "format": "uuid",
+            "title": "Event Id",
+            "type": "string"
+          },
+          "next_evidence_deadline_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Evidence Deadline At"
+          },
+          "outcome": {
+            "enum": [
+              "keep",
+              "watch",
+              "break"
+            ],
+            "title": "Outcome",
+            "type": "string"
+          },
+          "rationale": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rationale"
+          },
+          "review_input_hash": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Review Input Hash"
+          },
+          "reviewer": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reviewer"
+          },
+          "superseded": {
+            "title": "Superseded",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "event_id",
+          "event_at",
+          "outcome",
+          "reviewer",
+          "rationale",
+          "next_evidence_deadline_at",
+          "review_input_hash",
+          "current",
+          "superseded"
+        ],
+        "title": "PaperPositionReviewResponse",
+        "type": "object"
+      },
+      "PaperStrategyComparisonResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "fifo_first": {
+            "$ref": "#/components/schemas/PaperStrategyReplayItemResponse"
+          },
+          "publication_id": {
+            "format": "uuid",
+            "title": "Publication Id",
+            "type": "string"
+          },
+          "selected": {
+            "$ref": "#/components/schemas/PaperStrategyReplayItemResponse"
+          }
+        },
+        "required": [
+          "publication_id",
+          "selected",
+          "fifo_first"
+        ],
+        "title": "PaperStrategyComparisonResponse",
+        "type": "object"
+      },
+      "PaperStrategyCounterfactualResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "comparison_count": {
+            "minimum": 0.0,
+            "title": "Comparison Count",
+            "type": "integer"
+          },
+          "comparisons": {
+            "items": {
+              "$ref": "#/components/schemas/PaperStrategyComparisonResponse"
+            },
+            "title": "Comparisons",
+            "type": "array"
+          }
+        },
+        "required": [
+          "comparison_count",
+          "comparisons"
+        ],
+        "title": "PaperStrategyCounterfactualResponse",
+        "type": "object"
+      },
+      "PaperStrategyEvidenceWindowResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "days": {
+            "enum": [
+              20,
+              60,
+              120
+            ],
+            "title": "Days",
+            "type": "integer"
+          },
+          "eligible_entry_lots": {
+            "minimum": 0.0,
+            "title": "Eligible Entry Lots",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "days",
+          "eligible_entry_lots"
+        ],
+        "title": "PaperStrategyEvidenceWindowResponse",
+        "type": "object"
+      },
+      "PaperStrategyKillRuleResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "maximum_drawdown_to_capital": {
+            "exclusiveMinimum": 0.0,
+            "title": "Maximum Drawdown To Capital",
+            "type": "number"
+          },
+          "minimum_lots": {
+            "minimum": 1.0,
+            "title": "Minimum Lots",
+            "type": "integer"
+          },
+          "net_excess_floor": {
+            "anyOf": [
+              {
+                "exclusiveMaximum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Net Excess Floor"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "enum": [
+                  "cumulative_net_excess_below_floor",
+                  "drawdown_above_limit"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason"
+          },
+          "status": {
+            "enum": [
+              "clear",
+              "tripped"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "tripped_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tripped At"
+          }
+        },
+        "required": [
+          "status",
+          "minimum_lots",
+          "maximum_drawdown_to_capital",
+          "net_excess_floor"
+        ],
+        "title": "PaperStrategyKillRuleResponse",
+        "type": "object"
+      },
+      "PaperStrategyPathResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "benchmarked_exit_lots": {
+            "minimum": 0.0,
+            "title": "Benchmarked Exit Lots",
+            "type": "integer"
+          },
+          "capital_base": {
+            "title": "Capital Base",
+            "type": "string"
+          },
+          "drawdown_to_capital": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Drawdown To Capital"
+          },
+          "kill_rule": {
+            "$ref": "#/components/schemas/PaperStrategyKillRuleResponse"
+          },
+          "mean_net_excess_return": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mean Net Excess Return"
+          },
+          "modeled_net_realized_pnl": {
+            "title": "Modeled Net Realized Pnl",
+            "type": "string"
+          },
+          "net_excess_pnl": {
+            "title": "Net Excess Pnl",
+            "type": "string"
+          },
+          "net_excess_return_lower_bound": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Net Excess Return Lower Bound"
+          },
+          "net_excess_to_capital": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Net Excess To Capital"
+          },
+          "path": {
+            "title": "Path",
+            "type": "string"
+          },
+          "profit_gate": {
+            "$ref": "#/components/schemas/PaperStrategyProfitGateResponse"
+          },
+          "realized_exit_lots": {
+            "minimum": 0.0,
+            "title": "Realized Exit Lots",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "path",
+          "realized_exit_lots",
+          "benchmarked_exit_lots",
+          "modeled_net_realized_pnl",
+          "net_excess_pnl",
+          "mean_net_excess_return",
+          "net_excess_return_lower_bound",
+          "capital_base",
+          "net_excess_to_capital",
+          "drawdown_to_capital",
+          "profit_gate",
+          "kill_rule"
+        ],
+        "title": "PaperStrategyPathResponse",
+        "type": "object"
+      },
+      "PaperStrategyPriceBasisExclusionResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "entry_execution_id": {
+            "format": "uuid",
+            "title": "Entry Execution Id",
+            "type": "string"
+          },
+          "reason": {
+            "title": "Reason",
+            "type": "string"
+          }
+        },
+        "required": [
+          "entry_execution_id",
+          "reason"
+        ],
+        "title": "PaperStrategyPriceBasisExclusionResponse",
+        "type": "object"
+      },
+      "PaperStrategyProfitGateResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "maximum_drawdown_to_capital": {
+            "exclusiveMinimum": 0.0,
+            "title": "Maximum Drawdown To Capital",
+            "type": "number"
+          },
+          "minimum_lots": {
+            "minimum": 1.0,
+            "title": "Minimum Lots",
+            "type": "integer"
+          },
+          "status": {
+            "enum": [
+              "insufficient_sample",
+              "benchmark_incomplete",
+              "failing",
+              "passing"
+            ],
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "minimum_lots",
+          "maximum_drawdown_to_capital"
+        ],
+        "title": "PaperStrategyProfitGateResponse",
+        "type": "object"
+      },
+      "PaperStrategyReplayItemResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "capital_days_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Capital Days Per Share"
+          },
+          "fifo_rank": {
+            "minimum": 1.0,
+            "title": "Fifo Rank",
+            "type": "integer"
+          },
+          "gross_pnl_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gross Pnl Per Share"
+          },
+          "holding_sessions": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Holding Sessions"
+          },
+          "intent_id": {
+            "format": "uuid",
+            "title": "Intent Id",
+            "type": "string"
+          },
+          "modeled_net_pnl_per_share": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Modeled Net Pnl Per Share"
+          },
+          "observed_sessions": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observed Sessions"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason"
+          },
+          "status": {
+            "enum": [
+              "open",
+              "realized",
+              "unavailable"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "ticker": {
+            "title": "Ticker",
+            "type": "string"
+          },
+          "velocity_rank": {
+            "minimum": 1.0,
+            "title": "Velocity Rank",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "intent_id",
+          "ticker",
+          "fifo_rank",
+          "velocity_rank",
+          "status"
+        ],
+        "title": "PaperStrategyReplayItemResponse",
+        "type": "object"
+      },
+      "PaperStrategyScorecardResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "capital_days": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Capital Days"
+          },
+          "cumulative_realized_pnl_drawdown": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cumulative Realized Pnl Drawdown"
+          },
+          "downside_exit_rate": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Downside Exit Rate"
+          },
+          "evidence_windows": {
+            "items": {
+              "$ref": "#/components/schemas/PaperStrategyEvidenceWindowResponse"
+            },
+            "title": "Evidence Windows",
+            "type": "array"
+          },
+          "fifo_counterfactual": {
+            "$ref": "#/components/schemas/PaperStrategyCounterfactualResponse"
+          },
+          "gross_realized_pnl": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gross Realized Pnl"
+          },
+          "mae_mfe_status": {
+            "const": "unavailable",
+            "title": "Mae Mfe Status",
+            "type": "string"
+          },
+          "median_holding_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Median Holding Days"
+          },
+          "modeled_net_realized_pnl": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Modeled Net Realized Pnl"
+          },
+          "net_pnl_per_1000_capital_days": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Net Pnl Per 1000 Capital Days"
+          },
+          "observed_entry_lots": {
+            "minimum": 0.0,
+            "title": "Observed Entry Lots",
+            "type": "integer"
+          },
+          "oldest_entry_days": {
+            "anyOf": [
+              {
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Oldest Entry Days"
+          },
+          "open_entry_lots": {
+            "minimum": 0.0,
+            "title": "Open Entry Lots",
+            "type": "integer"
+          },
+          "outcome_maturity": {
+            "enum": [
+              "not_mature",
+              "developing",
+              "mature"
+            ],
+            "title": "Outcome Maturity",
+            "type": "string"
+          },
+          "paths": {
+            "items": {
+              "$ref": "#/components/schemas/PaperStrategyPathResponse"
+            },
+            "title": "Paths",
+            "type": "array"
+          },
+          "price_basis_excluded_entry_lots": {
+            "minimum": 0.0,
+            "title": "Price Basis Excluded Entry Lots",
+            "type": "integer"
+          },
+          "price_basis_excluded_exit_lots": {
+            "minimum": 0.0,
+            "title": "Price Basis Excluded Exit Lots",
+            "type": "integer"
+          },
+          "price_basis_exclusions": {
+            "items": {
+              "$ref": "#/components/schemas/PaperStrategyPriceBasisExclusionResponse"
+            },
+            "title": "Price Basis Exclusions",
+            "type": "array"
+          },
+          "realized_exit_lots": {
+            "minimum": 0.0,
+            "title": "Realized Exit Lots",
+            "type": "integer"
+          },
+          "realized_pnl_coverage_status": {
+            "enum": [
+              "complete",
+              "partial",
+              "unavailable"
+            ],
+            "title": "Realized Pnl Coverage Status",
+            "type": "string"
+          },
+          "research_maturity": {
+            "const": "experimental",
+            "title": "Research Maturity",
+            "type": "string"
+          },
+          "round_trip_cost_bps": {
+            "minimum": 0.0,
+            "title": "Round Trip Cost Bps",
+            "type": "number"
+          },
+          "sample_sufficient": {
+            "title": "Sample Sufficient",
+            "type": "boolean"
+          },
+          "strategy_version": {
+            "title": "Strategy Version",
+            "type": "string"
+          },
+          "win_rate": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Win Rate"
+          }
+        },
+        "required": [
+          "strategy_version",
+          "round_trip_cost_bps",
+          "realized_exit_lots",
+          "gross_realized_pnl",
+          "modeled_net_realized_pnl",
+          "capital_days",
+          "net_pnl_per_1000_capital_days",
+          "median_holding_days",
+          "win_rate",
+          "downside_exit_rate",
+          "cumulative_realized_pnl_drawdown",
+          "realized_pnl_coverage_status",
+          "price_basis_excluded_entry_lots",
+          "price_basis_excluded_exit_lots",
+          "price_basis_exclusions",
+          "research_maturity",
+          "outcome_maturity",
+          "sample_sufficient",
+          "observed_entry_lots",
+          "open_entry_lots",
+          "evidence_windows",
+          "paths",
+          "mae_mfe_status",
+          "fifo_counterfactual"
+        ],
+        "title": "PaperStrategyScorecardResponse",
+        "type": "object"
+      },
+      "PerformanceResponse": {
+        "additionalProperties": false,
+        "description": "Both paper accounts' daily equity beside the benchmark's closes over the same sessions.",
+        "properties": {
+          "accounts": {
+            "items": {
+              "$ref": "#/components/schemas/AccountPerformanceResponse"
+            },
+            "title": "Accounts",
+            "type": "array"
+          },
+          "benchmark": {
+            "title": "Benchmark",
+            "type": "string"
+          },
+          "benchmark_closes": {
+            "items": {
+              "$ref": "#/components/schemas/BenchmarkCloseResponse"
+            },
+            "title": "Benchmark Closes",
+            "type": "array"
+          },
+          "generated_at": {
+            "format": "date-time",
+            "title": "Generated At",
+            "type": "string"
+          }
+        },
+        "required": [
+          "generated_at",
+          "benchmark",
+          "accounts",
+          "benchmark_closes"
+        ],
+        "title": "PerformanceResponse",
+        "type": "object"
+      },
+      "PositionCloseResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "close": {
+            "title": "Close",
+            "type": "number"
+          },
+          "session": {
+            "format": "date",
+            "title": "Session",
+            "type": "string"
+          }
+        },
+        "required": [
+          "session",
+          "close"
+        ],
+        "title": "PositionCloseResponse",
+        "type": "object"
+      },
+      "RegimeSessionResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "average": {
+            "title": "Average",
+            "type": "number"
+          },
+          "close": {
+            "title": "Close",
+            "type": "number"
+          },
+          "regime": {
+            "enum": [
+              "risk_on",
+              "risk_off"
+            ],
+            "title": "Regime",
+            "type": "string"
+          },
+          "session": {
+            "format": "date",
+            "title": "Session",
+            "type": "string"
+          }
+        },
+        "required": [
+          "session",
+          "regime",
+          "close",
+          "average"
+        ],
+        "title": "RegimeSessionResponse",
+        "type": "object"
+      },
+      "StrategyHalvesResponse": {
+        "additionalProperties": false,
+        "description": "The strategy account's two halves, from its stored fills and dividends.",
+        "properties": {
+          "benchmark": {
+            "title": "Benchmark",
+            "type": "string"
+          },
+          "halves": {
+            "items": {
+              "$ref": "#/components/schemas/AccountHalfResponse"
+            },
+            "title": "Halves",
+            "type": "array"
+          },
+          "marked_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Marked At"
+          },
+          "marked_on": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Marked On"
+          },
+          "start_equity": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Start Equity"
+          },
+          "start_session": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Start Session"
+          }
+        },
+        "required": [
+          "benchmark",
+          "start_session",
+          "start_equity",
+          "marked_at",
+          "marked_on",
+          "halves"
+        ],
+        "title": "StrategyHalvesResponse",
+        "type": "object"
+      },
+      "StrategyLayerResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "exit_reasons": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "title": "Exit Reasons",
+            "type": "object"
+          },
+          "layer": {
+            "title": "Layer",
+            "type": "string"
+          },
+          "scorecard": {
+            "$ref": "#/components/schemas/PaperStrategyPathResponse"
+          },
+          "trades_in": {
+            "items": {
+              "enum": [
+                "risk_on",
+                "risk_off"
+              ],
+              "type": "string"
+            },
+            "title": "Trades In",
+            "type": "array"
+          }
+        },
+        "required": [
+          "layer",
+          "trades_in",
+          "scorecard",
+          "exit_reasons"
+        ],
+        "title": "StrategyLayerResponse",
+        "type": "object"
+      },
+      "StrategyLayerRunResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "finished_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Finished At"
+          },
+          "position_errors": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "title": "Position Errors",
+            "type": "object"
+          },
+          "started_at": {
+            "format": "date-time",
+            "title": "Started At",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "started_at",
+          "finished_at",
+          "error",
+          "position_errors"
+        ],
+        "title": "StrategyLayerRunResponse",
+        "type": "object"
+      },
+      "StrategyLayersResponse": {
+        "additionalProperties": false,
+        "description": "The strategy account (the mix account): its layers, overlay, regime and positions.",
+        "properties": {
+          "active_positions": {
+            "items": {
+              "$ref": "#/components/schemas/StrategyPositionResponse"
+            },
+            "title": "Active Positions",
+            "type": "array"
+          },
+          "benchmark_sessions": {
+            "minimum": 0.0,
+            "title": "Benchmark Sessions",
+            "type": "integer"
+          },
+          "entry_fills": {
+            "$ref": "#/components/schemas/EntryFillsResponse"
+          },
+          "hold_sessions": {
+            "minimum": 1.0,
+            "title": "Hold Sessions",
+            "type": "integer"
+          },
+          "last_run": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StrategyLayerRunResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "latest_signals": {
+            "items": {
+              "$ref": "#/components/schemas/StrategyPositionResponse"
+            },
+            "title": "Latest Signals",
+            "type": "array"
+          },
+          "layers": {
+            "items": {
+              "$ref": "#/components/schemas/StrategyLayerResponse"
+            },
+            "title": "Layers",
+            "type": "array"
+          },
+          "mode": {
+            "anyOf": [
+              {
+                "enum": [
+                  "paper",
+                  "shadow"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mode"
+          },
+          "overlay": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/OverlayResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "recent_closed": {
+            "items": {
+              "$ref": "#/components/schemas/StrategyPositionResponse"
+            },
+            "title": "Recent Closed",
+            "type": "array"
+          },
+          "regime": {
+            "anyOf": [
+              {
+                "enum": [
+                  "risk_on",
+                  "risk_off"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Regime"
+          },
+          "regime_as_of": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Regime As Of"
+          },
+          "regime_history": {
+            "items": {
+              "$ref": "#/components/schemas/RegimeSessionResponse"
+            },
+            "title": "Regime History",
+            "type": "array"
+          },
+          "ribbon_sessions": {
+            "exclusiveMinimum": 0.0,
+            "title": "Ribbon Sessions",
+            "type": "integer"
+          },
+          "slots": {
+            "minimum": 1.0,
+            "title": "Slots",
+            "type": "integer"
+          },
+          "stop_atr": {
+            "exclusiveMinimum": 0.0,
+            "title": "Stop Atr",
+            "type": "number"
+          }
+        },
+        "required": [
+          "mode",
+          "regime",
+          "regime_as_of",
+          "regime_history",
+          "benchmark_sessions",
+          "ribbon_sessions",
+          "hold_sessions",
+          "stop_atr",
+          "slots",
+          "last_run",
+          "layers",
+          "overlay",
+          "entry_fills",
+          "active_positions",
+          "latest_signals",
+          "recent_closed"
+        ],
+        "title": "StrategyLayersResponse",
+        "type": "object"
+      },
+      "StrategyPositionResponse": {
+        "additionalProperties": false,
+        "description": "One strategy-layer signal and its position. Prices are per share; returns are fractions.",
+        "properties": {
+          "accession": {
+            "title": "Accession",
+            "type": "string"
+          },
+          "benchmark_return": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Benchmark Return"
+          },
+          "cancel_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cancel Reason"
+          },
+          "closes": {
+            "default": [],
+            "items": {
+              "$ref": "#/components/schemas/PositionCloseResponse"
+            },
+            "title": "Closes",
+            "type": "array"
+          },
+          "day_one_excess": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Day One Excess"
+          },
+          "entry_date": {
+            "format": "date",
+            "title": "Entry Date",
+            "type": "string"
+          },
+          "entry_open": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entry Open"
+          },
+          "entry_price": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entry Price"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "exit_date": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Exit Date"
+          },
+          "exit_price": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Exit Price"
+          },
+          "exit_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Exit Reason"
+          },
+          "id": {
+            "format": "uuid",
+            "title": "Id",
+            "type": "string"
+          },
+          "layer": {
+            "title": "Layer",
+            "type": "string"
+          },
+          "mark_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mark At"
+          },
+          "mark_close": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mark Close"
+          },
+          "mark_date": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mark Date"
+          },
+          "net_return": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Net Return"
+          },
+          "old_account": {
+            "title": "Old Account",
+            "type": "boolean"
+          },
+          "open_return": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Open Return"
+          },
+          "quantity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quantity"
+          },
+          "rank": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rank"
+          },
+          "regime": {
+            "anyOf": [
+              {
+                "enum": [
+                  "risk_on",
+                  "risk_off"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Regime"
+          },
+          "scheduled_exit_date": {
+            "format": "date",
+            "title": "Scheduled Exit Date",
+            "type": "string"
+          },
+          "sector_return": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Sector Return"
+          },
+          "sector_ticker": {
+            "title": "Sector Ticker",
+            "type": "string"
+          },
+          "signal_date": {
+            "format": "date",
+            "title": "Signal Date",
+            "type": "string"
+          },
+          "skip_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Skip Reason"
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "open",
+              "closing",
+              "closed",
+              "skipped",
+              "cancelled",
+              "error"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "stop_price": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Stop Price"
+          },
+          "ticker": {
+            "title": "Ticker",
+            "type": "string"
+          },
+          "volume_z": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Volume Z"
+          },
+          "weight": {
+            "title": "Weight",
+            "type": "number"
+          }
+        },
+        "required": [
+          "id",
+          "layer",
+          "ticker",
+          "sector_ticker",
+          "accession",
+          "status",
+          "signal_date",
+          "entry_date",
+          "scheduled_exit_date",
+          "exit_date",
+          "exit_reason",
+          "weight",
+          "rank",
+          "volume_z",
+          "day_one_excess",
+          "regime",
+          "old_account",
+          "entry_open",
+          "entry_price",
+          "quantity",
+          "stop_price",
+          "mark_close",
+          "mark_date",
+          "open_return",
+          "exit_price",
+          "net_return",
+          "benchmark_return",
+          "skip_reason",
+          "cancel_reason",
+          "error"
+        ],
+        "title": "StrategyPositionResponse",
+        "type": "object"
+      },
+      "StructuredLevel1": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredScalar"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredScalar"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel10": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel9"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel9"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel11": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel10"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel10"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel12": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel11"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel11"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel13": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel12"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel12"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel14": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel13"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel13"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel15": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel14"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel14"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel2": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel1"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel1"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel3": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel2"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel2"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel4": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel3"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel3"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel5": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel4"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel4"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel6": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel5"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel5"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel7": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel6"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel6"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel8": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel7"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel7"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredLevel9": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel8"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel8"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "StructuredObject": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/StructuredValue"
+        },
+        "type": "object"
+      },
+      "StructuredScalar": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "integer"
+          },
+          {
+            "type": "number"
+          },
+          {
+            "type": "boolean"
+          },
+          {
+            "format": "date",
+            "type": "string"
+          },
+          {
+            "format": "date-time",
+            "type": "string"
+          },
+          {
+            "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+            "type": "string"
+          },
+          {
+            "format": "uuid",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "StructuredValue": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/StructuredScalar"
+          },
+          {
+            "items": {
+              "$ref": "#/components/schemas/StructuredLevel15"
+            },
+            "type": "array"
+          },
+          {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/StructuredLevel15"
+            },
+            "type": "object"
+          }
+        ]
+      },
+      "ValidationError": {
+        "properties": {
+          "ctx": {
+            "title": "Context",
+            "type": "object"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "title": "Location",
+            "type": "array"
+          },
+          "msg": {
+            "title": "Message",
+            "type": "string"
+          },
+          "type": {
+            "title": "Error Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError",
+        "type": "object"
+      },
+      "WorkflowBacklogResponse": {
+        "additionalProperties": false,
+        "description": "Issuers a bounded fundamental refresh pass left for later passes.",
+        "properties": {
+          "failing": {
+            "minimum": 0.0,
+            "title": "Failing",
+            "type": "integer"
+          },
+          "queued": {
+            "minimum": 0.0,
+            "title": "Queued",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "queued",
+          "failing"
+        ],
+        "title": "WorkflowBacklogResponse",
+        "type": "object"
+      },
+      "WorkflowHealthResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "backlog": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/WorkflowBacklogResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "finished_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Finished At"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason"
+          },
+          "started_at": {
+            "format": "date-time",
+            "title": "Started At",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "started_at",
+          "finished_at",
+          "error",
+          "reason",
+          "backlog"
+        ],
+        "title": "WorkflowHealthResponse",
+        "type": "object"
+      }
+    }
+  },
+  "info": {
+    "description": "Paper execution and system health views, and the paper stop switch.",
+    "title": "Event-Driven Quant Research API",
+    "version": "0.1.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/activity": {
+      "get": {
+        "operationId": "get_activity_activity_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActivityResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Get Activity"
+      }
+    },
+    "/approved-trade-intents": {
+      "get": {
+        "operationId": "list_approved_trade_intents_approved_trade_intents_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "default": 50,
+              "maximum": 100,
+              "minimum": 1,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "offset",
+            "required": false,
+            "schema": {
+              "default": 0,
+              "minimum": 0,
+              "title": "Offset",
+              "type": "integer"
+            }
+          },
+          {
+            "description": "Include effective approvals in addition to the history page.",
+            "in": "query",
+            "name": "include_active",
+            "required": false,
+            "schema": {
+              "default": false,
+              "description": "Include effective approvals in addition to the history page.",
+              "title": "Include Active",
+              "type": "boolean"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/ApprovedTradeIntentResponse"
+                  },
+                  "title": "Response List Approved Trade Intents Approved Trade Intents Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "List Approved Trade Intents"
+      }
+    },
+    "/health": {
+      "get": {
+        "description": "Return 200 whenever the database answers; ``status`` summarizes what needs attention.",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HealthResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "503": {
+            "description": "database unavailable"
+          }
+        },
+        "summary": "Health"
+      }
+    },
+    "/paper-execution/control": {
+      "get": {
+        "operationId": "get_paper_execution_control_paper_execution_control_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaperExecutionControlResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Get Paper Execution Control"
+      },
+      "post": {
+        "description": "The console's Stop and Resume: the same append-only event as `make paper-stop`.\n\nA stop halts new entries in both accounts; exits keep running. The \"console\" reviewer is\nnever \"system\", so an automatic release cannot undo it.",
+        "operationId": "set_paper_execution_control_paper_execution_control_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PaperExecutionControlRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaperExecutionControlResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Set Paper Execution Control"
+      }
+    },
+    "/paper-execution/entry-queue": {
+      "get": {
+        "operationId": "get_paper_entry_queue_paper_execution_entry_queue_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaperEntryQueueResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Get Paper Entry Queue"
+      }
+    },
+    "/paper-execution/strategy-scorecard": {
+      "get": {
+        "operationId": "get_paper_strategy_scorecard_paper_execution_strategy_scorecard_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaperStrategyScorecardResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Get Paper Strategy Scorecard"
+      }
+    },
+    "/paper-executions": {
+      "get": {
+        "operationId": "list_paper_executions_paper_executions_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "default": 50,
+              "maximum": 100,
+              "minimum": 1,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "offset",
+            "required": false,
+            "schema": {
+              "default": 0,
+              "minimum": 0,
+              "title": "Offset",
+              "type": "integer"
+            }
+          },
+          {
+            "description": "Add current exposure and unresolved orders to the bounded history page.",
+            "in": "query",
+            "name": "include_active",
+            "required": false,
+            "schema": {
+              "default": false,
+              "description": "Add current exposure and unresolved orders to the bounded history page.",
+              "title": "Include Active",
+              "type": "boolean"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PaperExecutionResponse"
+                  },
+                  "title": "Response List Paper Executions Paper Executions Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "List Paper Executions"
+      }
+    },
+    "/paper-executions/{execution_id}": {
+      "get": {
+        "operationId": "get_paper_execution_paper_executions__execution_id__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "execution_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Execution Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "event_limit",
+            "required": false,
+            "schema": {
+              "default": 100,
+              "maximum": 250,
+              "minimum": 1,
+              "title": "Event Limit",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "event_offset",
+            "required": false,
+            "schema": {
+              "default": 0,
+              "minimum": 0,
+              "title": "Event Offset",
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaperExecutionResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Paper Execution"
+      }
+    },
+    "/performance": {
+      "get": {
+        "description": "Daily equity and benchmark closes, with today's benchmark at its live IEX price.",
+        "operationId": "get_performance_performance_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PerformanceResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Get Performance"
+      }
+    },
+    "/startup": {
+      "get": {
+        "description": "Report only that the migrated API process is serving requests.",
+        "operationId": "liveness_startup_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LivenessResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Liveness"
+      }
+    },
+    "/strategy-halves": {
+      "get": {
+        "description": "Each half of the strategy account from its stored fills, at IEX closes and latest trades.",
+        "operationId": "get_strategy_halves_strategy_halves_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StrategyHalvesResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Get Strategy Halves"
+      }
+    },
+    "/strategy-layers": {
+      "get": {
+        "description": "The stored view, with held positions marked at the live IEX price when the feed answers.",
+        "operationId": "get_strategy_layers_strategy_layers_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StrategyLayersResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Get Strategy Layers"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "ticker": "CPB",
+  "issuer_cik": "0000016732",
+  "cutoff": "2026-10-13T12:31:24.332112+00:00",
+  "observed_at": "2026-10-13T12:28:12.464442+00:00",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000016732.json",
+  "sha256": "eff0a0754a5cce581dc1d46962a836fcebf29b2f2131a51ba33059974458bb06",
+  "note": "Exact canonical serialization of free SEC companyfacts; no financial value alteration."
+}

@@ -1,0 +1,2735 @@
+/*
+ * Contextual is black and white, after zhekhai.com: a black page, white type, one grey, Sora
+ * at its thinnest weight for figures and headings and JetBrains Mono for everything else.
+ * Hairline rules separate things; there are no cards. Colour is kept for gains, losses and
+ * warnings. Token values and their contrast ratios are documented in DESIGN.md.
+ */
+:root {
+  color-scheme: dark;
+
+  --paper: #000000;
+  --panel: #000000;
+  --ink: #ffffff;
+  --ink-2: #d4d4d4;
+  --ink-3: #8c8c8c;
+  --rule: #262626;
+  --rule-strong: #4d4d4d;
+  --track: #141414;
+  --accent: #ffffff;
+  --gain: #4fd394;
+  --loss: #ff6b6b;
+  --alert: #f5b942;
+  --gain-bg: transparent;
+  --loss-bg: transparent;
+
+  --display: "Sora", "Helvetica Neue", Arial, sans-serif;
+  --sans: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --mono: var(--sans);
+  --figures: var(--display);
+
+  --margin-column: 168px;
+  --gutter: 32px;
+  /* One height for every control that sits in a row: tabs, inputs and buttons. */
+  --control: 40px;
+  --page-width: 1240px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 300;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--ink-3);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+ol,
+ul {
+  margin: 0;
+}
+
+small {
+  font-size: 13px;
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 13px;
+  background: var(--track);
+  padding: 2px 6px;
+  overflow-wrap: anywhere;
+}
+
+/* Shell */
+
+.skipLink {
+  position: absolute;
+  left: -9999px;
+  top: 12px;
+  z-index: 10;
+  padding: 8px 12px;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.skipLink:focus {
+  left: 16px;
+}
+
+.frame {
+  min-height: 100vh;
+}
+
+/* The header: wordmark, pages as small capitals with + and −, then the account mode. */
+.sideBar {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 22px var(--gutter);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+}
+
+.sideBar::after {
+  content: "";
+  flex-basis: 100%;
+  height: 0;
+  margin-top: 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.wordmark {
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 200;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+
+.navDesktop {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+}
+
+.navDesktop a,
+.navMobile a {
+  color: var(--ink-3);
+  text-decoration: none;
+}
+
+.navDesktop a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.navDesktop a::after {
+  content: " +" / "";
+  white-space: pre;
+}
+
+.navDesktop a:hover,
+.navMobile a:hover,
+.navDesktop a[aria-current="page"] {
+  color: var(--ink);
+}
+
+.navDesktop a[aria-current="page"]::after {
+  content: " −" / "";
+}
+
+.navMobile {
+  display: none;
+}
+
+.environment {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 0;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.environment strong {
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.environment strong::before {
+  content: "● " / "";
+  color: var(--gain);
+}
+
+main {
+  display: block;
+  min-width: 0;
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 24px var(--gutter) 80px;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Pages: a header, then panels on a two-column grid; a half panel takes one column. */
+
+.page {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 48px;
+  align-items: start;
+  max-width: var(--page-width);
+}
+
+.page > * {
+  grid-column: 1 / -1;
+}
+
+.page > .ledgerRow.is-half {
+  grid-column: auto;
+}
+
+.pageLead {
+  padding: 40px 0 36px;
+}
+
+.pageLead:has(> .statusLine:last-child) {
+  padding-bottom: 0;
+}
+
+.pageLead > .statusLine:last-child {
+  border-bottom: 0;
+}
+
+.pageTitle {
+  font-family: var(--display);
+  font-size: 64px;
+  font-weight: 200;
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+}
+
+.leadSentence {
+  margin-top: 14px;
+  color: var(--ink-3);
+  font-size: 14px;
+  line-height: 1.5;
+  max-width: 80em;
+  text-wrap: pretty;
+}
+
+.leadNote {
+  margin-top: 10px;
+  color: var(--ink-2);
+  max-width: 60em;
+}
+
+.bodySentence {
+  font-size: 15px;
+  line-height: 1.45;
+  max-width: 60em;
+  margin-bottom: 12px;
+  text-wrap: pretty;
+}
+
+/* Key figures: one tile each, label above value. */
+.statusLine {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  margin-top: 32px;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.statusLine > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 20px 20px 20px 0;
+}
+
+.statusLine > div + div {
+  padding-left: 20px;
+  border-left: 1px solid var(--rule);
+}
+
+.statusLine dt {
+  order: -1;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.statusLine dd {
+  color: var(--ink);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+
+.statusLine.is-figures dd:first-of-type {
+  font-family: var(--display);
+  font-size: 34px;
+  font-weight: 200;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+/* The account's four figures stay one row above the phone layout, never three and one. */
+@media (min-width: 821px) {
+  .statusLine.is-figures {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* A figure's unit ("pts") is set small beside it; in a narrow tile it drops under the figure instead of widening the page. */
+.amount:has(> .figureUnit) {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 6px;
+}
+
+.figureUnit {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.statusLine dd small,
+.statusLine.is-figures dd.quiet,
+.statusLine dd.quiet {
+  color: var(--ink-3);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.statusLine .is-alert {
+  border-color: var(--alert);
+}
+
+.statusLine .is-alert dd {
+  color: var(--alert);
+}
+
+.pageLoading {
+  padding: 24px 0;
+  color: var(--ink-3);
+}
+
+/* Panels: a titled header strip over the content */
+
+.ledgerRow {
+  min-width: 0;
+  padding: 36px 0 40px;
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 16px;
+}
+
+.ledgerMargin {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 18px;
+}
+
+.ledgerMargin h2 {
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 200;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+.ledgerMargin p {
+  color: var(--ink-3);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.ledgerBody {
+  min-width: 0;
+  padding-top: 20px;
+}
+
+.ledgerBody > h3 {
+  margin: 22px 0 10px;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.emptyLine {
+  color: var(--ink-2);
+}
+
+.moreLink {
+  margin-top: 16px;
+}
+
+.quiet {
+  color: var(--ink-3);
+}
+
+.is-alertText {
+  color: var(--alert);
+}
+
+.errorText {
+  display: block;
+  color: var(--alert);
+  font-family: var(--mono);
+  font-size: 12.5px;
+  overflow-wrap: anywhere;
+}
+
+.errorLine {
+  display: block;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  overflow-wrap: anywhere;
+}
+
+.errorLine strong {
+  margin-right: 6px;
+  font-family: var(--sans);
+  font-size: 14px;
+}
+
+.subhead {
+  margin: 24px 0 6px;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.mono {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.textButton,
+.readStateNotice button {
+  background: none;
+  border: 0;
+  padding: 6px 0;
+  min-height: 32px;
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.pageLead .textButton {
+  justify-self: start;
+  margin-top: 12px;
+}
+
+/* Amounts and states */
+
+.amount {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.amount.is-gain {
+  color: var(--gain);
+}
+
+.amount.is-loss {
+  color: var(--loss);
+}
+
+.amount.is-flat {
+  color: var(--ink-2);
+}
+
+.stateWord {
+  font-weight: 500;
+}
+
+.stateWord.is-alert {
+  color: var(--alert);
+}
+
+.stateWord.is-good {
+  color: var(--gain);
+}
+
+/* Tables */
+
+.tableScroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ledgerTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.ledgerTable td.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.ledgerTable thead th {
+  padding: 0 14px 10px 0;
+  border-bottom: 1px solid var(--rule-strong);
+  color: var(--ink-3);
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: left;
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+
+/* Column names that are things (accounts, paths) read as names, not labels. */
+.compareTable thead th,
+.accountsTable thead th {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.ledgerTable thead th.num {
+  text-align: right;
+}
+
+.ledgerTable tbody th,
+.ledgerTable tbody td {
+  padding: 11px 14px 11px 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+
+.ledgerTable tbody td.num {
+  text-align: right;
+}
+
+.ledgerTable tbody tr:not(.detailRow):hover > * {
+  background: var(--track);
+}
+
+.ledgerTable tr > :last-child {
+  padding-right: 0;
+}
+
+.ledgerTable tbody th {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ledgerTable td small,
+.ledgerTable th small {
+  display: block;
+  color: var(--ink-3);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.ledgerTable small.errorText,
+.ledgerTable small.is-alertText {
+  color: var(--alert);
+}
+
+.ledgerTable .is-muted > * {
+  color: var(--ink-3);
+}
+
+.ledgerTable .is-flagged > th,
+.ledgerTable .is-flagged > th button {
+  color: var(--alert);
+}
+
+/* Accounts on Strategies: both accounts on the same rows, the row names in the margin colour */
+
+.accountsTable {
+  table-layout: fixed;
+  min-width: 34em;
+}
+
+.accountsTable thead td {
+  width: 9.5em;
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.accountsTable thead th {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.accountsTable tbody th {
+  color: var(--ink-3);
+  font-weight: 400;
+}
+
+.accountsTable tbody th,
+.accountsTable tbody td {
+  white-space: normal;
+  vertical-align: top;
+}
+
+.accountsTable.ledgerTable td.is-alertText small {
+  color: var(--ink-3);
+}
+
+/* Side by side: one column per path or layer, one row per gate fact */
+
+.compareTable {
+  table-layout: fixed;
+  min-width: calc(11.5em + var(--columns, 1) * 15em);
+}
+
+.compareTable thead th {
+  white-space: normal;
+  vertical-align: top;
+  scroll-margin-top: 16px;
+}
+
+.compareTable thead td {
+  width: 11.5em;
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+/* The fact names stay in view while wide comparisons scroll sideways. */
+.compareTable tr > :first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--panel);
+}
+
+.compareName {
+  display: block;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.compareTable tbody th {
+  color: var(--ink-3);
+  font-weight: 400;
+  white-space: normal;
+}
+
+/* Row names stand alone; their explanations would triple each row's height. */
+.compareTable tbody th small {
+  display: none;
+}
+
+.compareTable tbody td {
+  white-space: normal;
+}
+
+.compareTable td small {
+  margin-top: 2px;
+}
+
+.readings {
+  display: grid;
+  gap: 6px;
+  max-width: 64em;
+  margin-bottom: 20px;
+  padding: 0;
+  list-style: none;
+  color: var(--ink-2);
+}
+
+/* Accounts: the two accounts side by side, each with its own facts */
+
+.accountColumns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+  gap: 28px 40px;
+}
+
+.accountColumn h3,
+.regimeBlock h3 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.regimeBlock {
+  margin-top: 28px;
+}
+
+.accountColumn > p.quiet,
+.regimeBlock > p.quiet {
+  margin: 2px 0 12px;
+  font-size: 13px;
+}
+
+.accountSentence {
+  margin-bottom: 12px;
+}
+
+/* Split fact lines: two columns of label and value on wide screens */
+
+@media (min-width: 1100px) {
+  .factLines.is-split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 40px;
+  }
+
+  .factLines.is-split > div:nth-child(2) {
+    padding-top: 0;
+  }
+}
+
+/* Shown only on narrow screens, in place of the table columns hidden there. */
+.narrowOnly {
+  display: none;
+}
+
+/* When an opened holding was marked; the section's note gives only the newest for the table. */
+.markLine {
+  color: var(--ink-2);
+}
+
+/* Expandable rows */
+
+.expandableRow th button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.disclosureGlyph {
+  width: 0;
+  height: 0;
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  border-left: 6px solid currentColor;
+  transition: transform 120ms ease-out;
+}
+
+.expandableRow.is-open .disclosureGlyph {
+  transform: rotate(90deg);
+}
+
+.expandableRow.is-open > * {
+  border-bottom-color: transparent;
+}
+
+.ledgerTable .detailRow > td {
+  padding: 4px 0 28px 14px;
+  white-space: normal;
+}
+
+.positionDetail {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 32px;
+}
+
+.positionDetail h3,
+.orderDetail h3 {
+  margin-bottom: 6px;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.orderDetail h3 {
+  margin-top: 18px;
+}
+
+.orderTimeline {
+  list-style: none;
+  padding: 0;
+  font-size: 14px;
+}
+
+.orderTimeline li {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.orderTimeline time {
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.recordList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 10px 28px;
+  font-size: 14px;
+}
+
+.recordList dt {
+  color: var(--ink-3);
+  font-size: 13px;
+}
+
+/* Case check, inside an expanded position */
+
+.caseCheck {
+  font-size: 14px;
+}
+
+.caseCheckNotice {
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.caseCheckNotice.is-unavailable {
+  color: var(--alert);
+}
+
+.caseCheckReasons {
+  margin-bottom: 10px;
+  color: var(--ink-2);
+}
+
+.caseCheckGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px 24px;
+  margin: 12px 0 16px;
+}
+
+.caseCheckGrid dt {
+  color: var(--ink-3);
+  font-size: 13px;
+}
+
+.caseCheckGrid dd.quiet {
+  font-size: 13px;
+}
+
+.falsifiers h3 {
+  margin-bottom: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.falsifiers ul {
+  list-style: none;
+  padding: 0;
+}
+
+.falsifiers li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+/* Disclosures */
+
+.quietDisclosure {
+  margin-top: 16px;
+  color: var(--ink-2);
+}
+
+.quietDisclosure summary {
+  cursor: pointer;
+  padding: 4px 0;
+  min-height: 24px;
+  font-size: 14px;
+}
+
+.quietDisclosure summary:hover {
+  color: var(--ink);
+}
+
+.quietDisclosure > p,
+.quietDisclosure > dl {
+  margin-top: 8px;
+  max-width: 64em;
+}
+
+/* Regime ribbon: one cell per session, dark above the average and light below, so it reads in greyscale */
+
+.ribbon {
+  margin: 16px 0 0;
+  max-width: 64em;
+}
+
+.ribbonTrack {
+  display: grid;
+  height: 16px;
+  overflow: hidden;
+  background: var(--track);
+}
+
+.ribbonRun.is-risk_on,
+.ribbonKey.is-risk_on {
+  background: var(--ink-2);
+}
+
+.ribbonRun.is-risk_off,
+.ribbonKey.is-risk_off {
+  background: var(--track);
+}
+
+.ribbonRun:hover {
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+
+.ribbonAxis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+  color: var(--ink-3);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ribbonLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.ribbonKey {
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  margin-right: 6px;
+  box-shadow: inset 0 0 0 1px var(--rule);
+}
+
+/* Fact lines: a label and its value, one per rule */
+
+.factLines > div {
+  display: grid;
+  grid-template-columns: 176px minmax(0, 1fr);
+  gap: 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.factLines > div:first-child {
+  padding-top: 0;
+}
+
+.factLines dt {
+  color: var(--ink-3);
+}
+
+.factLines dd small {
+  color: var(--ink-3);
+}
+
+.factLines .is-alert dd {
+  color: var(--alert);
+}
+
+.factLines .is-alert dd small {
+  color: var(--ink-3);
+}
+
+.factLines dd small {
+  display: block;
+}
+
+.factLines.is-compact {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  column-gap: 32px;
+}
+
+.factLines.is-compact > div {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.factLines.is-compact > div:first-child {
+  padding-top: 8px;
+}
+
+.factLines.is-compact dd.num {
+  text-align: right;
+}
+
+/* Activity */
+
+.activityList {
+  list-style: none;
+  padding: 0;
+}
+
+.activityList li {
+  display: grid;
+  grid-template-columns: 9em 7.5em minmax(0, 1fr);
+  gap: 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.activityList li:first-child {
+  padding-top: 0;
+}
+
+.activityList time {
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.activityList .is-alert > span {
+  color: var(--alert);
+}
+
+.activityList small {
+  display: block;
+  color: var(--ink-3);
+}
+
+.attentionList {
+  padding-left: 18px;
+}
+
+.attentionList li {
+  padding: 2px 0 6px;
+}
+
+.attentionList li::marker {
+  color: var(--alert);
+}
+
+/* Read failures: say what failed, show nothing stale */
+
+.readStateNotice {
+  border-left: 3px solid var(--alert);
+  padding: 2px 0 2px 16px;
+  max-width: 60em;
+}
+
+.readStateNotice p {
+  margin-bottom: 4px;
+}
+
+/* Accounts: equity first, then the return against the benchmark */
+
+.accountEquity {
+  margin: 2px 0 10px;
+  font-family: var(--display);
+  font-size: 40px;
+  font-weight: 200;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Performance chart: the account in ink, the benchmark in the quieter grey, one axis with zero marked */
+
+.chartKey::before {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  height: 2px;
+  margin-right: 6px;
+  vertical-align: middle;
+  background: var(--ink);
+}
+
+.chartKey.is-benchmark::before {
+  height: 0;
+  background: none;
+  border-top: 2px dashed var(--ink-3);
+}
+
+.chartKeys.is-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin-bottom: 8px;
+}
+
+.chartZero {
+  stroke: var(--rule-strong);
+  stroke-width: 1;
+}
+
+.chartArea {
+  fill: none;
+}
+
+.chartLine {
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.chartLine.is-account {
+  stroke: var(--accent);
+}
+
+.chartLine.is-benchmark {
+  stroke: var(--ink-3);
+  stroke-dasharray: 4 3;
+}
+
+.chartCrosshair {
+  stroke: var(--ink-3);
+  stroke-width: 1;
+}
+
+.chartDot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 50%;
+  background: var(--ink);
+  box-shadow: 0 0 0 2px var(--panel);
+  pointer-events: none;
+}
+
+.chartDot.is-benchmark {
+  background: var(--ink-3);
+}
+
+/*
+ * Time charts: equal session slots, a crosshair that follows the pointer or a drag, recessive
+ * gridlines with their values at the right edge, and one reading box beside the crosshair.
+ */
+.timeChart {
+  position: relative;
+}
+
+/* The right gutter holds the gridline values, clear of the latest point. */
+.timePlot {
+  position: relative;
+  height: 180px;
+  margin-right: 64px;
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+
+.timeChart.is-small .timePlot {
+  height: 140px;
+}
+
+.timeChart.is-strip .timePlot {
+  height: 64px;
+}
+
+.timePlot:focus-visible {
+  outline: 1px solid var(--ink-3);
+  outline-offset: 4px;
+}
+
+.timePlot svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.chartGrid {
+  stroke: var(--rule);
+  stroke-width: 1;
+}
+
+.chartLevel {
+  stroke: var(--ink-3);
+  stroke-width: 1;
+  stroke-dasharray: 2 4;
+}
+
+.chartArea.is-drawdown {
+  fill: var(--loss);
+  fill-opacity: 0.22;
+}
+
+.chartLine.is-drawdown {
+  stroke: var(--loss);
+  stroke-width: 1;
+}
+
+.chartTick {
+  position: absolute;
+  left: 100%;
+  transform: translateY(-50%);
+  padding-left: 8px;
+  white-space: nowrap;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.chartTick.is-level {
+  left: 0;
+  padding: 0 4px 1px 0;
+  transform: translateY(-100%);
+  background: var(--paper);
+}
+
+.chartPoint,
+.chartMarker {
+  position: absolute;
+  pointer-events: none;
+}
+
+.chartPoint {
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: var(--ink-3);
+  box-shadow: 0 0 0 2px var(--paper);
+}
+
+.chartPoint.is-gain {
+  background: var(--gain);
+}
+
+.chartPoint.is-loss {
+  background: var(--loss);
+}
+
+/* Buys point up from under the line, sells point down from above it. */
+.chartMarker {
+  width: 0;
+  height: 0;
+  border-right: 5px solid transparent;
+  border-left: 5px solid transparent;
+  margin-left: -5px;
+}
+
+.chartMarker.is-entry {
+  margin-top: 8px;
+  border-bottom: 8px solid var(--ink);
+}
+
+.chartMarker.is-exit {
+  margin-top: -16px;
+  border-top: 8px solid var(--ink-3);
+}
+
+.chartKey.is-marks .chartMarker {
+  position: static;
+  display: inline-block;
+  margin: 0 4px 0 0;
+  vertical-align: middle;
+}
+
+.chartKey.is-marks::before {
+  display: none;
+}
+
+.chartTip {
+  position: absolute;
+  top: 0;
+  z-index: 2;
+  display: grid;
+  gap: 2px;
+  min-width: 150px;
+  margin-left: 12px;
+  padding: 8px 10px;
+  border: 1px solid var(--rule-strong);
+  background: var(--paper);
+  font-size: 12px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  max-width: min(260px, 60vw);
+  pointer-events: none;
+}
+
+/* The reading shows while the pointer or keyboard is on the chart; the picked-day panel holds it otherwise. */
+.timePlot:not(:hover, :focus-visible) .chartTip {
+  display: none;
+}
+
+.chartTip.is-left {
+  transform: translateX(-100%);
+  margin-left: -12px;
+}
+
+.chartTip .is-gain {
+  color: var(--gain);
+}
+
+.chartTip .is-loss {
+  color: var(--loss);
+}
+
+.chartTip .chartKey::before {
+  width: 12px;
+}
+
+.timeChart.is-strip .chartTip {
+  top: auto;
+  bottom: 0;
+}
+
+.chartAxis {
+  position: relative;
+  height: 18px;
+  margin-right: 64px;
+  margin: 6px 0 0;
+  color: var(--ink-3);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.chartAxis span {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.chartAxis span:first-child {
+  transform: none;
+}
+
+.chartAxis span:last-child {
+  transform: translateX(-100%);
+}
+
+.chartHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.chartSwitch {
+  display: flex;
+  border: 1px solid var(--rule-strong);
+}
+
+.chartSwitch button {
+  min-width: 36px;
+  height: 28px;
+  border: 0;
+  background: transparent;
+  color: var(--ink-3);
+  font: inherit;
+  cursor: pointer;
+}
+
+.chartSwitch button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.tradeLadder + .tradeLadder {
+  margin-top: 32px;
+}
+
+.tradeLadder h3 {
+  margin: 0 0 10px;
+  font-size: 13.5px;
+  font-weight: 400;
+}
+
+/* Account switch: both accounts or one, above the Accounts row; it filters every section below */
+
+.pageTabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+/* A segmented switch: the current choice is filled. */
+.accountSwitch {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+}
+
+.accountSwitch a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.accountSwitch a:hover {
+  color: var(--ink);
+}
+
+.accountSwitch a[aria-current="page"] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* Account panel: a sparkline under the value, its key beside it, then the facts */
+
+.sparkFrame {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.sparkline {
+  display: block;
+  width: 100%;
+  height: 56px;
+  overflow: visible;
+}
+
+.chartKeys {
+  display: grid;
+  gap: 2px;
+  color: var(--ink-3);
+  font-size: 12px;
+}
+
+.factLines.is-panel > div {
+  grid-template-columns: 156px minmax(0, 1fr);
+}
+
+.factLines.is-panel dd.num {
+  text-align: left;
+}
+
+.factLines.is-panel dd small {
+  display: inline;
+  margin-left: 6px;
+}
+
+.factLines.is-panel > div:first-child {
+  padding-top: 0;
+}
+
+/* Narrow screens: margin labels stack above content, navigation moves to the bottom */
+
+@media (max-width: 980px) {
+  .positionDetail {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 820px) {
+  :root {
+    --gutter: 16px;
+  }
+
+  /* Keep focused and anchored content clear of the fixed bottom navigation. */
+  html {
+    scroll-padding-bottom: 72px;
+  }
+
+  /* A phone's top is one bar and a small title, so a page's figures start near the top of the screen. */
+  .sideBar {
+    padding-top: 10px;
+    padding-bottom: 0;
+    gap: 2px 12px;
+  }
+
+  .sideBar::after {
+    margin-top: 6px;
+  }
+
+  /* At this size the wordmark and the account mode share a line down to 360px. */
+  .wordmark {
+    font-size: 18px;
+  }
+
+  .environment {
+    column-gap: 12px;
+  }
+
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pageLead {
+    padding: 8px 0 20px;
+  }
+
+  .pageTitle {
+    font-size: 32px;
+  }
+
+  .accountSwitch {
+    margin-left: 0;
+  }
+
+  .navDesktop {
+    display: none;
+  }
+
+  .navMobile {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 5;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: var(--paper);
+    border-top: 1px solid var(--rule-strong);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .navMobile a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .navMobile a[aria-current="page"] {
+    color: var(--ink);
+    box-shadow: inset 0 1px 0 var(--ink);
+  }
+
+  main {
+    padding-top: 12px;
+    padding-bottom: 104px;
+  }
+
+  .statusLine {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 14px;
+  }
+
+  .statusLine > div {
+    padding-top: 14px;
+    padding-bottom: 14px;
+  }
+
+  .statusLine > div:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  /* A row's second tile ends at the page edge, so its figure and unit get the whole width. */
+  .statusLine > div:nth-child(even) {
+    padding-right: 0;
+  }
+
+  /*
+   * Status items read as rows on a phone, the label left and the value right, so the page's first
+   * figures start higher. The account page's four figures stay two by two.
+   */
+  .statusLine:not(.is-figures) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .statusLine:not(.is-figures) > div {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 8px 0;
+    border-left: 0;
+  }
+
+  .statusLine:not(.is-figures) > div + div {
+    border-top: 1px solid var(--rule);
+  }
+
+  .statusLine:not(.is-figures) dt {
+    flex: none;
+  }
+
+  .statusLine:not(.is-figures) dd {
+    font-size: 13.5px;
+    text-align: right;
+    text-wrap: balance;
+  }
+
+  /* Overview's first section is headed "Accounts" under a page title that says the same, so a phone keeps the heading for screen readers only. */
+  .page > .ledgerRow:first-of-type[aria-labelledby="accounts-heading"] {
+    padding-top: 12px;
+  }
+
+  .page > .ledgerRow:first-of-type[aria-labelledby="accounts-heading"] h2 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .page > .ledgerRow:first-of-type[aria-labelledby="accounts-heading"] .ledgerBody {
+    padding-top: 0;
+  }
+
+  /* A link in a value is 44px high here, so the label lines up with its text, not its top. */
+  .factLines > div {
+    grid-template-columns: 108px minmax(0, 1fr);
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  /* A fact whose value is a figure gives its label the row: the label stays on one line and the value ends at the right edge. Sentences keep the label column. */
+  .factLines > div:has(> dd.num),
+  .factLines.is-panel > div {
+    grid-template-columns: auto 1fr;
+  }
+
+  .factLines.is-panel dd,
+  .factLines.is-panel dd.num {
+    text-align: right;
+    text-wrap: balance;
+  }
+
+  /* A figure's note drops under it whole, instead of breaking in the middle. */
+  .factLines.is-panel dd small {
+    display: inline-block;
+  }
+
+  .activityList li {
+    grid-template-columns: 6.5em 5.5em minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .activityList time span {
+    display: block;
+  }
+
+  .orderTimeline li {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .orderTimeline time {
+    grid-column: 1 / -1;
+  }
+
+  .tableScroll .ledgerTable tr > :first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: var(--panel);
+  }
+
+  .tableScroll .ledgerTable .detailRow > td:first-child {
+    position: static;
+  }
+
+  /* Rows keep their shape and the table scrolls sideways instead of wrapping into columns. */
+  .ledgerTable tbody tr:not(.detailRow) > * {
+    white-space: nowrap;
+  }
+
+  .compareTable {
+    width: auto;
+    min-width: max(100%, calc(7em + var(--columns, 1) * 13em));
+    table-layout: auto;
+  }
+
+  .compareTable thead td {
+    width: 7em;
+  }
+
+  /* Row notes would triple the label column's height; the cells carry their own units. */
+  .compareTable tbody th small {
+    display: none;
+  }
+
+  .ledgerTable.compareTable tbody tr > * {
+    white-space: normal;
+  }
+
+  .compareTable thead th,
+  .compareTable tbody td {
+    min-width: 13em;
+  }
+
+  .tableScroll:has(> .compareTable) + .tableNote {
+    margin-top: 16px;
+  }
+
+  /* The accounts table wraps in its cells beside a narrow column of row names. One account fits the screen; two keep their width and scroll sideways with the names pinned. */
+  .ledgerTable.accountsTable tbody tr > * {
+    white-space: normal;
+  }
+
+  .accountsTable thead td {
+    width: 7.5em;
+  }
+
+  .accountsTable:not(:has(thead th + th)) {
+    min-width: 0;
+  }
+
+  /* A regime run's dates break evenly onto two lines, so the runs fit without their session counts. */
+  .regimeBlock .ledgerTable tbody td:first-of-type {
+    white-space: normal;
+    text-wrap: balance;
+  }
+
+  /* A table that fits a phone keeps a few columns; the wide ones move into the opened row or are left to the charts. */
+  .ledgerTable .is-wide {
+    display: none;
+  }
+
+  /*
+   * A job on a phone: its name with the result at the right, then a quiet line for when it last
+   * started, how long it took and its schedule, and any error under that.
+   */
+  .ledgerTable.jobTable .narrowRow {
+    display: table-row;
+  }
+
+  .ledgerTable.jobTable tbody tr > * {
+    white-space: normal;
+  }
+
+  .jobTable th ~ :last-child {
+    text-align: right;
+  }
+
+  .jobTable tbody tr:has(+ .narrowRow) > * {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .ledgerTable.jobTable .narrowRow > td {
+    padding-top: 2px;
+    color: var(--ink-3);
+    font-size: 12px;
+  }
+
+  .ledgerTable:is(.holdingsTable, .tradesTable, .comingTable) tbody tr:not(.detailRow) > td {
+    white-space: normal;
+  }
+
+  /* With the last columns hidden, the gap between columns sits left of each cell, so the last one shown ends at the edge. */
+  .ledgerTable:is(.dayTable, .holdingsTable, .tradesTable) tr:not(.detailRow) > * {
+    padding-right: 0;
+    padding-left: 12px;
+  }
+
+  /* The holdings totals open on the count here, in place of the hidden "Total". */
+  .ledgerTable:is(.dayTable, .holdingsTable, .tradesTable) tr:not(.detailRow) > :first-child,
+  .ledgerTable.holdingsTable tfoot tr > th.is-wide + td {
+    padding-left: 0;
+  }
+
+  .narrowOnly {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--ink-2);
+  }
+
+  /* A phone-only part of a section's note runs on in the note's own line. */
+  .ledgerMargin .narrowOnly {
+    display: inline;
+    margin: 0;
+    color: inherit;
+  }
+
+  /* An opened row's detail stays in view while the table above it scrolls. */
+  .ledgerTable .detailRow > td > * {
+    position: sticky;
+    left: 0;
+    max-width: calc(100vw - 2 * var(--gutter) - 14px);
+  }
+
+  /* By half: a position opened inside an opened half sits one indent further in. */
+  .halfLines .detailRow > td > * {
+    max-width: calc(100vw - 2 * var(--gutter) - 28px);
+  }
+
+  /* Its dates wrap under the name, so the two figures beside them stay on a 360px screen. */
+  .ledgerTable.halfLines tbody tr:not(.detailRow) > th {
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .disclosureGlyph {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  /* Greys collapse in forced colours, so risk-off takes the 135° hatch. */
+  .ribbonTrack,
+  .ribbonKey {
+    forced-color-adjust: none;
+    border: 1px solid CanvasText;
+  }
+
+  .ribbonRun.is-risk_on,
+  .ribbonKey.is-risk_on {
+    background: CanvasText;
+  }
+
+  .ribbonRun.is-risk_off,
+  .ribbonKey.is-risk_off {
+    background: repeating-linear-gradient(135deg, CanvasText 0 1px, Canvas 1px 4px);
+  }
+
+  .readStateNotice {
+    border-left-color: CanvasText;
+  }
+
+  .chartLine.is-account,
+  .chartZero {
+    stroke: CanvasText;
+  }
+
+  /* Both lines turn CanvasText, so the benchmark is dashed and its key hatched. */
+  .chartLine.is-benchmark {
+    stroke: CanvasText;
+    stroke-dasharray: 6 4;
+  }
+}
+
+/* Account page: the stop switch, the day filter, profit day by day, and each holding's days */
+
+.controlBand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-top: 24px;
+}
+
+.controlBand p {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+.controlBand strong {
+  color: var(--gain);
+}
+
+.controlBand.is-stopped strong {
+  color: var(--alert);
+}
+
+.controlBand span {
+  color: var(--ink-2);
+  font-size: 13px;
+}
+
+.controlButton {
+  min-height: var(--control);
+  min-width: 88px;
+  padding: 0 18px;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.controlButton.is-stop {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.controlButton.is-confirm {
+  border-color: var(--alert);
+  background: var(--alert);
+  color: var(--paper);
+}
+
+.controlButton:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.controlSheet {
+  width: min(480px, calc(100vw - 32px));
+  border: 1px solid var(--rule-strong);
+  padding: 20px 16px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.controlSheet::backdrop {
+  background: rgb(0 0 0 / 0.45);
+}
+
+.controlSheet h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.controlSheet ul {
+  margin: 0 0 14px;
+  padding-left: 20px;
+  color: var(--ink-2);
+}
+
+.controlSheet label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.controlSheet input,
+.dateRange input {
+  height: var(--control);
+  padding: 0 10px;
+  border: 1px solid var(--rule-strong);
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+}
+
+.controlActions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.dayFilter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 24px;
+  margin-bottom: 16px;
+}
+
+.rangeChips {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+.rangeChips button {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-3);
+  font: inherit;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.rangeChips button:hover {
+  color: var(--ink);
+}
+
+.rangeChips button[aria-pressed="true"] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.dateRange {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 8px;
+}
+
+.dateRange label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.dateRange input {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.tableSummary {
+  margin: 0 0 16px;
+}
+
+/* By half: the sentence under the two halves that says what each percent is of. */
+.halvesBoard .tableNote {
+  max-width: 64em;
+  margin: 12px 0 0;
+  color: var(--ink-2);
+}
+
+.pnlChartsSide > .pnlDay:first-child {
+  margin-top: 0;
+}
+
+/* Charts on the left, the picked day and the day list beside them on wide screens. */
+.pnlCharts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px 28px;
+}
+
+@media (min-width: 1100px) {
+  .pnlCharts {
+    grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr);
+  }
+
+  /* The picked day stays beside the charts while they scroll past. */
+  .pnlChartsSide .pnlDay {
+    position: sticky;
+    top: 16px;
+  }
+}
+
+.pnlCharts h3,
+.halvesBoard h3,
+.holdingDetail h3 {
+  margin: 24px 0 10px;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* In a head row the label is centred on its control, and the row carries the space above it. */
+.pnlCharts .chartHead h3 {
+  margin: 0;
+}
+
+.pnlRow[aria-pressed="true"] {
+  background: var(--track);
+}
+
+.pnlCharts .is-gain,
+.pnlRow .is-gain {
+  color: var(--gain);
+}
+
+.pnlCharts .is-loss,
+.pnlRow .is-loss {
+  color: var(--loss);
+}
+
+.pnlDay,
+.pnlReading {
+  margin: 16px 0;
+  padding: 14px 16px;
+  background: var(--track);
+  font-variant-numeric: tabular-nums;
+}
+
+.pnlDay p {
+  margin: 0;
+}
+
+/* The grey on the tinted panel and the picked row would miss contrast, so it steps up a shade. */
+.pnlDay .quiet,
+.pnlRow[aria-pressed="true"] .quiet {
+  color: var(--ink-2);
+}
+
+.pnlDayHead {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+}
+
+.pnlDay h4 {
+  margin: 10px 0 4px;
+  font-size: 13px;
+}
+
+.pnlMovers {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 2px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pnlMovers li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pnlMovers li > :last-child {
+  white-space: nowrap;
+}
+
+/* The rest of the day's change, after the holdings, takes its own line. */
+.pnlMovers li.is-rest {
+  grid-column: 1 / -1;
+}
+
+.pnlList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pnlRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) repeat(3, 84px);
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  min-height: 32px;
+  margin: 0;
+  padding: 0 4px;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  cursor: pointer;
+}
+
+.pnlRow > span:first-child {
+  text-align: left;
+}
+
+.pnlRow.is-head {
+  min-height: 0;
+  padding-bottom: 4px;
+  border-bottom-color: var(--rule-strong);
+  color: var(--ink-3);
+  font-size: 12px;
+  cursor: default;
+}
+
+.scoreFacts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  margin: 0 0 8px;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-variant-numeric: tabular-nums;
+}
+
+.scoreFacts > div {
+  padding: 16px 16px 16px 0;
+}
+
+.scoreFacts > div + div {
+  padding-left: 16px;
+  border-left: 1px solid var(--rule);
+}
+
+.scoreFacts dt {
+  color: var(--ink-3);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.scoreFacts dd {
+  margin: 4px 0 0;
+  font-family: var(--display);
+  font-size: 26px;
+  font-weight: 200;
+  letter-spacing: -0.03em;
+}
+
+.scoreFacts dd.quiet {
+  margin: 0;
+  color: var(--ink-3);
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+
+.verdictLine {
+  max-width: 64em;
+  margin: 0 0 10px;
+}
+
+.holdingDetail {
+  padding: 4px 0 16px;
+}
+
+.holdingDetail .scoreFacts {
+  margin-top: 12px;
+}
+
+.holdingDetail .scoreFacts dd:first-of-type {
+  font-size: 20px;
+}
+
+/* Account views: both are in the page, and the one not shown is hidden. */
+
+.viewPanel {
+  min-width: 0;
+}
+
+/* Sortable tables: a heading sorts by its column, and a totals line closes the table */
+
+.sortButton {
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.sortButton:hover,
+th[aria-sort] .sortButton {
+  color: var(--ink);
+}
+
+.ledgerTable tfoot th,
+.ledgerTable tfoot td {
+  padding: 11px 14px 11px 0;
+  /* A rule drawn inside the cell: a border here would lose to the last row's hairline. */
+  box-shadow: inset 0 1px 0 var(--rule-strong);
+  font-weight: 600;
+  text-align: left;
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+.ledgerTable tfoot td.num {
+  text-align: right;
+}
+
+/* A holding's notes stay on one line, so every row is two lines tall and the exit column, the last, takes the slack. */
+.holdingsTable td.is-wide:not(:last-child) small {
+  white-space: nowrap;
+}
+
+/* A note under a row's name, or a line under the row, for a phone, where it stands in for hidden columns. */
+.ledgerTable .rowNote,
+.ledgerTable .narrowRow {
+  display: none;
+}
+
+/* Daily grid: every day, week or month as a table under the charts */
+
+.dayGrid {
+  grid-column: 1 / -1;
+  min-width: 0;
+  margin-top: 8px;
+}
+
+.dayGrid .chartHead {
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.dayTable th,
+.dayTable td {
+  white-space: nowrap;
+}
+
+.dayTable tbody tr {
+  cursor: pointer;
+}
+
+.dayTable tbody th button {
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tableScroll .dayTable tr.is-picked > * {
+  background: var(--track);
+}
+
+.dayTable tbody tr.is-closed {
+  cursor: default;
+}
+
+.dayTable tbody tr.is-closed > * {
+  color: var(--ink-3);
+  font-weight: 300;
+}
+
+.dayTable tbody tr.is-closed:hover > * {
+  background: var(--panel);
+}
+
+/* The grey on the picked row would miss contrast, so it steps up a shade. */
+.dayTable tr.is-picked .quiet {
+  color: var(--ink-2);
+}
+
+/* P&L calendar: one month of weekdays under the charts, a week a row with its total at the end */
+
+.pnlCalendar {
+  margin-top: 32px;
+  font-variant-numeric: tabular-nums;
+}
+
+.pnlCalendar .chartHead {
+  align-items: flex-start;
+}
+
+/* The month is the block's title, set like the picked day's date beside it. */
+.pnlCharts .pnlCalendar h3 {
+  color: var(--ink);
+  font-size: 18px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.calendarTotal {
+  margin-left: 8px;
+  white-space: nowrap;
+}
+
+.calendarTotal .quiet {
+  margin-left: 4px;
+  font-size: 13.5px;
+  font-weight: 300;
+}
+
+.calendarSteps button {
+  color: var(--ink);
+}
+
+.calendarSteps button + button {
+  border-left: 1px solid var(--rule-strong);
+}
+
+.calendarSteps button:hover {
+  background: var(--track);
+}
+
+.calendarSteps button[aria-disabled="true"] {
+  background: transparent;
+  color: var(--rule-strong);
+  cursor: default;
+}
+
+@media (forced-colors: active) {
+  .calendarSteps button[aria-disabled="true"] {
+    color: GrayText;
+  }
+}
+
+.calendarTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Six equal columns; one holding a longer figure takes room from the others before the table overflows. */
+.calendarTable thead th {
+  width: 16.66%;
+  padding: 0 8px 6px;
+  border-bottom: 1px solid var(--rule-strong);
+  color: var(--ink-3);
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.calendarTable td {
+  height: 84px;
+  padding: 0;
+  border: 1px solid var(--rule);
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+.calendarTable td.is-closed {
+  color: var(--ink-3);
+  font-size: 11.5px;
+}
+
+/* Every cell is laid out alike: the date on the first line, its figures on the last. */
+.calendarCell {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 84px;
+  padding: 8px;
+}
+
+.calendarDate {
+  margin-bottom: auto;
+  color: var(--ink-3);
+  font-size: 11.5px;
+}
+
+.calendarFigure {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.calendarOther {
+  font-size: 11.5px;
+}
+
+.calendarDay {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* The tint carries gain or loss and its size; the figure stays in ink and keeps its sign. */
+.pnlCharts .calendarDay {
+  color: var(--ink);
+}
+
+.calendarDay.is-gain {
+  background: color-mix(in srgb, var(--gain) calc(var(--tint) * 100%), transparent);
+}
+
+.calendarDay.is-loss {
+  background: color-mix(in srgb, var(--loss) calc(var(--tint) * 100%), transparent);
+}
+
+/* On the deepest tint the label grey would miss contrast, so a day's small type steps up a shade. */
+.calendarDay .calendarDate,
+.calendarDay .calendarOther {
+  color: var(--ink-2);
+}
+
+.calendarDay[aria-pressed="true"] {
+  outline: 1px solid var(--ink);
+  outline-offset: -1px;
+}
+
+/* Focus is drawn inside the cell and heavier than the picked day's line, so the two never read alike. */
+.calendarDay:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -3px;
+}
+
+/* A week's total is toned text on the page, not a day: no tint, and its other measure in the label grey. */
+.calendarWeek .calendarOther {
+  color: var(--ink-3);
+}
+
+@media (max-width: 820px) {
+    .pnlRow {
+    grid-template-columns: minmax(0, 1fr) repeat(3, 70px);
+    gap: 6px;
+    font-size: 14px;
+  }
+
+  .dateRange {
+    width: 100%;
+  }
+
+  /* Two tiles a row, as the header strip: a row's first tile starts at the page edge. */
+  .scoreFacts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .scoreFacts > div:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  :root {
+    --control: 44px;
+  }
+
+  .pnlRow {
+    min-height: 44px;
+  }
+
+  .chartSwitch button {
+    min-width: 44px;
+    height: 44px;
+  }
+
+  /* The stop switch is one row: its state and sentence, then the button. */
+  .controlBand {
+    flex-wrap: nowrap;
+    gap: 16px;
+    margin-top: 16px;
+  }
+
+  .controlBand p {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .controlBand > .controlButton {
+    flex: none;
+  }
+
+  /* Text switches keep their look and take a thumb: 44px high and at least 44px wide. */
+  .pageTabs {
+    row-gap: 0;
+  }
+
+  .accountSwitch a {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .rangeChips {
+    column-gap: 8px;
+  }
+
+  .rangeChips button {
+    justify-content: center;
+    min-width: 44px;
+  }
+
+  /* Beside a heading the switch ends at the page edge, so its last label does too. */
+  .chartHead .rangeChips button:last-child {
+    justify-content: flex-end;
+  }
+
+  /* The quick ranges and Custom spread across the screen; the dates, when shown, take the row beneath. */
+  .dayFilter .rangeChips {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    column-gap: 0;
+  }
+
+  /* Every other control on the page is 44px high too, at the text size it has. */
+  .sortButton {
+    min-height: 44px;
+    padding-top: 17px;
+    padding-bottom: 10px;
+  }
+
+  /* The sorting label keeps its place on the rule under it. */
+  .ledgerTable thead th:has(> .sortButton) {
+    padding-bottom: 0;
+  }
+
+  .quietDisclosure {
+    margin-top: 8px;
+  }
+
+  .quietDisclosure summary {
+    min-height: 44px;
+    padding: 11px 0;
+  }
+
+  .ledgerMargin a,
+  .moreLink a,
+  .viewPanel .orderDetail a,
+  .accountColumn h3 a,
+  .accountsTable thead a,
+  .factLines dd > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .textButton,
+  .readStateNotice button {
+    min-height: 44px;
+  }
+
+  /* A day's button is the row's 44px target, and the row's figures centre on it. A long week label or totals label wraps before the table scrolls. */
+  .ledgerTable.dayTable tbody tr > th {
+    padding-top: 0;
+    padding-bottom: 0;
+    vertical-align: middle;
+    white-space: normal;
+  }
+
+  .dayTable tbody td {
+    padding-top: 13px;
+    padding-bottom: 13px;
+  }
+
+  .dayTable tbody th button {
+    min-height: 44px;
+    text-align: left;
+  }
+
+  .ledgerTable.dayTable tfoot th,
+  .ledgerTable.holdingsTable tfoot td {
+    white-space: normal;
+  }
+
+  /*
+   * A row that opens: its button is 44px high and reaches down over the note under the name, so a
+   * row of two lines stays near 56px. The note lets a tap through to the button beneath it.
+   */
+  .ledgerTable .expandableRow > * {
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+
+  .expandableRow th button {
+    display: flex;
+    width: 100%;
+    min-height: 44px;
+    padding-bottom: 22px;
+  }
+
+  .ledgerTable .rowNote {
+    display: block;
+    margin-top: -22px;
+    padding-left: 14px;
+    pointer-events: none;
+  }
+
+  /* Six columns on a small screen: the figure alone; the picked day and the table carry the other measure. */
+  .calendarOther {
+    display: none;
+  }
+
+  .calendarTable td {
+    height: 56px;
+  }
+
+  .calendarCell {
+    min-height: 56px;
+    padding: 6px;
+  }
+
+  .calendarFigure {
+    font-size: 13px;
+  }
+}
+
+/* A phone: a day reads to "−$9,999" and a week to "−$123,456" at 375px without a sideways scroll. */
+@media (max-width: 480px) {
+  .calendarTotal {
+    display: block;
+    margin-left: 0;
+  }
+
+  .calendarTable thead th {
+    width: 16%;
+    padding: 0 3px 6px;
+  }
+
+  .calendarTable thead th.calendarWeek {
+    width: 20%;
+  }
+
+  .calendarCell {
+    padding: 6px 3px;
+  }
+
+  .calendarDate {
+    font-size: 10.5px;
+  }
+
+  .calendarFigure,
+  .is-closed .calendarCell {
+    font-size: clamp(11px, 2.95vw, 12.5px);
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "Exact retained full WGO source bytes/native descriptors; newly normalized replay uses current producer, no native write. Parsed CompanyFacts identity retained, no raw feed GET assertion.",
+  "files": {
+    "0001628280-26-045496.gz": {
+      "logical_sha256": "357f1e1cfb03b5d20f6a6ce9b7b9b27feb43133224f61fe9d2a50abadb435dc4",
+      "fixture_sha256": "efaba26ece17efd78b128831f6285945453271dfed6773df4b59d198aa6207a0"
+    },
+    "0000107687-25-000034.gz": {
+      "logical_sha256": "48f8d4c9ccdef4362801172d63dcc0511974a30f3e800b552726f78935394211",
+      "fixture_sha256": "26f1beb51d87a8b429d616e84c9ad880ba9e448c55ddb238e98e9e5cde26982f"
+    },
+    "packet.json.gz": {
+      "fixture_sha256": "87179eacb001eb8a81ac4cb6a118be386ad85046dfbe1746d095478bf74197b5"
+    },
+    "companyfacts-parsed.json.gz": {
+      "fixture_sha256": "9f56303caf5adc4485c9fce14d6ed3806a6a25fc173612a3796a8d42915bb511"
+    },
+    "original-metadata.json.gz": {
+      "fixture_sha256": "22763d52864ee692bda05a5678f0d30163c7dc6d0e89d0939fb69db3c25756ee"
+    }
+  }
+}

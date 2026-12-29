@@ -1,0 +1,38 @@
+{
+ "cik": "0001832332",
+ "companyfacts_sha256": "365bf60227ddcb81e9944776ca4fa3bab974606b200e1fd968cb642c2652eeda",
+ "cutoff": "2026-10-16T06:49:09.550349+00:00",
+ "documents": [
+  {
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/1832332/000119312526347842/avah-20260704.htm",
+   "content_type": "text/html",
+   "effective_at": "2026-08-13T11:00:42+00:00",
+   "first_seen_at": "2026-09-09T20:50:07.546799+00:00",
+   "provider_id": "0001193125-26-347842",
+   "provider_metadata": {
+    "_contextual_normalization_proof": {
+     "content_type": "text/html",
+     "contract_sha256": "b95c1bd1a99fc102b9dbaee3fc12e27915355ab623e1b4955d79dee6f5040857",
+     "normalized_text_sha256": "6da1e631447048f9814916e1d0c57734804eb90f35aa51b3c7c8b98976d3e162",
+     "raw_sha256": "4fd83316967a60d9ca987ca3d50b2e485381db8a4d223a25d97c139115ead016"
+    },
+    "accession": "0001193125-26-347842",
+    "accession_filer_cik": "0001193125",
+    "authenticated_origin": "https://www.sec.gov",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1832332/000119312526347842/0001193125-26-347842-index.htm",
+    "form": "10-Q",
+    "header_accepted_at": "2026-08-13T11:00:42+00:00",
+    "issuer_cik": "0001832332",
+    "manifest_source": "sec_submissions",
+    "primary_document": "avah-20260704.htm",
+    "primary_document_resolved": true,
+    "public_available_at": "2026-08-13T11:00:42+00:00"
+   },
+   "published_at": "2026-08-13T11:00:42+00:00",
+   "retrieved_at": "2026-09-09T20:50:07.546799+00:00",
+   "sha256": "4fd83316967a60d9ca987ca3d50b2e485381db8a4d223a25d97c139115ead016",
+   "title": "SEC 10-Q 0001193125-26-347842"
+  }
+ ],
+ "ticker": "AVAH"
+}

@@ -1,0 +1,148 @@
+{
+  "accession": "0001402057-26-000065",
+  "source_sha256": "43ed888fc38a85538dd48219762aa505e0f030d4c6c403e86cb6317eaecf6750",
+  "text": "Cash flows from investing activities: | | | |\nCapital expenditures | | ( 53.9 ) | | | ( 49.4 ) |\nProceeds from short-term investments | | \u2014 | | | 211.1 |\nAcquisitions of businesses, net of cash acquired | | ( 0.3 ) | | | ( 5.0 ) |\nOther | | ( 4.6 ) | | | ( 2.1 ) |\nNet cash (used in) provided by investing activities | | ( 58.8 ) | | | 154.6 |\nFree cash flow reconciliation\nCapital expenditures | (53.9) | | | (49.4) |\n",
+  "capex_payload": {
+    "value": "121600000",
+    "unit": "currency",
+    "concept": "LTM(EconomicCapitalExpenditure)",
+    "form": "calculated",
+    "fiscal_period": "LTM",
+    "start": "2025-07-01",
+    "end": "2026-06-30",
+    "filed": "2026-08-05",
+    "accession": "0001402057-26-000065",
+    "frame": null,
+    "calculation": "sum_recognized_economic_capex_components",
+    "components": {
+      "capital_expenditure_ppe": {
+        "value": "121600000",
+        "unit": "USD",
+        "concept": "LTM(PaymentsToAcquirePropertyPlantAndEquipment)",
+        "form": "calculated",
+        "fiscal_period": "LTM",
+        "start": "2025-07-01",
+        "end": "2026-06-30",
+        "filed": "2026-08-05",
+        "accession": "0001402057-26-000065",
+        "frame": null,
+        "calculation": "annual_plus_current_ytd_minus_prior_ytd",
+        "components": {
+          "annual": {
+            "value": "117100000",
+            "unit": "USD",
+            "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "form": "10-K",
+            "fiscal_period": "FY",
+            "start": "2025-01-01",
+            "end": "2025-12-31",
+            "filed": "2026-02-20",
+            "accession": "0001402057-26-000011",
+            "frame": "CY2025"
+          },
+          "current_ytd": {
+            "value": "53900000",
+            "unit": "USD",
+            "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2026-01-01",
+            "end": "2026-06-30",
+            "filed": "2026-08-05",
+            "accession": "0001402057-26-000065",
+            "frame": null
+          },
+          "prior_ytd": {
+            "value": "49400000",
+            "unit": "USD",
+            "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "form": "10-Q",
+            "fiscal_period": "Q2",
+            "start": "2025-01-01",
+            "end": "2025-06-30",
+            "filed": "2026-08-05",
+            "accession": "0001402057-26-000065",
+            "frame": null
+          }
+        },
+        "metric_id": "sec:capital_expenditure_ltm.capital_expenditure_ppe:LTM(PaymentsToAcquirePropertyPlantAndEquipment):2026-06-30:0001402057-26-000065"
+      }
+    },
+    "coverage": {
+      "included": [
+        "capital_expenditure_ppe"
+      ],
+      "status": "ppe_only"
+    },
+    "metric_id": "sec:capital_expenditure_ltm:LTM(EconomicCapitalExpenditure):2026-06-30:0001402057-26-000065",
+    "metric_name": "capital_expenditure_ltm",
+    "currency": "USD",
+    "period_type": "ltm",
+    "as_of": "2026-08-05",
+    "status": "derived",
+    "source": {
+      "url": null,
+      "document": "0001402057-26-000065",
+      "location": "LTM(EconomicCapitalExpenditure)"
+    },
+    "gaap_status": "gaap",
+    "capital_claim": "not_applicable",
+    "leverage": "not_applicable",
+    "cash_status": "cash",
+    "sbc_treatment": "not_applicable",
+    "treatments": {
+      "interest": {
+        "disposition": "not_applicable",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "taxes": {
+        "disposition": "not_applicable",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "capital_expenditure": {
+        "disposition": "deducted",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "working_capital": {
+        "disposition": "not_applicable",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "restructuring": {
+        "disposition": "not_applicable",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "litigation": {
+        "disposition": "not_applicable",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      },
+      "tra_payments": {
+        "disposition": "not_applicable",
+        "recurring": null,
+        "source_metric_ids": [],
+        "note": null
+      }
+    },
+    "normalization_period": "reported_or_guided",
+    "confidence": 0.95,
+    "validation_flags": [
+      "capital_expenditure_coverage:ppe_only"
+    ],
+    "source_metric_ids": [
+      "sec:capital_expenditure_ltm.capital_expenditure_ppe:LTM(PaymentsToAcquirePropertyPlantAndEquipment):2026-06-30:0001402057-26-000065"
+    ],
+    "share_count_definition": null,
+    "assumption_label": null
+  }
+}

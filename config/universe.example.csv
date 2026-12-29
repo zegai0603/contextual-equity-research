@@ -1,0 +1,2 @@
+ticker,name,cik,exchange,sector,security_type,adr_ratio,adr_ratio_as_of,adr_ratio_source,active_from,active_to,market_cap,market_cap_as_of,market_cap_source,avg_daily_dollar_volume,liquidity_as_of,liquidity_feed,liquidity_observation_count,eligibility_price,eligibility_price_as_of,last_price,market_data_as_of
+EXM,Example Corporation,0000000000,NASDAQ,Technology,common_stock,,2026-01-01,,750000000,8000000,12.50,2026-08-04T20:00:00+00:00

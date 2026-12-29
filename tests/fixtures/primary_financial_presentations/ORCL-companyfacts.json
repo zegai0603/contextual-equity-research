@@ -1,0 +1,170 @@
+{
+  "cik": 1341439,
+  "entityName": "Oracle Corporation",
+  "facts": {
+    "us-gaap": {
+      "CashAndCashEquivalentsAtCarryingValue": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001193125-26-101045",
+              "end": "2026-02-28",
+              "filed": "2026-03-11",
+              "form": "10-Q",
+              "fp": "Q3",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 38455000000
+            },
+            {
+              "accn": "0001193125-26-277521",
+              "end": "2026-05-31",
+              "filed": "2026-06-22",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2026Q2I",
+              "fy": 2026,
+              "val": 31289000000
+            }
+          ]
+        }
+      },
+      "DebtCurrent": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001193125-26-277521",
+              "end": "2026-05-31",
+              "filed": "2026-06-22",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2026Q2I",
+              "fy": 2026,
+              "val": 7199000000
+            }
+          ]
+        }
+      },
+      "DebtLongtermAndShorttermCombinedAmount": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001193125-26-277521",
+              "end": "2026-05-31",
+              "filed": "2026-06-22",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2026Q2I",
+              "fy": 2026,
+              "val": 129541000000
+            }
+          ]
+        }
+      },
+      "FinanceLeaseLiability": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001193125-26-101045",
+              "end": "2026-02-28",
+              "filed": "2026-03-11",
+              "form": "10-Q",
+              "fp": "Q3",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 6250000000
+            },
+            {
+              "accn": "0001193125-26-277521",
+              "end": "2026-05-31",
+              "filed": "2026-06-22",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2026Q2I",
+              "fy": 2026,
+              "val": 7701000000
+            }
+          ]
+        }
+      },
+      "FinanceLeaseLiabilityCurrent": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001193125-26-101045",
+              "end": "2026-02-28",
+              "filed": "2026-03-11",
+              "form": "10-Q",
+              "fp": "Q3",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 539000000
+            },
+            {
+              "accn": "0001193125-26-277521",
+              "end": "2026-05-31",
+              "filed": "2026-06-22",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2026Q2I",
+              "fy": 2026,
+              "val": 620000000
+            }
+          ]
+        }
+      },
+      "FinanceLeaseLiabilityNoncurrent": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001193125-26-101045",
+              "end": "2026-02-28",
+              "filed": "2026-03-11",
+              "form": "10-Q",
+              "fp": "Q3",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 5711000000
+            },
+            {
+              "accn": "0001193125-26-277521",
+              "end": "2026-05-31",
+              "filed": "2026-06-22",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2026Q2I",
+              "fy": 2026,
+              "val": 7081000000
+            }
+          ]
+        }
+      },
+      "NotesPayableCurrent": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001193125-26-101045",
+              "end": "2026-02-28",
+              "filed": "2026-03-11",
+              "form": "10-Q",
+              "fp": "Q3",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 9887000000
+            },
+            {
+              "accn": "0001193125-26-277521",
+              "end": "2026-05-31",
+              "filed": "2026-06-22",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2026Q2I",
+              "fy": 2026,
+              "val": 7199000000
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "issuer": "Red Violet, Inc.",
+  "ticker": "RDVT",
+  "cik": "0001720116",
+  "url": "https://www.sec.gov/Archives/edgar/data/1720116/0001193125-26-345050.txt",
+  "document": {
+    "id": "63679821-7df6-42d8-b2e7-967e46ff61f9",
+    "provider_id": "0001193125-26-345050:complete-submission",
+    "canonical_url": "https://www.sec.gov/Archives/edgar/data/1720116/0001193125-26-345050.txt",
+    "object_key": "sec_edgar/2c/2c71fdf83ade129798aeae362fca4d67dd1d3e433e77c3c60b1301d6d760f624-0001193125-26-345050:complete-submission",
+    "sha256": "2c71fdf83ade129798aeae362fca4d67dd1d3e433e77c3c60b1301d6d760f624",
+    "normalized_text_sha256": "005d04678b75e22bd3488fb7c01e527a44acc4872d951bd81f637dace448e119",
+    "title": "SEC 8-K 0001193125-26-345050",
+    "content_type": "text/plain",
+    "published_at": "2026-08-11 21:26:49+00:00",
+    "first_seen_at": "2026-10-06 04:53:44.540542+00:00",
+    "retrieved_at": "2026-10-06 04:53:44.540543+00:00",
+    "effective_at": "2026-08-11 21:26:49+00:00",
+    "provider_metadata": {
+      "form": "8-K",
+      "header_accepted_at": "2026-08-11T21:26:49+00:00",
+      "public_available_at": "2026-08-11T21:26:49+00:00",
+      "accession": "0001193125-26-345050",
+      "issuer_cik": "0001720116",
+      "filer_ciks": [
+        "0001720116"
+      ],
+      "archive_path": "edgar/data/1720116/0001193125-26-345050.txt",
+      "complete_submission": true,
+      "authenticated_origin": "https://www.sec.gov",
+      "acceptance_source": "submission_header",
+      "supplementary_object_key": "sec_complete_submission/2c/2c71fdf83ade129798aeae362fca4d67dd1d3e433e77c3c60b1301d6d760f624-0001193125-26-345050",
+      "_contextual_normalization_proof": {
+        "contract_sha256": "afff10cf9ee3083dc73cd1f034191b701bfa87a3e9b83659ada44ec7da0a8475",
+        "raw_sha256": "2c71fdf83ade129798aeae362fca4d67dd1d3e433e77c3c60b1301d6d760f624",
+        "content_type": "text/plain",
+        "normalized_text_sha256": "005d04678b75e22bd3488fb7c01e527a44acc4872d951bd81f637dace448e119"
+      }
+    }
+  },
+  "text": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\n_________________\nFORM 8-K\n_________________\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (date of earliest event reported): August 10, 2026\n_________________\nRED VIOLET, INC.\n(Exact name of Registrant as specified in its charter)\n_________________\n| | | |\nDelaware (State or other jurisdiction of incorporation or organization) | | 001-38407 (Commission File Number) | | 82-2408531 (I.R.S. Employer Identification Number)\n2650 North Military Trail , Suite 300 , Boca Raton , FL 33431\n(Address of principal executive offices)\n561 - 757-4000\n(Registrant\u2019s telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report)\n_________________\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):\n\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\n| |\nTitle of each class | Trading Symbol (s) | Name of each exchange on which registered\nCommon Stock, $0.001 par value per share | RDVT | The NASDAQ Stock Market LLC\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\nEmerging growth company \u2610\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\nItem 2.02 Results of Operations and Financial Condition\nOn August 10, 2026, Red Violet, Inc., a Delaware corporation (the \u201cCompany\u201d), issued a press release announcing its financial results for the second quarter ended June 30, 2026 (the \u201cEarnings Release\u201d). A copy of the Earnings Release is furnished herewith as Exhibit 99.1.\nAlso on August 10, 2026, following the issuance of the Earnings Release, the Company conducted a conference call to discuss the reported financial results for the second quarter ended June 30, 2026. The Company had issued a press release on July 28, 2026 to announce the scheduling of the conference call. A copy of the transcript of the conference call is furnished herewith as Exhibit 99.2.\nThe information included herein and in Exhibit 99.1 and Exhibit 99.2 shall not be deemed \u201cfiled\u201d for purposes of Section 18 of the Securities Exchange Act of 1934 (\u201cExchange Act\u201d) or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933 or the Exchange Act, except as expressly set forth by specific reference in such filing.\nItem 9.01 Financial Statements and Exhibits\n(d) Exhibits.\n99.1 Press Release, dated August 10, 2026\n99.2 August 10, 2026 conference call transcript\n104 Cover page Interactive Data File (embedded within the inline XBRL file).\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n| | | | | |\n| | | | | |\n| | | | Red Violet, Inc.\n| |\nDate: August 11, 2026 | | By: | | /s/ Derek Dubner\n| | | | Derek Dubner\n| | | | Chief Executive Officer (Principal Executive Officer)\n| | | |\n\nExhibit 99.1\nred violet Reports Second Quarter 2026 Financial Results\nRecord Revenue of $26.7 Million, an Increase of 23%; Record Cash Flow from Operations of $10.6 Million\nBOCA RATON, Fla. \u2013 August 10, 2026 \u2013 Red Violet, Inc. (NASDAQ: RDVT), a leading identity intelligence and analytics company, today announced financial results for the quarter ended June 30, 2026.\n\u201cThe demand we are seeing for identity intelligence has never been stronger, and red violet is exceptionally well positioned to capture it. In Q2, we added a record 447 new customers to IDI in a quarter where revenue, profitability, and cash flow all hit new highs,\u201d stated Derek Dubner, red violet\u2019s CEO. \u201cOur success is rooted in our proprietary assets, including an AI-embedded architecture consisting of a unique entity resolution engine which fuels a differentiated identity graph, that continues to prove its value across consequential transactions in the economy. With no debt, more than $160 million in cash following our recently completed offering, and the strongest pipeline of strategic initiatives in the Company\u2019s history, we are positioned to extend our leadership in ways that were not possible even twelve months ago. We remain disciplined in how we deploy capital, yet we have never been more confident in the opportunities ahead.\u201d\nSecond Quarter Financial Results\nFor the three months ended June 30, 2026 as compared to the three months ended June 30, 2025:\n\u2022\nTotal revenue increased 23% to $26.7 million.\n\u2022\nGross profit increased 29% to $20.2 million. Gross margin increased to 76% from 72%.\n\u2022\nAdjusted gross profit increased 25% to $22.9 million. Adjusted gross margin increased to 86% from 84%.\n\u2022\nNet income increased 85% to $5.0 million, which resulted in earnings of $0.35 and $0.34 per basic and diluted share, respectively. Net income margin increased to 19% from 12%.\n\u2022\nAdjusted EBITDA increased 48% to $11.2 million. Adjusted EBITDA margin increased to 42% from 35%.\n\u2022\nAdjusted net income increased 58% to $7.2 million, which resulted in adjusted earnings of $0.51 and $0.50 per basic and diluted share, respectively.\n\u2022\nNet cash provided by operating activities increased 42% to $10.6 million.\n\u2022\nCash and cash equivalents were $50.0 million as of June 30, 2026.\nSecond Quarter and Recent Business Highlights\n\u2022\nAnnounced the August 2026 closing of an underwritten public offering of 1,916,667 shares of common stock, including 250,000 shares of common stock sold pursuant to the full exercise of the underwriters\u2019 option, providing net proceeds of approximately $109.0 million, after deducting underwriting discounts and commissions and estimated offering expenses. The Company intends to use the net proceeds from the offering for working capital and general corporate purposes, including potential strategic acquisitions.\n\u2022\nAdded a record 447 customers to IDI \u2122 during the second quarter, ending the quarter with 10,869 customers.\n\u2022\nAdded 25,493 users to FOREWARN \u00ae during the second quarter, ending the quarter with 443,173 users. 660 REALTOR \u00ae Associations throughout the U.S. are now contracted to use FOREWARN.\n\u2022\nPurchased 74,500 shares of the Company\u2019s common stock year to date through June 30, 2026, at an average price of $41.87 per share pursuant to the Company\u2019s Stock Repurchase Program. As of June 30, 2026, the Company had $15.5 million remaining under the Stock Repurchase Program.\n1\nConference Call\nIn conjunction with this release, red violet will host a conference call and webcast today at 4:30 pm ET to discuss its quarterly results and provide a business update. Please click here to pre-register for the conference call and obtain your dial in number and passcode. To access the live audio webcast, visit the Investors section of the red violet website at www.redviolet.com . Please login at least 15 minutes prior to the start of the call to ensure adequate time for any downloads that may be required. Following the completion of the conference call, an archived webcast of the conference call will be available on the Investors section of the red violet website at www.redviolet.com .\nAbout red violet \u00ae\nAt red violet, we build proprietary technologies and apply analytical capabilities to deliver identity intelligence. Our technology powers critical solutions, which empower organizations to operate with confidence. Our solutions enable the real-time identification and location of people, businesses, assets and their interrelationships. These solutions are used for purposes including identity verification, risk mitigation, due diligence, fraud detection and prevention, regulatory compliance, and customer acquisition. Our cloud-native, AI-embedded identity intelligence platform, CORE\u2122, is purpose-built for the enterprise, yet flexible enough for organizations of all sizes, bringing clarity to massive datasets by transforming data into intelligence. Our solutions are used today to enable frictionless commerce, enhance safety, and mitigate fraud and the related financial losses borne by society. For more information, please visit www.redviolet.com .\nCompany Contact:\nCamilo Ramirez\nRed Violet, Inc.\n561-757-4500\nir@redviolet.com\nInvestor Relations Contact:\nSteven Hooser\nThree Part Advisors\n214-872-2710\nir@redviolet.com\nUse of Non-GAAP Financial Measures\nManagement evaluates the financial performance of our business on a variety of key indicators, including non-GAAP metrics of adjusted EBITDA, adjusted EBITDA margin, adjusted net income, adjusted earnings per share, adjusted gross profit, adjusted gross margin, and free cash flow (\"FCF\"). Adjusted EBITDA is a non-GAAP financial measure equal to net income, the most directly comparable financial measure based on US GAAP, excluding interest income, income tax expense, depreciation and amortization, share-based compensation expense, acquisition-related costs, litigation costs, and write-off of long-lived assets. We define adjusted EBITDA margin as adjusted EBITDA as a percentage of revenue. Adjusted net income is a non-GAAP financial measure equal to net income, the most directly comparable financial measure based on US GAAP, adjusted to exclude share-based compensation expense, amortization of share-based compensation capitalized in intangible assets, acquisition-related costs, litigation costs, and write-off of long-lived assets, and to include the tax effect of adjustments. We define adjusted earnings per share as adjusted net income divided by the weighted average shares outstanding. We define adjusted gross profit as gross profit plus depreciation and amortization of certain intangible assets, and adjusted gross margin as adjusted gross profit as a percentage of revenue. We define FCF as net cash provided by operating activities reduced by purchase of property and equipment, and capitalized costs included in intangible assets.\n2\nFORWARD-LOOKING STATEMENTS\nThis press release contains \"forward-looking statements,\" as that term is defined under the Private Securities Litigation Reform Act of 1995 (PSLRA), which statements may be identified by words such as \"expects,\" \"plans,\" \"projects,\" \"will,\" \"may,\" \"anticipate,\" \"believes,\" \"should,\" \"intends,\" \"estimates,\" and other words of similar meaning. Such forward looking statements are subject to risks and uncertainties that are often difficult to predict, are beyond our control and which may cause results to differ materially from expectations, including whether red violet is exceptionally well positioned to capture the strong demand for identity intelligence; whether our proprietary assets will continue to provide their value across consequential transactions in the economy; whether our cash position and pipeline of strategic initiatives will allow us to extend our leadership in ways that were not possible twelve months ago; whether we will be able to deploy the net proceeds of our recent public offering effectively for working capital and general corporate purposes, including potential strategic acquisitions; and whether we will be able to execute on the opportunities ahead. Readers are cautioned not to place undue reliance on these forward-looking statements, which are based on our expectations as of the date of this press release and speak only as of the date of this press release and are advised to consider the factors listed above together with the additional factors under the heading \"Forward-Looking Statements\" and \"Risk Factors\" in red violet's Form 10-K for the year ended December 31, 2025, filed on March 4, 2026, as may be supplemented or amended by the Company's other filings with the Securities and Exchange Commission (the \u201cSEC\u201d). We undertake no obligation to publicly update or revise any forward-looking statement, whether as a result of new information, future events or otherwise, except as required by law.\n3\nRED VIOLET, INC.\nCONDENSED CONSOLIDA TED BALANCE SHEETS\n(Amounts in thousands, except share data)\n(unaudited)\n| | | | | | | |\n| | June 30, 2026 | | | December 31, 2025 |\nASSETS: | | | | | |\nCurrent assets: | | | | | |\nCash and cash equivalents | | $ | 49,972 | | | $ | 43,557 |\nAccounts receivable, net of allowance for doubtful accounts of $145 and $231 as of June 30, 2026 and December 31, 2025, respectively | | | 12,904 | | | | 10,697 |\nPrepaid expenses and other current assets | | | 2,359 | | | | 2,281 |\nTotal current assets | | | 65,235 | | | | 56,535 |\nProperty and equipment, net | | | 914 | | | | 882 |\nIntangible assets, net | | | 41,196 | | | | 39,264 |\nGoodwill | | | 5,227 | | | | 5,227 |\nRight-of-use assets | | | 2,311 | | | | 2,570 |\nDeferred tax assets | | | 4,618 | | | | 6,585 |\nOther noncurrent assets | | | 847 | | | | 949 |\nTotal assets | | $ | 120,348 | | | $ | 112,012 |\nLIABILITIES AND SHAREHOLDERS' EQUITY: | | | | | |\nCurrent liabilities: | | | | | |\nAccounts payable | | $ | 1,489 | | | $ | 1,977 |\nAccrued expenses and other current liabilities | | | 2,882 | | | | 4,469 |\nCurrent portion of operating lease liabilities | | | 428 | | | | 396 |\nDeferred revenue | | | 1,195 | | | | 1,028 |\nTotal current liabilities | | | 5,994 | | | | 7,870 |\nNoncurrent operating lease liabilities | | | 2,219 | | | | 2,396 |\nOther noncurrent liabilities | | | 523 | | | | 820 |\nTotal liabilities | | | 8,736 | | | | 11,086 |\nShareholders' equity: | | | | | |\nPreferred stock\u2014$0.001 par value, 10,000,000 shares authorized, and 0 shares issued and outstanding, as of June 30, 2026 and December 31, 2025 | | | - | | | | - |\nCommon stock\u2014$0.001 par value, 200,000,000 shares authorized, 14,114,395 and 14,151,350 shares issued and outstanding, as of June 30, 2026 and December 31, 2025 | | | 14 | | | | 14 |\nAdditional paid-in capital | | | 89,966 | | | | 88,628 |\nRetained earnings | | | 21,632 | | | | 12,284 |\nTotal shareholders' equity | | | 111,612 | | | | 100,926 |\nTotal liabilities and shareholders' equity | | $ | 120,348 | | | $ | 112,012 |\n4\nRED VIOLET, INC.\nCONDENSED CONSOLIDATED STATEMENTS O F OPERATIONS\n(Amounts in thousands, except share data)\n(unaudited)\n| | | | | | | | | | | | | | | |\n| | Three Months Ended June 30, | | | Six Months Ended June 30, |\n| | 2026 | | | 2025 | | | 2026 | | | 2025 |\nRevenue | | $ | 26,718 | | | $ | 21,774 | | | $ | 52,548 | | | $ | 43,777 |\nCosts and expenses (1) : | | | | | | | | | | | |\nCost of revenue (exclusive of depreciation and amortization) | | | 3,818 | | | | 3,501 | | | | 7,637 | | | | 7,162 |\nSales and marketing expenses | | | 5,750 | | | | 5,622 | | | | 11,608 | | | | 11,029 |\nGeneral and administrative expenses | | | 8,268 | | | | 7,253 | | | | 16,167 | | | | 13,427 |\nDepreciation and amortization | | | 2,787 | | | | 2,647 | | | | 5,597 | | | | 5,197 |\nTotal costs and expenses | | | 20,623 | | | | 19,023 | | | | 41,009 | | | | 36,815 |\nIncome from operations | | | 6,095 | | | | 2,751 | | | | 11,539 | | | | 6,962 |\nInterest income | | | 394 | | | | 339 | | | | 738 | | | | 647 |\nIncome before income taxes | | | 6,489 | | | | 3,090 | | | | 12,277 | | | | 7,609 |\nIncome tax expense | | | 1,529 | | | | 404 | | | | 2,929 | | | | 1,483 |\nNet income | | $ | 4,960 | | | $ | 2,686 | | | $ | 9,348 | | | $ | 6,126 |\nEarnings per share: | | | | | | | | | | | |\nBasic | | $ | 0.35 | | | $ | 0.19 | | | $ | 0.66 | | | $ | 0.44 |\nDiluted | | $ | 0.34 | | | $ | 0.18 | | | $ | 0.65 | | | $ | 0.42 |\nWeighted average shares outstanding: | | | | | | | | | | | |\nBasic | | | 14,175,312 | | | | 14,018,629 | | | | 14,184,951 | | | | 14,008,385 |\nDiluted | | | 14,464,461 | | | | 14,553,282 | | | | 14,436,339 | | | | 14,528,789 |\n| | | | | | | | | | | |\n| | | | | | | | | | | |\n(1) Share-based compensation expense in each category: | | | | | | | | | | | |\nCost of revenue (exclusive of depreciation and amortization) | | $ | 14 | | | $ | - | | | $ | 29 | | | $ | - |\nSales and marketing expenses | | $ | 147 | | | $ | 193 | | | $ | 375 | | | $ | 388 |\nGeneral and administrative expenses | | | 2,075 | | | | 1,634 | | | | 3,882 | | | | 3,035 |\nTotal | | $ | 2,236 | | | $ | 1,827 | | | $ | 4,286 | | | $ | 3,423 |\n5\nRED VIOLET, INC.\nCONDENSED CONSOLIDATED S TATEMENTS OF CASH FLOWS\n(Amounts in thousands)\n(unaudited)\n| | | | | | | |\n| | Six Months Ended June 30, |\n| | 2026 | | | 2025 |\nCASH FLOWS FROM OPERATING ACTIVITIES: | | | | | |\nNet income | | $ | 9,348 | | | $ | 6,126 |\nAdjustments to reconcile net income to net cash provided by operating activities: | | | | | |\nDepreciation and amortization | | | 5,597 | | | | 5,197 |\nShare-based compensation expense | | | 4,286 | | | | 3,423 |\nWrite-off of long-lived assets | | | 1 | | | | 2 |\nProvision for bad debts | | | 367 | | | | 274 |\nNoncash lease expenses | | | 259 | | | | 257 |\nDeferred income tax expense | | | 1,967 | | | | 1,187 |\nChanges in assets and liabilities: | | | | | |\nAccounts receivable | | | (2,574 | ) | | | (2,024 | )\nPrepaid expenses and other current assets | | | (78 | ) | | | (510 | )\nOther noncurrent assets | | | 102 | | | | (162 | )\nAccounts payable | | | (488 | ) | | | (293 | )\nAccrued expenses and other current liabilities | | | (1,587 | ) | | | (863 | )\nDeferred revenue | | | 167 | | | | 94 |\nOperating lease liabilities | | | (145 | ) | | | (220 | )\nNet cash provided by operating activities | | | 17,222 | | | | 12,488 |\nCASH FLOWS FROM INVESTING ACTIVITIES: | | | | | |\nPurchase of property and equipment | | | (168 | ) | | | (252 | )\nCapitalized costs included in intangible assets | | | (6,803 | ) | | | (4,984 | )\nNet cash used in investing activities | | | (6,971 | ) | | | (5,236 | )\nCASH FLOWS FROM FINANCING ACTIVITIES: | | | | | |\nTaxes paid related to net share settlement of vesting of restricted stock units | | | (714 | ) | | | (727 | )\nRepurchases of common stock | | | (3,122 | ) | | | - |\nDividend payable | | | - | | | | (4,181 | )\nNet cash used in financing activities | | | (3,836 | ) | | | (4,908 | )\nNet increase in cash and cash equivalents | | $ | 6,415 | | | $ | 2,344 |\nCash and cash equivalents at beginning of period | | | 43,557 | | | | 36,504 |\nCash and cash equivalents at end of period | | $ | 49,972 | | | $ | 38,848 |\nSUPPLEMENTAL DISCLOSURE INFORMATION: | | | | | |\nCash paid for interest | | $ | - | | | $ | - |\nCash paid for income taxes | | $ | 531 | | | $ | 681 |\nShare-based compensation capitalized in intangible assets | | $ | 888 | | | $ | 752 |\nRetirement of treasury stock | | $ | 3,836 | | | $ | 727 |\nRight-of-use assets obtained in exchange of operating lease liabilities | | $ | - | | | $ | 1,153 |\n6\nUse and Reconciliation of Non-GAAP Financial Measures\nManagement evaluates the financial performance of our business on a variety of key indicators, including non-GAAP metrics of adjusted EBITDA, adjusted EBITDA margin, adjusted net income, adjusted earnings per share, adjusted gross profit, adjusted gross margin, and FCF. Adjusted EBITDA is a financial measure equal to net income, the most directly comparable financial measure based on GAAP, excluding interest income, income tax expense, depreciation and amortization, share-based compensation expense, acquisition-related costs, litigation costs, and write-off of long-lived assets. We define adjusted EBITDA margin as adjusted EBITDA as a percentage of revenue. Adjusted net income is a non-GAAP financial measure equal to net income, the most directly comparable financial measure based on US GAAP, adjusted to exclude share-based compensation expense, amortization of share-based compensation capitalized in intangible assets, acquisition-related costs, litigation costs, and write-off of long-lived assets, and to include the tax effect of adjustments. We define adjusted earnings per share as adjusted net income divided by the weighted average shares outstanding. We define adjusted gross profit as gross profit plus depreciation and amortization of certain intangible assets, and adjusted gross margin as adjusted gross profit as a percentage of revenue. We define FCF as net cash provided by operating activities reduced by purchase of property and equipment, and capitalized costs included in intangible assets.\nThe following is a reconciliation of net income, the most directly comparable US GAAP financial measure, to adjusted EBITDA:\n| | | | | | | | | | | | | | | |\n| | Three Months Ended June 30, | | | Six Months Ended June 30, |\n(Dollars in thousands) | | 2026 | | | 2025 | | | 2026 | | | 2025 |\nNet income | | $ | 4,960 | | | $ | 2,686 | | | $ | 9,348 | | | $ | 6,126 |\nInterest income | | | (394 | ) | | | (339 | ) | | | (738 | ) | | | (647 | )\nIncome tax expense | | | 1,529 | | | | 404 | | | | 2,929 | | | | 1,483 |\nDepreciation and amortization | | | 2,787 | | | | 2,647 | | | | 5,597 | | | | 5,197 |\nShare-based compensation expense | | | 2,236 | | | | 1,827 | | | | 4,286 | | | | 3,423 |\nAcquisition-related costs | | | 49 | | | | 370 | | | | 308 | | | | 370 |\nLitigation costs | | | 81 | | | | 4 | | | | 185 | | | | 13 |\nWrite-off of long-lived assets | | | - | | | | 1 | | | | 1 | | | | 3 |\nAdjusted EBITDA | | $ | 11,248 | | | $ | 7,600 | | | $ | 21,916 | | | $ | 15,968 |\nRevenue | | $ | 26,718 | | | $ | 21,774 | | | $ | 52,548 | | | $ | 43,777 |\n| | | | | | | | | | | |\nNet income margin | | | 19 | % | | | 12 | % | | | 18 | % | | | 14 | %\nAdjusted EBITDA margin | | | 42 | % | | | 35 | % | | | 42 | % | | | 36 | %\nThe following is a reconciliation of net income, the most directly comparable US GAAP financial measure, to adjusted net income:\n| | | | | | | | | | | | | | | |\n| | Three Months Ended June 30, | | | Six Months Ended June 30, |\n(Dollars in thousands, except share data) | | 2026 | | | 2025 | | | 2026 | | | 2025 |\nNet income | | $ | 4,960 | | | $ | 2,686 | | | $ | 9,348 | | | $ | 6,126 |\nShare-based compensation expense | | | 2,236 | | | | 1,827 | | | | 4,286 | | | | 3,423 |\nAmortization of share-based compensation capitalized in intangible assets | | | 406 | | | | 413 | | | | 820 | | | | 822 |\nAcquisition-related costs | | | 49 | | | | 370 | | | | 308 | | | | 370 |\nLitigation costs | | | 81 | | | | 4 | | | | 185 | | | | 13 |\nWrite-off of long-lived assets | | | - | | | | 1 | | | | 1 | | | | 3 |\nTax effect of adjustments (1) | | | (562 | ) | | | (759 | ) | | | (1,183 | ) | | | (1,106 | )\nAdjusted net income | | $ | 7,170 | | | $ | 4,542 | | | $ | 13,765 | | | $ | 9,651 |\nEarnings per share: | | | | | | | | | | | |\nBasic | | $ | 0.35 | | | $ | 0.19 | | | $ | 0.66 | | | $ | 0.44 |\nDiluted | | $ | 0.34 | | | $ | 0.18 | | | $ | 0.65 | | | $ | 0.42 |\nAdjusted earnings per share: | | | | | | | | | | | |\nBasic | | $ | 0.51 | | | $ | 0.32 | | | $ | 0.97 | | | $ | 0.69 |\nDiluted | | $ | 0.50 | | | $ | 0.31 | | | $ | 0.95 | | | $ | 0.66 |\nWeighted average shares outstanding: | | | | | | | | | | | |\nBasic | | | 14,175,312 | | | | 14,018,629 | | | | 14,184,951 | | | | 14,008,385 |\nDiluted | | | 14,464,461 | | | | 14,553,282 | | | | 14,436,339 | | | | 14,528,789 |\n7\n(1)\nThe tax effect of adjustments is calculated using the expected combined federal and state statutory tax rate, which was approximately 26.00% for the three and six months ended June 30, 2026 and 2025. The resulting tax effect may differ from applying such rate to total adjustments due to the tax treatment of certain items. Beginning with our Annual Report on Form 10-K for the year ended December 31, 2025, we updated the methodology for determining the income tax effects of adjustments in calculating non-GAAP adjusted net income. Prior-period amounts have been revised to conform to the current methodology and presentation. These revisions did not affect our previously reported GAAP financial statements.\nThe following is a reconciliation of gross profit, the most directly comparable US GAAP financial measure, to adjusted gross profit:\n| | | | | | | | | | | | | | | |\n| | Three Months Ended June 30, | | | Six Months Ended June 30, |\n(Dollars in thousands) | | 2026 | | | 2025 | | | 2026 | | | 2025 |\nRevenue | | $ | 26,718 | | | $ | 21,774 | | | $ | 52,548 | | | $ | 43,777 |\nCost of revenue (exclusive of depreciation and amortization) | | | (3,818 | ) | | | (3,501 | ) | | | (7,637 | ) | | | (7,162 | )\nDepreciation and amortization related to cost of revenue | | | (2,716 | ) | | | (2,595 | ) | | | (5,462 | ) | | | (5,095 | )\nGross profit | | | 20,184 | | | | 15,678 | | | | 39,449 | | | | 31,520 |\nDepreciation and amortization of certain intangible assets (1) | | | 2,669 | | | | 2,560 | | | | 5,378 | | | | 5,012 |\nAdjusted gross profit | | $ | 22,853 | | | $ | 18,238 | | | $ | 44,827 | | | $ | 36,532 |\n| | | | | | | | | | | |\nGross margin | | | 76 | % | | | 72 | % | | | 75 | % | | | 72 | %\nAdjusted gross margin | | | 86 | % | | | 84 | % | | | 85 | % | | | 83 | %\n(1)\nDepreciation and amortization of certain intangible assets primarily consists of the amortization of capitalized internal-use software development costs, which are included within intangible assets and amortized over their estimated useful lives.\nThe following is a reconciliation of net cash provided by operating activities, the most directly comparable US GAAP financial measure, to FCF:\n| | | | | | | | | | | | | | | |\n| | Three Months Ended June 30, | | | Six Months Ended June 30, |\n(Dollars in thousands) | | 2026 | | | 2025 | | | 2026 | | | 2025 |\nNet cash provided by operating activities | | $ | 10,637 | | | $ | 7,487 | | | $ | 17,222 | | | $ | 12,488 |\nLess: | | | | | | | | | | | |\nPurchase of property and equipment | | | (105 | ) | | | (202 | ) | | | (168 | ) | | | (252 | )\nCapitalized costs included in intangible assets | | | (3,360 | ) | | | (2,515 | ) | | | (6,803 | ) | | | (4,984 | )\nFree cash flow | | $ | 7,172 | | | $ | 4,770 | | | $ | 10,251 | | | $ | 7,252 |\nIn order to assist readers of our condensed consolidated financial statements in understanding the operating results that management uses to evaluate the business and for financial planning purposes, we present non-GAAP measures of adjusted EBITDA, adjusted EBITDA margin, adjusted net income, adjusted earnings per share, adjusted gross profit, adjusted gross margin, and FCF as supplemental measures of our operating performance. We believe they provide useful information to our investors as they eliminate the impact of certain items that we do not consider indicative of our cash operations and ongoing operating performance. In addition, we use them as an integral part of our internal reporting to measure the performance and operating strength of our business.\n8\nWe believe adjusted EBITDA, adjusted EBITDA margin, adjusted net income, adjusted earnings per share, adjusted gross profit, adjusted gross margin, and FCF are relevant and provide useful information frequently used by securities analysts, investors and other interested parties in their evaluation of the operating performance of companies similar to ours and are indicators of the operational strength of our business. We believe adjusted EBITDA eliminates the uneven effect of considerable amounts of non-cash depreciation and amortization, share-based compensation expense and the impact of other items not indicative of our ongoing operating performance. Adjusted EBITDA margin is calculated as adjusted EBITDA as a percentage of revenue. We believe adjusted net income provides additional means of evaluating period-over-period operating performance by eliminating certain non-cash expenses and other items that might otherwise make comparisons of our ongoing business with prior periods more difficult and obscure trends in ongoing operations. Adjusted net income is a non-GAAP financial measure equal to net income, adjusted to exclude share-based compensation expense, amortization of share-based compensation capitalized in intangible assets, and other items not indicative of our ongoing operating performance, and to include the tax effect of adjustments. We define adjusted earnings per share as adjusted net income divided by the weighted average shares outstanding. Our adjusted gross profit is a measure used by management in evaluating the business\u2019s current operating performance by excluding the impact of prior historical costs of assets that are expensed systematically and allocated over the estimated useful lives of the assets, which may not be indicative of the current operating activity. We define adjusted gross profit as gross profit plus depreciation and amortization of certain intangible assets. We believe adjusted gross profit provides useful information to our investors by eliminating the impact of certain non-cash depreciation and amortization, and primarily the amortization of software developed for internal use, providing a baseline of our core operating results that allow for analyzing trends in our underlying business consistently over multiple periods. Adjusted gross margin is calculated as adjusted gross profit as a percentage of revenue. We believe FCF is an important liquidity measure of the cash that is available, after capital expenditures, for operational expenses and investment in our business. FCF is a measure used by management to understand and evaluate the business\u2019s operating performance and trends over time. FCF is calculated by using net cash provided by operating activities, less purchase of property and equipment, and capitalized costs included in intangible assets.\nAdjusted EBITDA, adjusted EBITDA margin, adjusted net income, adjusted earnings per share, adjusted gross profit, adjusted gross margin, and FCF are not intended to be performance measures that should be regarded as an alternative to, or more meaningful than, financial measures presented in accordance with US GAAP. In addition, FCF is not intended to represent our residual cash flow available for discretionary expenses and is not necessarily a measure of our ability to fund our cash needs. The way we measure adjusted EBITDA, adjusted EBITDA margin, adjusted net income, adjusted earnings per share, adjusted gross profit, adjusted gross margin, and FCF may not be comparable to similarly titled measures presented by other companies, and may not be identical to corresponding measures used in our various agreements.\nSUPPLEMENTAL METRICS\nThe following metrics are intended as a supplement to the financial statements found in this release and other information furnished or filed with the SEC. These supplemental metrics are not necessarily derived from any underlying financial statement amounts. We believe these supplemental metrics help investors understand trends within our business and evaluate the performance of such trends quickly and effectively. In the event of discrepancies between amounts in these tables and the Company's historical disclosures or financial statements, readers should rely on the Company's filings with the SEC and financial statements in the Company's most recent earnings release.\nWe intend to periodically review and refine the definition, methodology and appropriateness of each of these supplemental metrics. As a result, metrics are subject to removal and/or changes, and such changes could be material.\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n| | (Unaudited) |\n(Dollars in thousands) | | Q3'24 | | | Q4'24 | | | Q1'25 | | | Q2'25 | | | Q3'25 | | | Q4'25 | | | Q1'26 | | | Q2'26 |\nCustomer metrics | | | | | | | | | | | | | | | | | | | | | | | |\nIDI - billable customers (1) | | | 8,743 | | | | 8,926 | | | | 9,241 | | | | 9,549 | | | | 9,853 | | | | 10,022 | | | | 10,422 | | | | 10,869 |\nFOREWARN - users (2) | | | 284,967 | | | | 303,418 | | | | 325,336 | | | | 346,671 | | | | 372,209 | | | | 390,018 | | | | 417,680 | | | | 443,173 |\nRevenue metrics | | | | | | | | | | | | | | | | | | | | | | | |\nContractual revenue % (3) | | | 77 | % | | | 77 | % | | | 74 | % | | | 77 | % | | | 75 | % | | | 77 | % | | | 75 | % | | | 77 | %\nGross revenue retention % (4) | | | 94 | % | | | 96 | % | | | 96 | % | | | 97 | % | | | 96 | % | | | 95 | % | | | 95 | % | | | 95 | %\nOther metrics | | | | | | | | | | | | | | | | | | | | | | | |\nEmployees - sales and marketing | | | 93 | | | | 95 | | | | 90 | | | | 92 | | | | 105 | | | | 99 | | | | 104 | | | | 104 |\nEmployees - support | | | 11 | | | | 11 | | | | 11 | | | | 11 | | | | 11 | | | | 12 | | | | 13 | | | | 13 |\nEmployees - infrastructure | | | 29 | | | | 28 | | | | 29 | | | | 29 | | | | 32 | | | | 37 | | | | 36 | | | | 35 |\nEmployees - engineering | | | 58 | | | | 57 | | | | 62 | | | | 63 | | | | 66 | | | | 73 | | | | 77 | | | | 79 |\nEmployees - administration | | | 26 | | | | 25 | | | | 24 | | | | 28 | | | | 28 | | | | 29 | | | | 30 | | | | 30 |\n9\n(1) We define a billable customer of IDI as a single entity that generated revenue in the last three months of the period. Billable customers are typically corporate organizations. In most cases, corporate organizations will have multiple users and/or departments purchasing our solutions; however, we count the entire organization as a discrete customer.\n(2) We define a user of FOREWARN as a unique person that has a subscription to use the FOREWARN service as of the last day of the period. A unique person can only have one user account.\n(3) Contractual revenue % represents revenue generated from customers pursuant to pricing contracts containing a monthly fee and any additional overage divided by total revenue. Pricing contracts are generally annual contracts or longer, with auto renewal.\n(4) Gross revenue retention is defined as the revenue retained from existing customers, net of reinstated revenue, and excluding expansion revenue. Revenue is measured once a customer has generated revenue for six consecutive months. Revenue is considered lost when all revenue from a customer ceases for three consecutive months; revenue generated by a customer after the three-month loss period is defined as reinstated revenue. Gross revenue retention percentage is calculated on a trailing twelve-month basis. The numerator of which is revenue lost during the period due to attrition, net of reinstated revenue, and the denominator of which is total revenue based on an average of total revenue at the beginning of each month during the period, with the quotient subtracted from one. Our gross revenue retention calculation excludes revenue from idiVERIFIED, which is purely transactional and currently represents less than 3% of total revenue.\n10\n\nExhibit 99.2\nRed Violet, Inc. (NASDAQ: RDVT)\nSecond Quarter 2026 Earnings Results Conference Call\nCompany Participants:\nCamilo Ramirez, Senior Vice President, Finance and Investor Relations\nDerek Dubner, Chairman and Chief Executive Officer\nDan MacLachlan, Chief Financial Officer\nOperator:\nGood day ladies and gentlemen, andt welcome to red violet\u2019s second quarter 2026 earnings conference call. At this time, all participants are in a listen only mode. Later we will conduct a question and answer session and instructions will follow at that time.\nAs a reminder this call is being recorded.\nI would now like to introduce your host for today\u2019s conference Camilo Ramirez, Senior Vice President, Finance and Investor Relations. Please go ahead.\nCamilo Ramirez:\nGood afternoon and welcome. Thank you for joining us today to discuss our second quarter 2026 financial results.\nWith me today is Derek Dubner, our Chairman and Chief Executive Officer, and Dan MacLachlan, our Chief Financial Officer. Our call today will begin with comments from Derek and Dan, followed by a question and answer session.\nI would like to remind you that this call is being webcast live and recorded. A replay of the event will be available following the call on our website. To access the webcast, please visit our Investors page on our website www.redviolet.com.\nBefore we begin, I would like to advise listeners that certain information discussed by management during this conference call are forward-looking statements covered under the Safe Harbor Provisions of the Private Securities Litigation Reform Act of 1995. Actual results could\n1\ndiffer materially from those stated or implied by our forward-looking statements due to risks and uncertainties associated with the company\u2019s business. The company undertakes no obligation to update the information provided on this call. For a discussion of risks and uncertainties associated with red violet\u2019s business, I encourage you to review the company\u2019s filings with the Securities and Exchange Commission, including the most recent Annual Report on Form 10-K and the subsequent 10-Qs.\nDuring the call, we may present certain non-GAAP financial information relating to adjusted gross profit, adjusted gross margin, adjusted EBITDA, adjusted EBITDA margin, adjusted net income, adjusted earnings per share, and free cash flow. Reconciliations of these non-GAAP financial measures to their most directly comparable US GAAP financial measure are provided in the earnings press release issued earlier today. In addition, certain supplemental metrics that are not necessarily derived from any underlying financial statement amounts may be discussed and these metrics and their definitions can also be found in the earnings press release issued earlier today.\nWith that, I am pleased to introduce red violet\u2019s Chairman and Chief Executive Officer, Derek Dubner.\nDerek Dubner\nGood afternoon, everyone, and thank you for joining us.\nWe are pleased to report another exceptional quarter. The identity intelligence market has never been more active, and our results this quarter reflect that reality in full. Q2 was our strongest quarter across every financial metric. Revenue, gross margins, EBITDA, net income, and cash flow from operations all reached new highs simultaneously. Layer on top of that the highest single-quarter customer additions in our history and the most significant expansion of FOREWARN since its founding, and Q2 is a monumental quarter of strong double-digit growth with margins and profitability that continue to set new records. Since our initial listing in 2018, red violet has now delivered 31 quarters of double-digit revenue growth, including 22 quarters of 20% or greater.\nSecond quarter revenue was a record $26.7 million, up 23% over prior year. Our adjusted gross margin was a record 86%. Adjusted EBITDA increased 48% to $11.2 million, producing a 42% margin, both new highs. Adjusted net income increased 58% to $7.2 million, resulting in\n2\nadjusted earnings of $0.50 per diluted share, both records. And cash flow from operations increased 42% to a record high of $10.6 million.\nLet me walk through what is driving this performance.\nEvery industry we serve is navigating a world that has become fundamentally harder to operate in without identity intelligence at the center of it. The interactions that matter most \u2014 verifying an application, onboarding a customer, processing a claim, executing a transaction, engaging in in-person interactions, investigating a crime \u2014 now occur in an environment that has been fundamentally transformed. Fraud and synthetic identity have exploded, fueled by AI tools that have put sophisticated impersonation capabilities within reach of virtually anyone. The in-person channel where human judgment provided a layer of verification has been largely displaced by digital interactions that move instantly and at massive scale. Regulatory and legal exposure for identity failures has increased materially, and reputational risk has never been more immediate or more consequential in a world where a single breach makes headlines. And the speed and volume of digital transactions has compressed the window to catch a bad actor to near zero. Organizations are not adding identity intelligence to their workflows as a nice-to-have. They are building it in because the cost of getting identity wrong, financially, legally, and reputationally, has never been higher.\nThat dynamic is what is driving our growth, and it is not slowing. If anything, AI is accelerating it. As AI-powered interactions become more prevalent, the need to know with certainty who is on the other side of that interaction becomes more urgent, not less. Our platform sits precisely at that intersection, and we believe we are architected for it in ways our competition simply is not.\nOur proprietary entity resolution engine, IRON\u2122, constructs an identity graph that is living and breathing, continuously capturing, normalizing, validating, resolving and assimilating data. AI is not something we layered on after the fact; it is embedded in the foundation of how the platform operates. The result is a widening structural advantage. Legacy competitors are retrofitting AI onto infrastructure that was never designed for it. We are accelerating on infrastructure that was purpose-built for exactly this moment. We believe that gap widens every quarter, and Q2's results reflect the market recognizing that.\nI want to spend a moment on the 447 new IDI customers we added in Q2, because I think the number deserves more than a passing reference.\n3\n447 new customers in a single quarter is the highest in any quarter in red violet's history. It surpasses the 400 we added in Q1, which was itself one of the highest quarterly additions in our history. Back-to-back quarters of new customer additions at this level is not a coincidence. It is a very meaningful indicator.\nWhat it indicates is accelerating recognition. Our platform is increasingly being identified as a must-have in our customers' workflows, not a nice-to-have, not one of several options under evaluation, but a foundational capability that organizations are building their operating processes around. When we talk to customers, what we hear consistently is that the depth and accuracy of our identity graph, and the speed and scalability of the platform that powers it, is simply not replicable elsewhere. And the market is reaching that conclusion at an accelerating rate.\nWe ended Q2 with 10,869 total IDI customers, a customer base built across financial services, insurance, law enforcement, government, healthcare, real estate, collections, background screening, investigative services, and more. Each customer represents an organization that has made an active decision that IDI belongs in their workflow.\nThe strength of Q2 was broad-based. We have spoken in prior quarters about the K-shaped economic environment and how it creates tailwinds for us at both ends of the spectrum, in that elevated transaction activity at the higher end drives demand from financial services, insurance, and background screening support, while financial stress at the other end drives demand from collections, repossession, investigative, and legal. That dynamic remains fully intact. But what we are increasingly convinced of is that this is not simply a cyclical condition we happen to be benefiting from. It reflects a structural shift in how the economy has stratified. We do not see it changing anytime soon, and we believe it gives our demand profile a durability and breadth that few businesses can claim.\nBeyond the macro environment, the vertical-level results in Q2 were exceptional. Four of our five verticals reached their highest quarterly revenue levels in our company's history. That is not a function of one strong segment carrying the rest. It is a reflection of broad, simultaneous demand across the business.\nI want to turn now to FOREWARN, because what is happening there is significant as well.\nFOREWARN is the leading proactive safety solution in the marketplace for identity verification prior to face-to-face engagement. That is not a marketing characterization. It is the operational\n4\nreality for hundreds of thousands of real estate professionals across the country who rely on FOREWARN every day before meeting a stranger for the first time.\nIn Q2, we added over 25,000 new users, ending the quarter with over 443,000 users on FOREWARN. 660 REALTOR\u00ae Associations are now contracted nationwide. To frame that, there are approximately 1,300 REALTOR\u00ae Associations in the country. We are contracted with more than half of them. When more than half of all REALTOR\u00ae Associations in the country have made FOREWARN available to their members, the absence of that protection is no longer a neutral position. It is a liability exposure to their members, and to themselves.\nFOREWARN has done more than merely establish itself in real estate. It has become the standard bearer for proactive, data-driven identity intelligence and safety before face-to-face engagement. FOREWARN is no longer just a product, it is a network. And like the most valuable networks, it grows more powerful with every new participant. Associations adopt FOREWARN, establish a new professional norm within their membership, and that norm spreads to peer associations, to neighboring markets, and then to adjacent professions. Each new user makes the network more embedded, more referenced, and harder to displace. That is the definition of a moat and FOREWARN has built one.\nThat network is now expanding beyond real estate in the most significant way since FOREWARN's founding.\nLast month, we announced the expansion of FOREWARN into home healthcare. FOREWARN for Home Healthcare equips home healthcare providers and agencies with pre-visit household insights, giving caregivers real-time safety intelligence before they arrive at a patient's residence, and giving organizations a documented, proactive approach to workforce safety.\nThe parallel to real estate is direct and compelling. Home healthcare workers deliver critical care in environments that are unknown, unpredictable, and uncontrolled, often alone, without the visibility and safeguards that their colleagues in hospitals or other care facilities take for granted. Workplace violence, harassment, and unfamiliar household conditions are well-documented occupational hazards in the industry, and many incidents go unreported, leaving agencies with limited insight into the true scope of risk their workforce faces daily. FOREWARN was purpose-built to close that knowledge gap, and the same solution that became the standard in real estate is now available to an industry facing the identical challenge.\n5\nThe addressable market is substantial. There are an estimated 4 million home health aides and more than 12,000 Medicare-certified home health agencies in the United States. Whether an individual caregiver needs pre-visit insights via a mobile app on the way to a visit, or an agency needs a deeply integrated API solution connecting directly into its scheduling or workforce management system, FOREWARN delivers. The benefits extend beyond a single visit: building caregiver confidence, strengthening retention, equipping staff with pre-visit situational awareness, and supporting workplace violence prevention efforts at the organizational level.\nWe enter home healthcare with a proven platform, THE trusted brand, and an established playbook for scaling through professional and enterprise relationships. The real estate experience taught us how to build adoption, how to shift professional norms, and how to construct a community around a shared safety imperative. We are applying those lessons with intention here. The opportunity is significant, and we are pursuing it with the same disciplined focus that built FOREWARN into what it is today.\nAs we recently announced, red violet completed a public offering, raising approximately $109 million in net proceeds from both new and existing investors, which we intend to use for working capital, general corporate purposes, and in connection with potential strategic acquisitions. I want to spend a moment on what that means and why now.\nSince our spin-off in 2018, we have been intentionally conservative in how we built this business. Building a cash-generative, self-sustaining business was always the goal, and while we did raise modest capital twice along the way \u2014 $7.5 million in 2019 and $21 million in 2021 \u2014 those were targeted, purposeful raises that accelerated specific initiatives and were quickly absorbed into a self-funding model. From that point forward, our own cash flow generation funded the business, investing in the platform, the data, the team, and the go-to-market capabilities that have produced the financial results we reported today. The conservative path we took was a deliberate choice, and we are proud of it. It is not the path every company takes, and the results speak for themselves.\nBut the opportunity in front of us today is of a different magnitude. We have spent years building the leading technology platform for identity intelligence \u2014 a proprietary, layered, AI-embedded architecture built on a foundation that competitors cannot replicate quickly or cheaply or even at all. And that foundation is what makes our opportunity already in motion.\n6\nLet me be specific about what that means.\nWe have a multi-year, well-defined product roadmap significantly underway. Our organic opportunity is enormous. AI has compressed our development cycles materially. What once required multiple engineering resources and extended timelines can now be accomplished faster and with greater precision. That acceleration does not just mean we build existing roadmap items faster. It expands what is on the roadmap itself. Vertical application layers purpose-built for specific industries. Natural language interfaces that give customers new ways to access our intelligence beyond traditional UI searches or API calls. Products that would not have been feasible to build at our scale two years ago are now within reach.\nAt the same time, we continue to invest in the organic expansion of our data and platform capabilities. Our entity resolution engine is not static. It continuously captures, normalizes, validates, resolves, and assimilates data into the graph, and generates proprietary data and signals from our own platform activity. Each new data source we bring in to fuel the engine, and each new linkage we establish, opens additional verticals to serve and new use cases within verticals we already serve. This is an organic, self-reinforcing growth engine that compounds over time.\nWe are also observing inorganic opportunities in the way of strategic acquisitions, and we have defined a clear framework for how we will evaluate them. We are looking for targets that meet one or more of three criteria. First, acquiring unique data assets that expand our longitudinal identity graph and drive new use cases. Second, acquiring enabling technology that accelerates product development or brings differentiated capabilities where a build versus buy analysis favors acquisition. Third, expanding our vertical market presence by adding industry expertise, customer relationships, and accelerating penetration into adjacent verticals where we have targeted or are beginning to establish a foothold. We have significant runway remaining in the United States, competing against much larger but far less differentiated incumbents across a TAM we have just begun to penetrate, and that is where our primary focus lies. That said, where a target meeting one or more of these criteria also brings an established international presence, that is a meaningful added dimension we will weigh in our evaluation.\nWhat I want to be equally clear about is our discipline. We evaluate acquisitions first on strategic fit and synergies, does it advance the roadmap, does it strengthen the platform, does it serve a customer base we want to serve? Valuation and accretion follow from that. We have a high bar. We have walked away from potential transactions in the past, and we will continue to do so if the\n7\nfit is not right. The capital we have raised gives us the capacity to act when the right opportunity presents itself, not the obligation to act for its own sake.\nAgainst all of that, the AI opportunity we have constructed is the force multiplier. We see five distinct dimensions. First, risk signal intelligence: the continued use of AI to analyze our identity graph and massive transaction volumes to surface risk signals that only our foundational data can generate. Second, intelligent data aggregation: AI-driven ingestion of publicly available unstructured data, continuously identifying, extracting, and assimilating new signals into the identity graph in real time. Third, as discussed, new customer interaction layers: moving beyond static interfaces and API calls to vertical application layers and natural language interfaces, giving customers new modalities to access our intelligence. Fourth, enterprise workflow automation: AI-driven automation across internal operations, including compliance, new customer onboarding, and customer support, increasing productivity enterprise-wide without proportional headcount growth. The goal: operating leverage expands as AI replaces manual processes across the enterprise. Fifth, AI-augmented development: AI-augmented coding that compresses our development cycles, enabling faster product iteration, broader roadmap execution, and higher engineering output without linear team expansion. More features, faster. The same proprietary foundation, expanded into new products and verticals at a pace competitors are unlikely to match.\nThe capital we have raised positions us to pursue these opportunities with the urgency and scale they deserve, while maintaining the financial discipline that has defined this company since its founding.\nWe remain disciplined in how we deploy capital. We have the strongest set of strategic growth vectors in the Company's history. And we have never been more confident in the opportunities ahead.\nThank you to our team, our customers, our partners, and our current investors, and a welcome to our new investors.\nWith that, I will turn it over to Dan.\nDan MacLachlan\nThanks, Derek, and good afternoon, everyone.\n8\nDerek walked you through the headline results, so I want to focus on what connects them. This was another quarter where growth and profitability moved together. Revenue reached a new high, and our profitability and cash flow grew even faster, which is the operating leverage this model was built to produce.\nIt is also a continuation of what we laid out last quarter. When we crossed the $100 million run rate, we delivered the margins we committed to years earlier. This quarter we pushed further, with adjusted gross margin and adjusted EBITDA margin both reaching new highs, and we did it while continuing to invest across the platform. Delivering strong margins while investing for growth is exactly the balance we intend to strike as we put our expanded capital base to work. Our balance sheet is now stronger than at any point in our history.\nWith that, let me take you through the quarter. For clarity, all the comparisons I will discuss today will be against the second quarter of 2025, unless noted otherwise.\nTotal revenue was a record $26.7 million, up 23% over the prior year. We generated $22.9 million in adjusted gross profit, the highest in our history, delivering record adjusted gross margin of 86%, up 2-percentage points. Adjusted EBITDA came in at a record $11.2 million, up 48% over the prior year. Adjusted EBITDA margin was up 7-percentage points to a record 42%. Adjusted net income increased 58% to $7.2 million, resulting in adjusted earnings of 50 cents per diluted share, both new highs.\nWhen we think about our margin profile, we think about it on an annualized basis. As most of those who have followed our story know, our adjusted EBITDA margin is seasonally strongest in the first three quarters of the year and moves down in the fourth, as a result of the accrual of year-end incentive compensation. Consistent with the commentary we provided last quarter, we continue to expect full-year adjusted EBITDA margin to be in the high-thirties.\nTurning to the details of our P&L, as mentioned, revenue for the second quarter was $26.7 million, with four of our five revenue verticals hitting all-time highs.\nWithin IDI, we added a record 447 billable customers during the quarter, ending with 10,869 customers.\nFinancial and Corporate Risk delivered another quarter of strong, well-diversified growth. Background Screening was a clear standout, growing at an outsized pace as we continue to\n9\nenhance our offerings and market reach. Financial Services grew solidly on expanded usage across our existing customer base and Insurance, where we have only recently dedicated sales resources, posted healthy gains on a growing pipeline.\nInvestigative was our fastest-growing vertical this quarter on a percentage basis, with all four industries, Law Enforcement, Private Investigators, Bail Bonds, and Process Servers, all posting strong double-digit growth. Law Enforcement, in particular, continued its run of sequential revenue growth in every quarter since the fourth quarter of 2021.\nCollections had another strong quarter, with growth surpassing 20%, driven by underlying, recurring demand. This reinforces the sustained recovery we have described for several quarters. With consumer delinquencies remaining high, more accounts are entering collections, and our existing customers are relying on our solutions at higher volumes to locate and recover them. We see a constructive backdrop as this cycle continues to unfold.\nEmerging Markets delivered strong growth this quarter, led by Retail, Repossession, and Legal, with additional contribution from Marketing and Education. Strength across these many industries speaks to the versatility of our platform, and we see meaningful opportunity ahead across this vertical.\nFinally, IDI's Real Estate vertical, which does not include FOREWARN, declined modestly. While we have seen some early signs of encouraging activity, we remain tempered in our expectations for any near-term recovery as the industry continues to face headwinds from limited inventory, elevated interest rates, and stubbornly high home prices.\nAs to FOREWARN, we continue to prove that we are the go-to proactive safety solution for real estate professionals, delivering another quarter of strong double-digit revenue growth, adding 25,493 users to FOREWARN during the quarter, ending at 443,173 users. We now have 660 REALTOR\u00ae Associations contracted to use FOREWARN, and we are proud to say that we maintain a 100% renewal rate among our association customers.\nOverall, contractual revenue accounted for 77% of total revenue in the quarter, consistent with prior year. Gross revenue retention remained strong at 95%, down 2-percentage points.\n10\nMoving back to the P&L, our cost of revenue (exclusive of depreciation and amortization) increased $0.3 million, or 9%, to $3.8 million. Adjusted gross profit increased 25% to a record $22.9 million, resulting in a record adjusted gross margin of 86%, up 2-percentage points.\nOur sales and marketing expenses increased $0.1 million, or 2%, to $5.8 million for the quarter, driven primarily by marketing and other selling expenses.\nGeneral and administrative expenses increased $1.0 million, or 14%, to $8.3 million, driven primarily by higher personnel costs.\nDepreciation and amortization increased $0.1 million, or 5%, to $2.8 million for the quarter.\nNet income increased $2.3 million, or 85%, to $5.0 million for the quarter.\nAdjusted net income increased $2.6 million, or 58%, to $7.2 million, the highest to date, resulting in record adjusted earnings of 50 cents per diluted share.\nMoving on to the balance sheet. Cash and cash equivalents were $50.0 million at June 30, 2026, compared to $43.6 million at December 31, 2025. Current assets totaled $65.2 million, compared to $56.5 million at year-end, while current liabilities were $6.0 million, down from $7.9 million.\nWe generated $10.6 million in cash from operating activities in the second quarter, compared to $7.5 million in the same period last year.\nFree cash flow for the quarter was $7.2 million, a 50% increase from $4.8 million a year ago.\nYear to date through June 30, 2026, we purchased 74,500 shares of Company stock at an average price of $41.87 per share under our stock repurchase program. As of June 30, 2026, we had $15.5 million remaining under the program.\nIn closing, this was a standout quarter across the board. Revenue, profitability, and cash flow each reached new highs, we delivered strong margins as we scaled, and we added a record number of new customers to IDI, which reflects both the strength of demand and how well our platform is meeting it. What stands out most, though, is the position the quarter leaves us in. A strong balance sheet, reinforced by the capital from our recently completed offering, gives us more flexibility than at any point in our history to invest behind the strongest pipeline of strategic\n11\ninitiatives we have ever had. We intend to put that capital to work in the same way we run the rest of the business, with discipline and an eye toward long-term returns. We are confident in what lies ahead, and we look forward to sharing our progress in the quarters to come.\nWith that, our operator will now open the line for Q&A.\nQUESTIONS AND ANSWERS\nOperator (Operator Instructions)\nAnd I show our first question comes from the line of Josh Nichols from B. Riley.\nJosh Nichols\nCongrats again on the record results.\nI wanted to dig in a little bit to the IDI customer adds.\nI mean, that's a significant acceleration from what already was very strong (inaudible) some of the stuff that you're winning, is it more greenfield (inaudible) stuff you're taking directly from (inaudible) any insights you have on where you (inaudible) customers or any update on the federal public (inaudible) that typically has some longer sales cycles would be helpful.\nDerek Dubner\nThanks, Josh. This is Derek. Unfortunately, your line broke up a few times.\nSo I'm going to do my best -- we'll do our best at addressing the questions which I think we gleaned from what we heard.\nFirst, yes, we're very excited. We added 447 customers to IDI.\nAnd you had a question there regarding greenfield versus those of the competition. That's what's always excited us about this business being -- this team has been doing this for the better part of 2.5 decades.\nWe've been in identity verification and due diligence. And as we've told you and we've probably told many others, is that we see our solutions applicable to every industry because who would enter into a transaction without understanding who's on the other side of that transaction.\nSo we're not only competing for the industry, the customers within the industries and verticals that we serve. But over these last couple of decades, with the Internet and with all of the various use cases on the Internet, mobile, e-commerce and social and the online transactions and really with everything we all do every single day with these online transactions, it creates more demand to understand identity intelligence and to clear a transaction or to understand whether or not to move into any transaction, who's on the other side of the table.\n12\nSo with each emerging technology, and we've seen this with the gig economy, we've seen this with fintech. We've seen this with BNPL. We've seen this with online sports betting.\nWith each emerging technology, it creates more demand for the solutions that we provide.\nSo we're seeing a healthy mix of both and have continuously seen that healthy mix for quite some time.\nDan, anything to add there?\nDaniel MacLachlan\nYes, Josh.\nI think you were also, again, commenting a little bit on larger customer pipeline potentially. Again, you were breaking up a little bit.\nBut I'll give you a little bit of color, right, on these new customers and what they look like compared to historically.\nWe've focused over the last several years on moving up-tier, right, into medium and larger enterprise. And that pipeline has grown dramatically. That pipeline is converting.\nAs you know, annually we put out a larger customer commentary number around customers in excess of $100,000. As last reported, that has grown nicely. That's something we report annually, but internally, we're very happy with how that metric is trending. We look forward to reporting that number in a few quarters from now.\nBut what excites us is it's not just that $100,000 above customer, right? It's all the cohorts inside that customer mix.\nIt's the $10,000 to $25,000 customer. It's the $25,000 to $100,000 customer.\nThese wins are winning significantly larger cohorts than they have in the past.\nAnd so, that really is what excites us for what we've seen in our growth and the potential to continue to accelerate that.\nDerek Dubner\nJosh, I think you also -- it's Derek again. You had a question regarding progress within our Public Sector division.\nAnd we've been focused for the last couple of years, as you know there, building -- bringing in a leader, excuse me, and building a go-to-market team around that.\nWe've made great strides in state and local law enforcement. In fact, I'm proud to say this quarter, this past quarter, we won one of the largest law enforcement agencies in the country.\nAnd we displaced one of the largest incumbents out there. They have been using them for years.\n13\nAnd in fact, we became aware that at the 11th hour, the incumbent offered to cut the price in order to induce the renewal of the contract.\nAnd we saw and heard communications regarding that the agency said, No. IDI has a better product, and I'm getting better intelligence and my investigators are happier with it with locating subjects and performing investigations. So we're willing to spend more. It's a better product. So we're very proud of that. That's a proof point of the progress there, and we continue to sign up law enforcement agencies at a very fast pace.\nAt the state level, also nice progress. We've talked about this a little bit.\nWe've won a number of secretaries of state and different state-level organizations for eligibility requirements, identity, collections purposes, all of the -- basically, interestingly enough, a lot of the federal use cases, but at the state level, SNAP, Medicare, Medicaid, fraud and other investigations.\nAt the very top federal level, the public sector, a little slower to convert than we would like to see. But what we're seeing is that type of insight is also being told by our peers out there and that it's a matter of just timing, a little slower to convert with technology implementations, procurement, budgeting. It's a little bit less clear in federal. And so, they're moving a little bit slower.\nBut with that, we're still very excited. The pipeline for federal grows and the testing continues, and we're hearing positive results.\nSo we just think it's a matter of when, not if, and we're very happy with the progress we're seeing.\nJosh Nichols\nAppreciate that's some really good detail there. Hopefully, I'm not breaking up. Just one more question for me.\nSeeing the FOREWARN expansion, I know that it's been a while in the making, you've really established yourself as the clear leader in the real estate market and now you're taking that to home health.\nWhat can you do to kind of help quantify the size of the home health market in terms of like revenue opportunity? Or how does that compare to real estate?\nIs it going to be priced similarly? And is the company going to look to start exercising some of its pricing power that has become the kind of go-to standard in real estate?\nDerek Dubner\nYes, Josh, as we said, so our estimates are 4 million licensed home healthcare workers, 12,000 agencies, we've got pen to paper on what we think that is.\nIt's a new entry for us. So forgive us for being a little bit close to vest on that.\n14\nIt's a competitive environment, and others are looking to see where we're going and how we size the market and how we also have some rather, I don't want to say unique, but very targeted ways with who we're interfacing with and how we're going to penetrate that market.\nSo -- but we're excited about the opportunity. It's extremely sizable, and it has just many of the same characteristics, as I said, not only at the individual user level about walking into an uncontrolled, unpredictable environment. But you've got these very large agencies that are very concerned about the safety of the healthcare worker.\nAnd there are also more and more laws, occupational laws coming down the pike to want to ensure the safety of these healthcare workers.\nSo, at the agency level, they're looking for ways of doing this. So not always just app in hand, but also, as we mentioned, API integration into their own scheduling and their own workforce automation.\nAnd what's exciting about that is it tends to be a profession, a lot like the real estate profession where perhaps the individual entrepreneur maybe moves between agencies, and there's a lot of movement.\nAnd so, this is exciting because we're hearing from the agencies that this builds retention. This shows that they care. It's enduring and it increases the safety of their membership.\nSo again, a direct parallel for the real estate associations and the real estate environment.\nSo we're excited.\nJosh Nicols\nGot it, thanks, and great to see the results.\nDerek Dubner\nThanks Josh\nOperator\nAnd I show our next question comes from the line of Mark Hagen from Lake Street Capital Markets. Please go ahead.\nMark Hagen\nHi guys, and thanks for taking my question. So given the growth acceleration, are you planning to step up product or personnel investment? Or do you think you guys have what you need for the next 18 months or so?\nDaniel MacLachlan\nYes, Mark, it's Dan. I appreciate the question.\nSo yes, if you look at us historically, I mean, we've continued to invest both in our product development engineers, our infrastructure and our go-to-market capabilities.\n15\nSo if you look at the last several years, we've added between 30 or 40 new team members each year.\nBut what's great about that and, of course, the business model that we have here is that even with that incremental investment, we've been able to continue to expand margins and really show the profitability and leverage of the business.\nSo our expectation with the opportunity that we have in front of us, we'll continue to invest in product development, AI engineers, infrastructure, go-to-market similarly to how we have in the past, and that's mostly around team members.\nBut again, because of the operating leverage, even with that investment, we continue to believe that we'll be able to drive incremental margins over time.\nDerek Dubner\nYes, Mark, this is Derek.\nI would just add there. This is exciting for us. This is the largest opportunity set we've ever had sitting right in front of us because, as I mentioned a lot on the call we've built an extraordinary architecture, an extraordinary infrastructure that's so differentiated and rather unique and we think it's really being recognized.\nAnd so, as Dan mentioned, we've been investing, and that includes in layering more AI on an infrastructure that is already AI-enabled and ready to optimize.\nSo we're leaning in. I hope that's clear. And we're excited about that.\nWe expect to, as Dan said, maintain very healthy EBITDA margins while doing that. And I think the model has proven the capability of doing that.\nBut make no mistake, this is a very early-stage company. We're not $1 billion in revenue, we're $100 million in revenue. So we have a lot to do with a lot of opportunity to go get, and that's our plan.\nMark Hagen\nPerfect. Thanks guys.\nOperator\nI'm showing no further questions in the queue at this time.\nI'd like to turn the call back over to Derek Dubner, Chairman and Chief Executive Officer, for closing remarks.\nDerek Dubner\nWe are pleased to report another record quarter for red violet, and the launch of FOREWARN's most significant vertical expansion in its history. The secular tailwinds driving demand for identity intelligence are the strongest we have seen. Our platform, cloud-native, AI-embedded,\n16\nbuilt on a proprietary entity resolution engine that constructs a differentiated identity graph is more competitively differentiated today than at any point in our history. We appreciate your continued support and look forward to updating you on our progress next quarter.\nOperator\nThank you. This concludes today's conference call. Thank you for participating.\nYou may now disconnect.\n17",
+  "original_model": {
+    "id": "4d8b593f-1ee2-4f1b-bf2f-e392a4635366",
+    "model_name": "rules-v3",
+    "input_hash": "005d04678b75e22bd3488fb7c01e527a44acc4872d951bd81f637dace448e119",
+    "request_payload": {
+      "document_id": "63679821-7df6-42d8-b2e7-967e46ff61f9",
+      "document_sha256": "2c71fdf83ade129798aeae362fca4d67dd1d3e433e77c3c60b1301d6d760f624",
+      "document_text_sha256": "005d04678b75e22bd3488fb7c01e527a44acc4872d951bd81f637dace448e119",
+      "universe_count": 1,
+      "universe_hash": "bf3698ef3d9039ff97afe52315fdc5fd7160b97cb27da76fb61b030a56533ce5"
+    },
+    "response_payload": {
+      "archetype": "capital_allocation",
+      "subtype": "dividend",
+      "headline": "SEC 8-K 0001193125-26-345050",
+      "summary": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\n_________________\nFORM 8-K\n_________________\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (date of earliest event reported): August 10, 2026\n_________________\nRED VIOLET, INC.\n(Exact name of Registrant as specified in its charter)\n_________________\n| | | |\nDelaware (State or other jurisdiction of incorporation or organization) | | 001-38407",
+      "entities": [
+        {
+          "security_id": null,
+          "ticker": "RDVT",
+          "cik": "0001720116",
+          "confidence": 1.0,
+          "matched_text": "Red Violet, Inc."
+        }
+      ],
+      "claims": [
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "On August 10, 2026, Red Violet, Inc., a Delaware corporation (the \u201cCompany\u201d), issued a press release announcing its financial results for the second quarter ended June 30, 2026 (the \u201cEarnings Release\u201d).",
+          "kind": "fact",
+          "metric": null,
+          "value": null,
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 2212,
+            "end": 2414,
+            "text": "On August 10, 2026, Red Violet, Inc., a Delaware corporation (the \u201cCompany\u201d), issued a press release announcing its financial results for the second quarter ended June 30, 2026 (the \u201cEarnings Release\u201d)."
+          },
+          "confidence": 0.7,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "Also on August 10, 2026, following the issuance of the Earnings Release, the Company conducted a conference call to discuss the reported financial results for the second quarter ended June 30, 2026.",
+          "kind": "fact",
+          "metric": null,
+          "value": null,
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 2485,
+            "end": 2683,
+            "text": "Also on August 10, 2026, following the issuance of the Earnings Release, the Company conducted a conference call to discuss the reported financial results for the second quarter ended June 30, 2026."
+          },
+          "confidence": 0.7,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "red violet Reports Second Quarter 2026 Financial Results",
+          "kind": "fact",
+          "metric": null,
+          "value": null,
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 3929,
+            "end": 3985,
+            "text": "red violet Reports Second Quarter 2026 Financial Results"
+          },
+          "confidence": 0.7,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "Record Revenue of $26.7 Million, an Increase of 23%; Record Cash Flow from Operations of $10.6 Million",
+          "kind": "fact",
+          "metric": "revenue",
+          "value": "26.7",
+          "prior_value": null,
+          "unit": "USD_Million",
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 3986,
+            "end": 4088,
+            "text": "Record Revenue of $26.7 Million, an Increase of 23%; Record Cash Flow from Operations of $10.6 Million"
+          },
+          "confidence": 0.82,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "Record Revenue of $26.7 Million, an Increase of 23%; Record Cash Flow from Operations of $10.6 Million",
+          "kind": "fact",
+          "metric": "cash flow",
+          "value": "23",
+          "prior_value": null,
+          "unit": "%",
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 3986,
+            "end": 4088,
+            "text": "Record Revenue of $26.7 Million, an Increase of 23%; Record Cash Flow from Operations of $10.6 Million"
+          },
+          "confidence": 0.82,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "(NASDAQ: RDVT), a leading identity intelligence and analytics company, today announced financial results for the quarter ended June 30, 2026.",
+          "kind": "fact",
+          "metric": null,
+          "value": null,
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 4143,
+            "end": 4284,
+            "text": "(NASDAQ: RDVT), a leading identity intelligence and analytics company, today announced financial results for the quarter ended June 30, 2026."
+          },
+          "confidence": 0.7,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "In Q2, we added a record 447 new customers to IDI in a quarter where revenue, profitability, and cash flow all hit new highs,\u201d stated Derek Dubner, red violet\u2019s CEO.",
+          "kind": "fact",
+          "metric": "revenue",
+          "value": "447",
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 4425,
+            "end": 4590,
+            "text": "In Q2, we added a record 447 new customers to IDI in a quarter where revenue, profitability, and cash flow all hit new highs,\u201d stated Derek Dubner, red violet\u2019s CEO."
+          },
+          "confidence": 0.82,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "In Q2, we added a record 447 new customers to IDI in a quarter where revenue, profitability, and cash flow all hit new highs,\u201d stated Derek Dubner, red violet\u2019s CEO.",
+          "kind": "fact",
+          "metric": "cash flow",
+          "value": "2",
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 4425,
+            "end": 4590,
+            "text": "In Q2, we added a record 447 new customers to IDI in a quarter where revenue, profitability, and cash flow all hit new highs,\u201d stated Derek Dubner, red violet\u2019s CEO."
+          },
+          "confidence": 0.82,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "With no debt, more than $160 million in cash following our recently completed offering, and the strongest pipeline of strategic initiatives in the Company\u2019s history, we are positioned to extend our leadership in ways that were not possible ",
+          "kind": "fact",
+          "metric": "debt",
+          "value": "160",
+          "prior_value": null,
+          "unit": "USD_million",
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 4856,
+            "end": 5119,
+            "text": "With no debt, more than $160 million in cash following our recently completed offering, and the strongest pipeline of strategic initiatives in the Company\u2019s history, we are positioned to extend our leadership in ways that were not possible even twelve months ago."
+          },
+          "confidence": 0.82,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "Second Quarter Financial Results",
+          "kind": "fact",
+          "metric": null,
+          "value": null,
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 5235,
+            "end": 5267,
+            "text": "Second Quarter Financial Results"
+          },
+          "confidence": 0.7,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "Total revenue increased 23% to $26.7 million.",
+          "kind": "fact",
+          "metric": "revenue",
+          "value": "23",
+          "prior_value": null,
+          "unit": "%",
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 5364,
+            "end": 5409,
+            "text": "Total revenue increased 23% to $26.7 million."
+          },
+          "confidence": 0.82,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "Gross margin increased to 76% from 72%.",
+          "kind": "fact",
+          "metric": "margin",
+          "value": "76",
+          "prior_value": null,
+          "unit": "%",
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 5457,
+            "end": 5496,
+            "text": "Gross margin increased to 76% from 72%."
+          },
+          "confidence": 0.82,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "Adjusted gross margin increased to 86% from 84%.",
+          "kind": "fact",
+          "metric": "margin",
+          "value": "86",
+          "prior_value": null,
+          "unit": "%",
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 5553,
+            "end": 5601,
+            "text": "Adjusted gross margin increased to 86% from 84%."
+          },
+          "confidence": 0.82,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "Net income margin increased to 19% from 12%.",
+          "kind": "fact",
+          "metric": "margin",
+          "value": "19",
+          "prior_value": null,
+          "unit": "%",
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 5735,
+            "end": 5779,
+            "text": "Net income margin increased to 19% from 12%."
+          },
+          "confidence": 0.82,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "Adjusted EBITDA margin increased to 42% from 35%.",
+          "kind": "fact",
+          "metric": "margin",
+          "value": "42",
+          "prior_value": null,
+          "unit": "%",
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 5830,
+            "end": 5879,
+            "text": "Adjusted EBITDA margin increased to 42% from 35%."
+          },
+          "confidence": 0.82,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "The Company intends to use the net proceeds from the offering for working capital and general corporate purposes, including potential strategic acquisitions.",
+          "kind": "fact",
+          "metric": null,
+          "value": null,
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 6578,
+            "end": 6735,
+            "text": "The Company intends to use the net proceeds from the offering for working capital and general corporate purposes, including potential strategic acquisitions."
+          },
+          "confidence": 0.7,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "Purchased 74,500 shares of the Company\u2019s common stock year to date through June 30, 2026, at an average price of $41.87 per share pursuant to the Company\u2019s Stock Repurchase Program.",
+          "kind": "fact",
+          "metric": null,
+          "value": null,
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 7031,
+            "end": 7212,
+            "text": "Purchased 74,500 shares of the Company\u2019s common stock year to date through June 30, 2026, at an average price of $41.87 per share pursuant to the Company\u2019s Stock Repurchase Program."
+          },
+          "confidence": 0.7,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "As of June 30, 2026, the Company had $15.5 million remaining under the Stock Repurchase Program.",
+          "kind": "fact",
+          "metric": null,
+          "value": null,
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 7213,
+            "end": 7309,
+            "text": "As of June 30, 2026, the Company had $15.5 million remaining under the Stock Repurchase Program."
+          },
+          "confidence": 0.7,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "These solutions are used for purposes including identity verification, risk mitigation, due diligence, fraud detection and prevention, regulatory compliance, and customer acquisition.",
+          "kind": "fact",
+          "metric": null,
+          "value": null,
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 8380,
+            "end": 8563,
+            "text": "These solutions are used for purposes including identity verification, risk mitigation, due diligence, fraud detection and prevention, regulatory compliance, and customer acquisition."
+          },
+          "confidence": 0.7,
+          "novelty": "new"
+        },
+        {
+          "actor": "Red Violet, Inc.",
+          "action": "Management evaluates the financial performance of our business on a variety of key indicators, including non-GAAP metrics of adjusted EBITDA, adjusted EBITDA margin, adjusted net income, adjusted earnings per share, adjusted gross profit, a",
+          "kind": "fact",
+          "metric": "margin",
+          "value": null,
+          "prior_value": null,
+          "unit": null,
+          "period": null,
+          "conditions": null,
+          "evidence": {
+            "start": 9208,
+            "end": 9497,
+            "text": "Management evaluates the financial performance of our business on a variety of key indicators, including non-GAAP metrics of adjusted EBITDA, adjusted EBITDA margin, adjusted net income, adjusted earnings per share, adjusted gross profit, adjusted gross margin, and free cash flow (\"FCF\")."
+          },
+          "confidence": 0.7,
+          "novelty": "new"
+        }
+      ],
+      "underwriting_terms": {
+        "effective_date": null,
+        "effective_date_evidence": null,
+        "forecast_period_end": null,
+        "forecast_period_end_evidence": null,
+        "guidance_prior_revenue": null,
+        "guidance_new_revenue": null,
+        "annual_cash_savings": null,
+        "cash_restructuring_charge": null,
+        "cash_charge_date": null,
+        "cash_charge_date_evidence": null,
+        "repurchase_cash": null,
+        "repurchased_shares": null,
+        "new_debt_principal": null,
+        "retired_debt_principal": null,
+        "cash_proceeds": null,
+        "cash_repayment": null,
+        "financing_fees": null,
+        "prior_annual_cash_interest": null,
+        "new_annual_cash_interest": null,
+        "financing_debt_terms": null,
+        "cash_consideration_per_share": null,
+        "termination_fee": null,
+        "close_date": null,
+        "close_date_evidence": null,
+        "close_window_end": null,
+        "close_window_end_evidence": null,
+        "close_window_basis": null,
+        "conditions": []
+      },
+      "contingent_assets": [],
+      "financial_drivers": [
+        "revenue",
+        "margin",
+        "free_cash_flow",
+        "debt",
+        "share_count",
+        "tax"
+      ],
+      "confidence": 0.9,
+      "model_provider": "deterministic",
+      "model_name": "rules-v3",
+      "schema_version": "event.v1"
+    }
+  },
+  "note": "Full authentic normalized original complete submission; raw and normalized hashes retained. No synthetic financial inputs."
+}

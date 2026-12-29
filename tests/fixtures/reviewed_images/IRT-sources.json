@@ -1,0 +1,30 @@
+{
+  "source": {
+    "provider_id": "0001437749-26-032319",
+    "source_name": "sec_edgar",
+    "source_type": "sec",
+    "evidence_tier": "tier_1_primary",
+    "canonical_url": "https://www.sec.gov/Archives/edgar/data/1466085/000143774926032319/irt20261007_425_source.htm",
+    "title": "SEC 425 0001437749-26-032319",
+    "content_type": "text/html",
+    "published_at": "2026-10-07T20:06:14Z",
+    "first_seen_at": "2026-10-13T23:27:42.807985Z",
+    "retrieved_at": "2026-10-13T23:27:42.807985Z",
+    "effective_at": "2026-10-07T20:06:14Z",
+    "provider_metadata": {
+      "form": "425",
+      "accession": "0001437749-26-032319",
+      "issuer_cik": "0001466085",
+      "accession_filer_cik": "0001437749",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1466085/000143774926032319/0001437749-26-032319-index.htm",
+      "primary_document": "irt20261007_425_source.htm",
+      "primary_document_resolved": true,
+      "authenticated_origin": "https://www.sec.gov",
+      "manifest_source": "sec_submissions",
+      "header_accepted_at": "2026-10-07T20:06:14+00:00",
+      "public_available_at": "2026-10-07T20:06:14+00:00"
+    }
+  },
+  "primary_sha256": "c800a635308e470cc02dffa4bb67799ec67c5335e2bdad2e7f1610f3e6c460df",
+  "primary_bytes": 1546
+}

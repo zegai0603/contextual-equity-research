@@ -1,0 +1,5 @@
+# Authentic reference classification fixtures
+
+`nasdaqtraded-20261013.txt.gz` is the exact official free Nasdaq Trader symbol directory fetched from `https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqtraded.txt` on 2026-10-13 at 15:05:07 UTC. Uncompressed SHA-256: `e96ee5f574c3188e78ccb115e4e152716aa0a0619c703b40d3bf099c3dae7044`, 1,001,949 bytes, 13,285 entries. HTTP Last-Modified was `Tue, 13 Oct 2026 15:02:49 GMT`; HTTP Date was `Tue, 13 Oct 2026 15:05:06 GMT`; local creation footer is `1013202611:02`. Tests preserve both the complete original and authentic positive/negative rows. Directory definitions: https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs .
+
+`fund-assets-20261013.json` preserves the three exact read-only free Alpaca asset responses for KOLD, GLDM and GOOGM, including fetch clocks and original response hashes. No order endpoint was called. The connected persistence test combines these real instrument labels with explicitly synthetic unrelated rows to exercise the existing 1,000-entry coverage floor in an isolated database.

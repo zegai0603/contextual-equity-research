@@ -1,0 +1,104 @@
+{
+  "cik": 1442145,
+  "entityName": "Verisk Analytics, Inc.",
+  "facts": {
+    "us-gaap": {
+      "CashAndCashEquivalentsAtCarryingValue": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001437749-26-013729",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 524500000
+            }
+          ]
+        }
+      },
+      "DebtCurrent": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001437749-26-013729",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 258400000
+            }
+          ]
+        }
+      },
+      "DebtLongtermAndShorttermCombinedAmount": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001437749-26-013729",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 4475600000
+            }
+          ]
+        }
+      },
+      "FinanceLeaseLiabilityCurrent": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001437749-26-013729",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 8800000
+            }
+          ]
+        }
+      },
+      "FinanceLeaseLiabilityNoncurrent": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001437749-26-013729",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 12300000
+            }
+          ]
+        }
+      },
+      "LongTermDebtAndCapitalLeaseObligations": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0001437749-26-013729",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 4217200000
+            }
+          ]
+        }
+      }
+    }
+  }
+}

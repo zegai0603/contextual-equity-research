@@ -1,0 +1,10 @@
+{
+  "ticker": "CVNA",
+  "fundamental_id": "93611e38-90e5-457f-bf8f-2c99a62deca8",
+  "cutoff": "2026-10-12 17:10:42.269161+00:00",
+  "version": "sec-companyfacts.v23",
+  "issuer_cik": "0001690820",
+  "object_key": "sec_companyfacts/42/42a022fbb0c40a68fccc4b2db0f8817894c091009b10a7ca1e4aded43cf237f4-0001690820",
+  "sha256": "42a022fbb0c40a68fccc4b2db0f8817894c091009b10a7ca1e4aded43cf237f4",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001690820.json"
+}

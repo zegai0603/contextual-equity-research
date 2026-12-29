@@ -1,0 +1,36 @@
+{
+  "name": "quant-research-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "api:types": "openapi-typescript openapi.json --output lib/openapi.generated.ts",
+    "api:types:check": "openapi-typescript openapi.json --output lib/openapi.generated.ts --check",
+    "start": "next start --hostname 0.0.0.0",
+    "lint": "eslint . --max-warnings=0",
+    "test:e2e": "playwright test",
+    "test:components": "vitest run"
+  },
+  "dependencies": {
+    "next": "16.3.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.12.1",
+    "@playwright/test": "^1.62.1",
+    "@testing-library/jest-dom": "^7.0.0",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.3",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "16.3.0",
+    "jsdom": "^30.0.1",
+    "openapi-typescript": "^7.10.1",
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.10"
+  }
+}

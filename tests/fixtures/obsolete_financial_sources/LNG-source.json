@@ -1,0 +1,15 @@
+{
+  "ticker": "LNG",
+  "fundamental_id": "cf396653-f6dd-4ba2-808f-76182a39bafe",
+  "cutoff": "2026-10-12 15:40:58.570007+00:00",
+  "version": "sec-companyfacts.v22",
+  "issuer_cik": "0000003570",
+  "object_key": "sec_companyfacts/b1/b11e20eca7e4160d83410c3d60051c19b052cab57a02c5c98403cb447b23a798-0000003570",
+  "sha256": "b11e20eca7e4160d83410c3d60051c19b052cab57a02c5c98403cb447b23a798",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000003570.json",
+  "accessions": [
+    "0000003570-12-000143",
+    "0000003570-26-000005",
+    "0000003570-26-000028"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "ticker": "V",
+  "cik": "0001403161",
+  "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
+  "observed_at": "2026-10-13T07:53:53.603093+00:00",
+  "sha256": "1f645d5e5a8ca817d9aba77205541a373899499bb1f816dbdce9aaeb6a8c48c9",
+  "cutoff": "2026-10-13T07:53:53.603093+00:00",
+  "scope": "Authentic captured official companyfacts; no primary class-rights source supplied"
+}

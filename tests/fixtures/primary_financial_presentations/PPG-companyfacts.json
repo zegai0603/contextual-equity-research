@@ -1,0 +1,104 @@
+{
+  "cik": 79879,
+  "entityName": "PPG INDUSTRIES INC",
+  "facts": {
+    "us-gaap": {
+      "CashAndCashEquivalentsAtCarryingValue": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0000079879-26-000170",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 1573000000
+            }
+          ]
+        }
+      },
+      "DebtCurrent": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0000079879-26-000170",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 736000000
+            }
+          ]
+        }
+      },
+      "FinanceLeaseLiability": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0000079879-26-000170",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 6000000
+            }
+          ]
+        }
+      },
+      "LongTermDebt": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0000079879-26-000170",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 7096000000
+            }
+          ]
+        }
+      },
+      "LongTermDebtNoncurrent": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0000079879-26-000170",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 6407000000
+            }
+          ]
+        }
+      },
+      "ShortTermBorrowings": {
+        "units": {
+          "USD": [
+            {
+              "accn": "0000079879-26-000170",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q1",
+              "frame": "CY2026Q1I",
+              "fy": 2026,
+              "val": 41000000
+            }
+          ]
+        }
+      }
+    }
+  }
+}

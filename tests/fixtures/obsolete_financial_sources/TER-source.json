@@ -1,0 +1,17 @@
+{
+  "ticker": "TER",
+  "fundamental_id": "bfc8d408-78df-426a-86bd-1d46fb5a849f",
+  "cutoff": "2026-10-12 15:25:04.450047+00:00",
+  "version": "sec-companyfacts.v22",
+  "issuer_cik": "0000097210",
+  "object_key": "sec_companyfacts/6e/6e2153089a64561dbc2a589ab20c83031c93f0248b99e8e898e44c01ca54ab9f-0000097210",
+  "sha256": "6e2153089a64561dbc2a589ab20c83031c93f0248b99e8e898e44c01ca54ab9f",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097210.json",
+  "accessions": [
+    "0001193125-14-077218",
+    "0001193125-26-059002",
+    "0001193125-26-327715"
+  ],
+  "captured_at": "2026-10-12 15:39:14.417700+00:00",
+  "native_read_only_repeatable_read_rolled_back": true
+}

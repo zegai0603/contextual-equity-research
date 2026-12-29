@@ -1,0 +1,336 @@
+name: contextual
+
+x-bounded-logging: &bounded-logging
+  driver: local
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+x-app-build: &app-build
+  context: .
+  args:
+    SOURCE_REVISION: ${SOURCE_REVISION:-unknown}
+
+x-object-common: &object-common
+  OBJECT_STORE_ENDPOINT: http://minio:9000
+  OBJECT_STORE_BUCKET: ${OBJECT_STORE_BUCKET:-research-raw}
+  OBJECT_STORE_REGION: ${OBJECT_STORE_REGION:-us-east-1}
+
+services:
+  postgres:
+    # Same Debian (bookworm) and glibc as the earlier pgvector image, so collations stay valid.
+    image: postgres:16-bookworm@sha256:0ea6700a3b4f0ae6ce746519073558aed4d88a79d8d07622a9a644946c7319c4
+    restart: unless-stopped
+    environment:
+      APP_ENV: ${APP_ENV:-development}
+      POSTGRES_USER: ${POSTGRES_ADMIN_USER:-quant}
+      POSTGRES_PASSWORD: ${POSTGRES_ADMIN_PASSWORD:-quant}
+      POSTGRES_DB: quant_research
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "if [ \"$$APP_ENV\" != development ] && [ \"$$POSTGRES_PASSWORD\" = quant ]; then exit 1; fi; pg_isready -U \"$$POSTGRES_USER\" -d quant_research",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    logging: *bounded-logging
+
+  minio:
+    image: minio/minio@sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      APP_ENV: ${APP_ENV:-development}
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-minio}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-miniosecret}
+      MINIO_API_DELETE_CLEANUP_INTERVAL: 1m
+      # The bucket has no versioning, lifecycle rules or replication, so the scanner has nothing to
+      # act on; at the default speed it reread all 1.3M objects about every 90 minutes.
+      MINIO_SCANNER_SPEED: slowest
+    ports:
+      - "127.0.0.1:9000:9000"
+      - "127.0.0.1:9001:9001"
+    volumes:
+      - minio_data:/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "if [ \"$$APP_ENV\" != development ] && [ \"$$MINIO_ROOT_PASSWORD\" = miniosecret ]; then exit 1; fi; curl --fail --silent http://localhost:9000/minio/health/ready",
+        ]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    logging: *bounded-logging
+
+  postgres-access:
+    build:
+      <<: *app-build
+      target: api
+    restart: "no"
+    environment: &postgres-access-environment
+      APP_ENV: ${APP_ENV:-development}
+      POSTGRES_ADMIN_HOST: postgres
+      POSTGRES_ADMIN_PORT: "5432"
+      POSTGRES_ADMIN_DATABASE: quant_research
+      POSTGRES_ADMIN_USER: ${POSTGRES_ADMIN_USER:-quant}
+      POSTGRES_ADMIN_PASSWORD: ${POSTGRES_ADMIN_PASSWORD:-quant}
+      POSTGRES_MIGRATION_PASSWORD: ${POSTGRES_MIGRATION_PASSWORD:-contextual-dev-owner}
+      POSTGRES_API_PASSWORD: ${POSTGRES_API_PASSWORD:-contextual-dev-api}
+      POSTGRES_WORKER_PASSWORD: ${POSTGRES_WORKER_PASSWORD:-contextual-dev-worker}
+      POSTGRES_DAGSTER_PASSWORD: ${POSTGRES_DAGSTER_PASSWORD:-contextual-dev-dagster}
+    command: ["python", "/app/scripts/bootstrap_postgres_roles.py"]
+    volumes:
+      - ./scripts/bootstrap_postgres_roles.py:/app/scripts/bootstrap_postgres_roles.py:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+    logging: *bounded-logging
+
+  minio-access:
+    image: minio/minio@sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e
+    restart: "no"
+    user: "10001:10001"
+    entrypoint: ["/bin/bash", "/bootstrap/bootstrap_minio_access.sh"]
+    environment:
+      HOME: /tmp
+      MC_CONFIG_DIR: /tmp/mc
+      APP_ENV: ${APP_ENV:-development}
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-minio}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-miniosecret}
+      OBJECT_STORE_BUCKET: ${OBJECT_STORE_BUCKET:-research-raw}
+      MINIO_API_ACCESS_KEY: ${MINIO_API_ACCESS_KEY:-contextual-api}
+      OBJECT_STORE_API_SECRET_KEY: ${OBJECT_STORE_API_SECRET_KEY:-contextual-dev-api}
+      MINIO_RETIRED_INGESTION_ACCESS_KEY: ${MINIO_INGESTION_ACCESS_KEY:-contextual-ingestion}
+      MINIO_MAINTENANCE_ACCESS_KEY: ${MINIO_MAINTENANCE_ACCESS_KEY:-contextual-maintenance}
+      OBJECT_STORE_MAINTENANCE_SECRET_KEY: ${OBJECT_STORE_MAINTENANCE_SECRET_KEY:-contextual-dev-maintenance}
+    volumes:
+      - ./scripts/bootstrap_minio_access.sh:/bootstrap/bootstrap_minio_access.sh:ro
+      - ./deploy/minio:/bootstrap/minio:ro
+    depends_on:
+      minio:
+        condition: service_healthy
+    logging: *bounded-logging
+
+  volume-permissions:
+    build:
+      <<: *app-build
+      target: api
+    restart: "no"
+    user: "0:0"
+    command:
+      [
+        "sh",
+        "-c",
+        "chown -R 10001:10001 /app/data /app/dagster/storage",
+      ]
+    volumes:
+      - dagster_data:/app/dagster/storage
+      - research_data:/app/data
+    logging: *bounded-logging
+
+  migrate:
+    build:
+      <<: *app-build
+      target: api
+    restart: "no"
+    environment:
+      APP_ENV: ${APP_ENV:-development}
+      DATABASE_URL: postgresql+psycopg://contextual_owner:${POSTGRES_MIGRATION_PASSWORD:-contextual-dev-owner}@postgres:5432/quant_research
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      postgres-access:
+        condition: service_completed_successfully
+    logging: *bounded-logging
+
+  postgres-access-finalize:
+    build:
+      <<: *app-build
+      target: api
+    restart: "no"
+    environment: *postgres-access-environment
+    command: ["python", "/app/scripts/bootstrap_postgres_roles.py"]
+    volumes:
+      - ./scripts/bootstrap_postgres_roles.py:/app/scripts/bootstrap_postgres_roles.py:ro
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    logging: *bounded-logging
+
+  api:
+    build:
+      <<: *app-build
+      target: api
+    restart: unless-stopped
+    mem_limit: ${API_MEMORY_LIMIT:-1g}
+    environment:
+      <<: *object-common
+      APP_ENV: ${APP_ENV:-development}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      DATABASE_URL: postgresql+psycopg://contextual_api:${POSTGRES_API_PASSWORD:-contextual-dev-api}@postgres:5432/quant_research
+      OBJECT_STORE_ACCESS_KEY: ${MINIO_API_ACCESS_KEY:-contextual-api}
+      OBJECT_STORE_SECRET_KEY: ${OBJECT_STORE_API_SECRET_KEY:-contextual-dev-api}
+      SOURCES_CONFIG_PATH: /app/config/sources.yaml
+      ALPACA_API_KEY: ${ALPACA_API_KEY:-}
+      ALPACA_API_SECRET: ${ALPACA_API_SECRET:-}
+      ALPACA_DATA_API_KEY: ${ALPACA_DATA_API_KEY:-}
+      ALPACA_DATA_API_SECRET: ${ALPACA_DATA_API_SECRET:-}
+      PAPER_EXECUTION_ENABLED: ${PAPER_EXECUTION_ENABLED:-false}
+      AUTONOMOUS_PAPER_ENABLED: ${AUTONOMOUS_PAPER_ENABLED:-false}
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      minio-access:
+        condition: service_completed_successfully
+      postgres-access-finalize:
+        condition: service_completed_successfully
+      volume-permissions:
+        condition: service_completed_successfully
+    volumes:
+      - research_data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/startup')"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    logging: *bounded-logging
+
+  dagster-code:
+    build:
+      <<: *app-build
+      target: dagster-code
+    restart: unless-stopped
+    mem_limit: ${DAGSTER_CODE_MEMORY_LIMIT:-4g}
+    environment:
+      <<: *object-common
+      APP_ENV: ${APP_ENV:-development}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      DATABASE_URL: postgresql+psycopg://contextual_worker:${POSTGRES_WORKER_PASSWORD:-contextual-dev-worker}@postgres:5432/quant_research
+      OBJECT_STORE_ACCESS_KEY: ${MINIO_MAINTENANCE_ACCESS_KEY:-contextual-maintenance}
+      OBJECT_STORE_SECRET_KEY: ${OBJECT_STORE_MAINTENANCE_SECRET_KEY:-contextual-dev-maintenance}
+      DAGSTER_HOME: /app/dagster
+      DAGSTER_POSTGRES_URL: postgresql://contextual_dagster:${POSTGRES_DAGSTER_PASSWORD:-contextual-dev-dagster}@postgres:5432/quant_research?options=-csearch_path%3Ddagster
+      FEATURE_STORE_PATH: /app/data
+      SOURCES_CONFIG_PATH: /app/config/sources.yaml
+      SEC_USER_AGENT: ${SEC_USER_AGENT:-}
+      SEC_REQUESTS_PER_SECOND: ${SEC_REQUESTS_PER_SECOND:-8}
+      ALPHA_VANTAGE_API_KEY: ${ALPHA_VANTAGE_API_KEY:-}
+      ALPACA_API_KEY: ${ALPACA_API_KEY:-}
+      ALPACA_API_SECRET: ${ALPACA_API_SECRET:-}
+      ALPACA_DATA_API_KEY: ${ALPACA_DATA_API_KEY:-}
+      ALPACA_DATA_API_SECRET: ${ALPACA_DATA_API_SECRET:-}
+      ALPACA_OVERLAY_API_KEY: ${ALPACA_OVERLAY_API_KEY:-}
+      ALPACA_OVERLAY_API_SECRET: ${ALPACA_OVERLAY_API_SECRET:-}
+      PAPER_EXECUTION_ENABLED: ${PAPER_EXECUTION_ENABLED:-false}
+      AUTONOMOUS_PAPER_ENABLED: ${AUTONOMOUS_PAPER_ENABLED:-false}
+      AUTONOMOUS_PAPER_ENTRY_PRIORITY_MODE: ${AUTONOMOUS_PAPER_ENTRY_PRIORITY_MODE:-realization_velocity}
+      AUTONOMOUS_PAPER_PRIORITY_VOLATILITY_LOOKBACK: ${AUTONOMOUS_PAPER_PRIORITY_VOLATILITY_LOOKBACK:-20}
+      AUTONOMOUS_PAPER_PRIORITY_MIN_NET_RETURN: ${AUTONOMOUS_PAPER_PRIORITY_MIN_NET_RETURN:-0.02}
+    depends_on:
+      minio-access:
+        condition: service_completed_successfully
+      postgres-access-finalize:
+        condition: service_completed_successfully
+      volume-permissions:
+        condition: service_completed_successfully
+    volumes:
+      - dagster_data:/app/dagster/storage
+      - research_data:/app/data
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "from dagster._grpc.client import DagsterGrpcClient; DagsterGrpcClient(host='localhost', port=4000).list_repositories()",
+        ]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    logging: *bounded-logging
+
+  dagster-daemon:
+    build:
+      <<: *app-build
+      target: dagster-daemon
+    restart: unless-stopped
+    environment:
+      DAGSTER_HOME: /app/dagster
+      DAGSTER_POSTGRES_URL: postgresql://contextual_dagster:${POSTGRES_DAGSTER_PASSWORD:-contextual-dev-dagster}@postgres:5432/quant_research?options=-csearch_path%3Ddagster
+    depends_on:
+      dagster-code:
+        condition: service_healthy
+      postgres-access-finalize:
+        condition: service_completed_successfully
+      volume-permissions:
+        condition: service_completed_successfully
+    volumes:
+      - dagster_data:/app/dagster/storage
+    healthcheck:
+      test: ["CMD", "dagster-daemon", "liveness-check"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    logging: *bounded-logging
+
+  dagster-webserver:
+    build:
+      <<: *app-build
+      target: dagster-webserver
+    restart: unless-stopped
+    environment:
+      DAGSTER_HOME: /app/dagster
+      DAGSTER_POSTGRES_URL: postgresql://contextual_dagster:${POSTGRES_DAGSTER_PASSWORD:-contextual-dev-dagster}@postgres:5432/quant_research?options=-csearch_path%3Ddagster
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      dagster-code:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+      volume-permissions:
+        condition: service_completed_successfully
+    volumes:
+      - dagster_data:/app/dagster/storage
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:3000/server_info')"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    logging: *bounded-logging
+
+  web:
+    build:
+      context: apps/web
+      args:
+        SOURCE_REVISION: ${SOURCE_REVISION:-unknown}
+    restart: unless-stopped
+    environment:
+      API_INTERNAL_URL: http://api:8000
+    ports:
+      - "127.0.0.1:3001:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:3000/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    logging: *bounded-logging
+
+volumes:
+  postgres_data:
+  minio_data:
+  dagster_data:
+  research_data:

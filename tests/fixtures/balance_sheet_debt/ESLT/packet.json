@@ -1,0 +1,38 @@
+{
+ "cik": "0001027664",
+ "companyfacts_sha256": "c7a78bdba98ade6a78036635bf2222daaef5283866e2deb810633202647dc510",
+ "cutoff": "2026-10-14T21:40:37.433591+00:00",
+ "documents": [
+  {
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm",
+   "content_type": "text/html",
+   "effective_at": "2026-03-17T20:02:33+00:00",
+   "first_seen_at": "2026-09-10T10:56:34.317897+00:00",
+   "provider_id": "0001027664-26-000005",
+   "provider_metadata": {
+    "_contextual_normalization_proof": {
+     "content_type": "text/html",
+     "contract_sha256": "b95c1bd1a99fc102b9dbaee3fc12e27915355ab623e1b4955d79dee6f5040857",
+     "normalized_text_sha256": "3f7569373fe3059ae96d2d06955753485b224d52201a9d1215b4ef2c48b7db47",
+     "raw_sha256": "9d0f71be2382375409a7ebe9d67efbb64d5daf6847649272c78189529af668ed"
+    },
+    "accession": "0001027664-26-000005",
+    "accession_filer_cik": "0001027664",
+    "authenticated_origin": "https://www.sec.gov",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/0001027664-26-000005-index.htm",
+    "form": "20-F",
+    "header_accepted_at": "2026-03-17T20:02:33+00:00",
+    "issuer_cik": "0001027664",
+    "manifest_source": "sec_submissions",
+    "primary_document": "eslt-20251231.htm",
+    "primary_document_resolved": true,
+    "public_available_at": "2026-03-17T20:02:33+00:00"
+   },
+   "published_at": "2026-03-17T20:02:33+00:00",
+   "retrieved_at": "2026-09-10T10:56:34.317897+00:00",
+   "sha256": "9d0f71be2382375409a7ebe9d67efbb64d5daf6847649272c78189529af668ed",
+   "title": "SEC 20-F 0001027664-26-000005"
+  }
+ ],
+ "ticker": "ESLT"
+}

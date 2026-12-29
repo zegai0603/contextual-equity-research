@@ -1,0 +1,17 @@
+{
+  "ticker": "PCTY",
+  "fundamental_id": "5dee97a6-4014-49e6-9abf-32f735c4049b",
+  "cutoff": "2026-10-12 15:31:00.583913+00:00",
+  "version": "sec-companyfacts.v22",
+  "issuer_cik": "0001591698",
+  "object_key": "sec_companyfacts/60/609eb6bf26ff31dfaa37697007effc86a6e768de18c70541ed6a0213bd47f506-0001591698",
+  "sha256": "609eb6bf26ff31dfaa37697007effc86a6e768de18c70541ed6a0213bd47f506",
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001591698.json",
+  "accessions": [
+    "0001104659-16-139345",
+    "0001558370-17-003657",
+    "0001591698-26-000069"
+  ],
+  "captured_at": "2026-10-12 15:39:14.417700+00:00",
+  "native_read_only_repeatable_read_rolled_back": true
+}

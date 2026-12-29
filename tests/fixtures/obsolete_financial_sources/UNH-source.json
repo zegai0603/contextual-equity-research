@@ -1,0 +1,8 @@
+{
+  "ticker": "UNH",
+  "cik": "0000731766",
+  "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000731766.json",
+  "observed_at": "2026-10-13T07:53:52.822434+00:00",
+  "sha256": "53d8ee3e60ed65ab4d2660dc528be25c7a9579a5f9716c9b49a6d90ed4488c14",
+  "cutoff": "2026-10-13T07:53:52.822434+00:00"
+}

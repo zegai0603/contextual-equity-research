@@ -1,0 +1,2 @@
+class ResearchReadinessError(RuntimeError):
+    pass

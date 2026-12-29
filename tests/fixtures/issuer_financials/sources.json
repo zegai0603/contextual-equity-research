@@ -1,0 +1,74 @@
+[
+  {
+    "provider_id": "16177cf7f633105873f8e483defc0455859ddfd7f0391b2b9274665270e1f389",
+    "source_name": "issuer_ir",
+    "source_type": "issuer_ir",
+    "evidence_tier": "tier_1_primary",
+    "canonical_url": "https://rss.globenewswire.com/news-release/2026/07/23/3331860/0/en/nokia-corporation-report-for-q2-and-half-year-2026.html",
+    "title": "Nokia Corporation financial release",
+    "content_type": "text/html; charset=utf-8",
+    "published_at": "2026-07-23T05:00:00Z",
+    "first_seen_at": "2026-10-13T10:00:55.085595Z",
+    "retrieved_at": "2026-10-13T10:00:55.085595Z",
+    "effective_at": "2026-07-23T05:00:00Z",
+    "provider_metadata": {
+      "authenticated_origin": "https://rss.globenewswire.com",
+      "issuer_cik": "0000924613",
+      "report_period_end": "2026-06-30",
+      "sec_anchor_accession": "0001104659-26-086081",
+      "sec_anchor_sha256": "fa44485bd4aedd4b8a31ae917e3d05f697f4f7f9ddd365a61fcbe797b1858ea8",
+      "financial_source_role": "issuer_release"
+    },
+    "sha256": "65b3434fca74f4f18bfaf5144dacd43eb28ca1b8ac32febde56692d16e026caa",
+    "file": "release.html.gz"
+  },
+  {
+    "provider_id": "64d5065711e9f2972d0fed3cab4250593d0fa25c556e6a633b41191117abf0c5",
+    "source_name": "issuer_ir",
+    "source_type": "issuer_ir",
+    "evidence_tier": "tier_1_primary",
+    "canonical_url": "https://ml-eu.globenewswire.com/Resource/Download/3f0c9c33-04b4-4498-b6d8-f6705ef358a8",
+    "title": "Nokia Corporation original financial report",
+    "content_type": "application/pdf",
+    "published_at": "2026-07-23T05:00:00Z",
+    "first_seen_at": "2026-10-13T10:00:56.727761Z",
+    "retrieved_at": "2026-10-13T10:00:56.727761Z",
+    "effective_at": "2026-07-23T05:00:00Z",
+    "provider_metadata": {
+      "authenticated_origin": "https://ml-eu.globenewswire.com",
+      "issuer_cik": "0000924613",
+      "report_period_end": "2026-06-30",
+      "sec_anchor_accession": "0001104659-26-086081",
+      "sec_anchor_sha256": "fa44485bd4aedd4b8a31ae917e3d05f697f4f7f9ddd365a61fcbe797b1858ea8",
+      "financial_source_role": "issuer_report",
+      "linked_release": {
+        "url": "https://rss.globenewswire.com/news-release/2026/07/23/3331860/0/en/nokia-corporation-report-for-q2-and-half-year-2026.html",
+        "raw_sha256": "65b3434fca74f4f18bfaf5144dacd43eb28ca1b8ac32febde56692d16e026caa",
+        "published_at": "2026-07-23T05:00:00+00:00",
+        "provider_id": "16177cf7f633105873f8e483defc0455859ddfd7f0391b2b9274665270e1f389"
+      }
+    },
+    "sha256": "6792b45b61c9512332f296bcd02e97704768a24e5153082586f282ad9771d505",
+    "file": "../ifrs_parent_earnings/interim.pdf"
+  },
+  {
+    "provider_id": "e9a650809818044426974f78ff5c6bc1e86942ff55878dd6e5f1592350127d3d",
+    "source_name": "ecb_fx",
+    "source_type": "market_data",
+    "evidence_tier": "tier_1_primary",
+    "canonical_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+    "title": "ECB EUR reference exchange rates",
+    "content_type": "text/xml",
+    "published_at": "2026-10-13T10:00:57.274519Z",
+    "first_seen_at": "2026-10-13T10:00:57.274519Z",
+    "retrieved_at": "2026-10-13T10:00:57.274519Z",
+    "effective_at": "2026-10-13T10:00:57.274519Z",
+    "provider_metadata": {
+      "authenticated_origin": "https://www.ecb.europa.eu",
+      "rate_date": "2026-10-12",
+      "financial_source_role": "reference_fx"
+    },
+    "sha256": "569019b38c5f23742e7768d72bdf1577cf8804c74160ef80aaa1d19487d9a078",
+    "file": "ecb.xml"
+  }
+]

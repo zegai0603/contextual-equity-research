@@ -1,0 +1,38 @@
+{
+ "cik": "0001111711",
+ "companyfacts_sha256": "50eb05dde833d240a4f23d7b9f19a72aed21c9eea7611aadd35ff26258ec49b5",
+ "cutoff": "2026-10-15T08:34:22.465726+00:00",
+ "documents": [
+  {
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000088/nix-20260630.htm",
+   "content_type": "text/html",
+   "effective_at": "2026-08-05T10:38:16+00:00",
+   "first_seen_at": "2026-09-10T09:36:24.763862+00:00",
+   "provider_id": "0001111711-26-000088",
+   "provider_metadata": {
+    "_contextual_normalization_proof": {
+     "content_type": "text/html",
+     "contract_sha256": "b95c1bd1a99fc102b9dbaee3fc12e27915355ab623e1b4955d79dee6f5040857",
+     "normalized_text_sha256": "a38ce20e6ded54c8ed0a70cbc3539e485d092ac68c3f925ba40dbe2fdab4ec4a",
+     "raw_sha256": "a37a2e84c7baae8bc34e69ec0bffa70439fa299d1e7ff542f8f904f3bfa85821"
+    },
+    "accession": "0001111711-26-000088",
+    "accession_filer_cik": "0001111711",
+    "authenticated_origin": "https://www.sec.gov",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000088/0001111711-26-000088-index.htm",
+    "form": "10-Q",
+    "header_accepted_at": "2026-08-05T10:38:16+00:00",
+    "issuer_cik": "0001111711",
+    "manifest_source": "sec_submissions",
+    "primary_document": "nix-20260630.htm",
+    "primary_document_resolved": true,
+    "public_available_at": "2026-08-05T10:38:16+00:00"
+   },
+   "published_at": "2026-08-05T10:38:16+00:00",
+   "retrieved_at": "2026-09-10T09:36:24.763862+00:00",
+   "sha256": "a37a2e84c7baae8bc34e69ec0bffa70439fa299d1e7ff542f8f904f3bfa85821",
+   "title": "SEC 10-Q 0001111711-26-000088"
+  }
+ ],
+ "ticker": "NI"
+}

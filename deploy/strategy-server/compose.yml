@@ -1,0 +1,20 @@
+# Strategy server overlay: Postgres, the API and the console stay up; cron runs each job in a
+# fresh dagster-code container (run-job.sh). The console is reached only over Tailscale
+# (`tailscale serve` in front of 127.0.0.1:3001). Used with the main file:
+#   docker compose -f docker-compose.yml -f deploy/strategy-server/compose.yml ...
+services:
+  postgres:
+    ports: !reset []
+
+  dagster-code:
+    mem_limit: 1500m
+    environment:
+      STRATEGY_UNIVERSE_PATH: /app/strategy/universe.json
+    volumes:
+      - ${STRATEGY_DATA_DIR:-/opt/contextual-data}:/app/strategy:ro
+      - ./deploy/strategy-server/in_process.yaml:/app/dagster/in_process.yaml:ro
+
+  # The server has no MinIO or research volumes; the API reads only Postgres and Alpaca.
+  api:
+    mem_limit: 400m
+    depends_on: !reset {}

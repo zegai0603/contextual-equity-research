@@ -1,0 +1,22 @@
+{
+  "source_receipt": "artifacts/runtime/reliability-2026-10-05/health-before-rollout.json",
+  "mode": "existing authentic PostgreSQL error receipt; native body is not recovered from this truncated diagnostic",
+  "source": "alpha_vantage_news",
+  "observed_at": "2026-10-05T15:44:23.875002Z",
+  "provider_id": "https://www.barrons.com/market-data/stocks/djt/interactive-chart?%25252520Technology%25252520Group%25252520Corp.=&%2525252520Technology%2525252520Group%2525252520Corp.=&%25252BTechnology%25252BGroup%25252BCorp.=&mod=quotes&%2525252525252520Technology%2525252525252520Group%2525252525252520Corp.=",
+  "provider_id_length": 295,
+  "canonical_url": "https://www.barrons.com/market-data/stocks/djt/interactive-chart?%25252520Technology%25252520Group%25252520Corp.=&%2525252520Technology%2525252520Group%2525252520Corp.=&%25252BTechnology%25252BGroup%25252BCorp.=&mod=quotes&%2525252525252520Technology%2525252525252520Group%2525252525252520Corp.=",
+  "publication_clock": "2026-10-02T20:24:31+00:00",
+  "first_seen_at": "2026-10-05T14:02:08.875795+00:00",
+  "retrieved_at": "2026-10-05T14:02:08.875795+00:00",
+  "effective_at": "2026-10-02T20:24:31+00:00",
+  "postgres_exception": "StringDataRightTruncation",
+  "schema_maximum_provider_id_length": 255,
+  "object_key": "alpha_vantage_news/dc/dc07c26b874548e0b1ae124df172b287f21e8dda2679f0d2866bf268e2b07b7e-BTechnology%25252BGroup%25252BCorp.=&mod=quotes&%2525252525252520Technology%2525252525252520Group%2525252525252520Corp.=",
+  "raw_sha256": "dc07c26b874548e0b1ae124df172b287f21e8dda2679f0d2866bf268e2b07b7e",
+  "normalized_text_sha256": "dc07c26b874548e0b1ae124df172b287f21e8dda2679f0d2866bf268e2b07b7e",
+  "diagnostic_body_is_truncated": false,
+  "native_body": "Trump Media & Technology Group Corp. Advanced Charts | DJT\n\nThis article provides advanced chart information and key financial data for Trump Media & Technology Group Corp. (DJT). It includes current stock price, volume, market value, EPS, and short interest details, along with a brief company description. The page also features disclaimers regarding data sources and delays.",
+  "native_body_source": "existing immutable ObjectStore GET, checksum matched",
+  "title": "Trump Media & Technology Group Corp. Advanced Charts | DJT"
+}

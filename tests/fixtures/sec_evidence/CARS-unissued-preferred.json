@@ -1,0 +1,46 @@
+{
+  "source_receipt": {
+    "id": "0601383f-103a-465b-8ca8-8482e2d9da67",
+    "source_id": "3e32918b-4cf1-4571-82c2-803475352eb4",
+    "provider_id": "0001193125-26-337949",
+    "canonical_url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526337949/cars-20260630.htm",
+    "title": "SEC 10-Q 0001193125-26-337949",
+    "content_type": "text/html",
+    "object_key": "sec_edgar/ff/ff9f6731ccd4c996bc268b3942ac63eb5a29ede12d3e21cb5a8725037df89b48-0001193125-26-337949",
+    "sha256": "ff9f6731ccd4c996bc268b3942ac63eb5a29ede12d3e21cb5a8725037df89b48",
+    "simhash": 6344229232223172935,
+    "market_session": "after_hours",
+    "published_at": "2026-08-06 20:05:44+00:00",
+    "first_seen_at": "2026-09-09 20:42:56.607657+00:00",
+    "retrieved_at": "2026-09-09 20:42:56.607657+00:00",
+    "effective_at": "2026-08-06 20:05:44+00:00",
+    "provider_metadata": {
+      "form": "10-Q",
+      "accession": "0001193125-26-337949",
+      "issuer_cik": "0001683606",
+      "accession_filer_cik": "0001193125",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526337949/0001193125-26-337949-index.htm",
+      "primary_document": "cars-20260630.htm",
+      "primary_document_resolved": true,
+      "authenticated_origin": "https://www.sec.gov",
+      "manifest_source": "sec_submissions",
+      "header_accepted_at": "2026-08-06T20:05:44+00:00",
+      "public_available_at": "2026-08-06T20:05:44+00:00",
+      "_contextual_normalization_proof": {
+        "contract_sha256": "b95c1bd1a99fc102b9dbaee3fc12e27915355ab623e1b4955d79dee6f5040857",
+        "raw_sha256": "ff9f6731ccd4c996bc268b3942ac63eb5a29ede12d3e21cb5a8725037df89b48",
+        "content_type": "text/html",
+        "normalized_text_sha256": "3298d5a36a618ee98da85123b453bc3113c2784636039efc7e0ace967adcc044"
+      }
+    },
+    "embedding": null,
+    "created_at": "2026-09-09 20:44:17.114445+00:00",
+    "normalized_text_sha256": "3298d5a36a618ee98da85123b453bc3113c2784636039efc7e0ace967adcc044"
+  },
+  "preferred_line": "Preferred Stock at par, $ 0.01 par value; 5,000 shares authorized; no shares issued and outstanding as of June 30, 2026 and December 31, 2025, respectively | | \u2014 | | | | \u2014 |",
+  "preferred_line_start": 5107,
+  "preferred_line_sha256": "f63cb6c8c7025550d7831a7899022c9bceab9d0eaad4040cd68865cf9a9e71e8",
+  "earnout_disclosure": "Earnouts.\n\u2022\nAs part of the D2C Media acquisition, we were required to pay additional cash consideration to certain former owners who are now employees of the Company based on the achievement of a revenue performance metric. The amount to be paid was determined by the acquired business\u2019 achievement of certain revenue-related financial targets through December 31, 2025 and expensed over each performance period. In April 2026, we paid CAD$15.0 million (approximately USD$10.9 million) associated with the earnout for the year ended December 31, 2025, which was the final installment of the earnout.\n\u2022\nAs part of the DealerClub acquisition, we may be required to pay additional performance-based consideration of up to $88.0 million, which may be paid in cash, or stock if mutually agreed upon, to certain former owners who are now employees of the Company. The amount to be paid will be determined by DealerClub's future achievement of certain revenue-related financial targets through December 31, 2028, and will be expensed over the relevant performance periods. Based on current performance trends, no such consideration was expensed during the six months ended June 30, 2026.\n",
+  "earnout_disclosure_start": 73022,
+  "earnout_disclosure_sha256": "f2443e0ff0f50aecb42042a76cd2183def2dc08a6f2474ac70a82d91e0b20c78"
+}
