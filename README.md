@@ -1,5 +1,7 @@
 # Contextual
 
+> **This is a public copy of my private repo, taken on 29 December 2026.** I left out the old commit history, my working log and the server setup. I still work in the private one, so this copy may be a bit behind.
+
 A research system for US stocks that I built to answer one question: what is the market already expecting from this company?
 
 It reads company filings from the SEC and works backwards from the share price to the cash-flow growth that price needs (a reverse DCF). If the price needs far less than looks reasonable, the company gets a closer look.
@@ -35,8 +37,8 @@ The reverse DCF screen itself has not been shown to beat the market. That was a 
 
 Built with Python, Dagster, FastAPI, PostgreSQL, MinIO and Next.js. Design notes are in [architecture](docs/architecture.md), and instructions to run it are in [setup](docs/setup.md).
 
-## About this copy
+## Notes
 
-This is a clean copy of my private repo, so it has one commit instead of the full history. I left out my working log, server setup, market data and some large annual-report files, together with the tests that need those files. I built it with AI coding agents.
+Market data and some large annual-report files are also not included, together with the tests that need those files. I built this with AI coding agents.
 
 Paper trading only. Nothing here is investment advice.
