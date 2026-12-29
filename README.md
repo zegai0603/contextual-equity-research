@@ -1,6 +1,6 @@
 # Contextual
 
-> **This is a public copy of my private repo, taken on 29 December 2026.** I left out the old commit history, my working log and the server setup. I still work in the private one, so this copy may be a bit behind.
+> **This is a public copy of my private repo, taken on 29 December 2026.** I left out the old commit history, my working log and the server runbook. I still work in the private one, so this copy may be a bit behind.
 
 A research system for US stocks that I built to answer one question: what is the market already expecting from this company?
 
